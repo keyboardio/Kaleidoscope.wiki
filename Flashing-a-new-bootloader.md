@@ -68,7 +68,7 @@ Plug the Red wire onto the bottom right pin.
 The bottom left pin should be empty.
 Plug the Black wire onto Pin #10 on the bottom side of the board.
 
-## Flashing a new bootloader onto the Model 01
+# Step 5: Flashing a new bootloader onto the Model 01
 
 1. Connect the Arduino Micro to your computer with the MicroUSB cable.
 2. If it's not already running, launch the the Arduino IDE
@@ -80,7 +80,7 @@ Plug the Black wire onto Pin #10 on the bottom side of the board.
 
 Your Model 01 should now have the latest bootloader, but no keyboard firmware.
 
-## Reprogramming the Model 01
+# Step 6: Reprogramming the Model 01
 
 1. Disconnect the 6 pin ICSP cable from the left half of your Model 01.
 2. Connect the MicroUSB cable to your Model 01.
@@ -92,7 +92,7 @@ Your Model 01 should now have the latest bootloader, but no keyboard firmware.
 
 If everything looks good, it's time to reassemble your Model 01.
 
-## Reassembling the Model 01
+# Step 7: Reassembling the Model 01
 
 1. Gently slide the wood enclosure back down on top of the left hand side of your keyboard. Pay particular attention to the black RJ12 connector and the wires feeding into it. Make sure not to crush any of the wires as you slide the enclosure down.
 
@@ -100,3 +100,4 @@ If everything looks good, it's time to reassemble your Model 01.
 2. One by one insert the screws you removed from the enclosure during disassembly, tightening each only enough that it grabs hold on the enclosure.
 3. Once all screws are started, tighten each of them. They should end up tight, but no so tight that they're hard to remove. Don't use an electric screwdriver.
 
+All done!
