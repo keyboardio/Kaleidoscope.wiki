@@ -2,19 +2,22 @@ Right now, installation requires the Arduino IDE.
 
 For production, we'll have an optional GUI configurator and cross-platform custom firmware uploader. It's one of the things we'll be doing rather than twiddling our thumbs while the production keyboards are manufactured. 
 
-On a Mac: XXX
+1) Install and configure the Arduino IDE with Keyboardio drivers:
 
-On an Ubuntu Linux machine: XXX
+On a Mac: [[Arduino Setup OSX]]
 
+On an Ubuntu Linux machine: [[Arduino Setup Linux]]
 
-4) Launch the Arduino IDE
+2) Launch the Arduino IDE
 
-5) Open ~/KeyboardioFirmware/KeyboardioFirmware.ino  
-6) From the 'Tools' menu, navigate to the 'Board' submenu and pick 'Keyboardio model01'
+3) Open ~/KeyboardioFirmware/KeyboardioFirmware.ino  
+4) From the 'Tools' menu, navigate to the 'Board' submenu and pick 'Keyboardio model01'
 
-7) From the 'Tools' menu, navigate to the 'Port' submenu and pick 'ttyACM0' (or whatever the highest-numbered ttyACM port is.)
+5) From the 'Tools' menu, navigate to the 'Port' submenu
+ * On linux, pick 'ttyACM0' (or whatever the highest-numbered ttyACM port is.)
+ * On OSX, pick "tty.usbserial1234" (or whatever the highest-numbered tty.usbserial port is.)
 
-8) From the 'File' menu, select 'Upload'
+6) From the 'File' menu, select 'Upload'
 
 With the beta bootloader, there's a chance you'll need to 'Upload' twice to make things go. 
 
