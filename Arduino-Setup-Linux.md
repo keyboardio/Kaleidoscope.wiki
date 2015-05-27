@@ -20,7 +20,6 @@ $ su -  $USER
 2) Download the Keyboardio firmware:
 
 $ git clone https://github.com/obra/KeyboardioFirmware/
-$ git co swap-alt-cmd 
 
 3) Add the Keyboardio hardware definition to your Arduino IDE.
 
