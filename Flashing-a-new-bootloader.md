@@ -39,6 +39,9 @@ On an Ubuntu Linux machine: [[Arduino Setup Linux]]
 
 4) Remove the 5 Phillips screws from the right hand side of the keyboard (as seen from above). If you're not sure you're opening the correct half of the keyboard, make sure you're opening the half with the USB port. 
 
+![The underside of a Model 01](https://github.com/obra/KeyboardioFirmware/wiki/images/bootloader-remove-screws.png)
+
+
 5) Flip the whole keyboard back over, so it's resting on its feet. For now, be careful to hold the wood you just unscrewed in place.
 
 6) Gently grasp the outside edge of the left hand wood enclosure and shake it slightly as you pull up, pushing down on (roughly) the Function and D keys to start to pop the wood top off.
@@ -56,7 +59,10 @@ You'll need your six strands of Female-Female DuPont cable. The exact colors don
 
 On the Model 01, plug the Yellow, Orange and Red wires into the top row of the two row 6 pin ICSP connector as pictured:
 
+![](https://github.com/obra/KeyboardioFirmware/wiki/images/icsp_model01_top.jpg)
+
 Also, on the Model 01, plug the Black, White and Grey wires into the bottom row of pins on the ICSP connector. The red wire should be next to the black wire, the white wire should be next to the orange wire and  the grey wire should be next to the yellow wire.
+![](https://github.com/obra/KeyboardioFirmware/wiki/images/icsp_model01_bottom.jpg)
 
 Next, you'll plug the 6 wires into the Arduino Micro you configured as a programmer in an earlier step.
 
@@ -66,7 +72,13 @@ With the 6 pin connector side of the board up and the USB connector facing away 
 Plug the white wire onto the middle left pin. Plug the Orange wire onto the middle right pin.
 Plug the Red wire onto the bottom right pin. 
 The bottom left pin should be empty.
+
+![](https://github.com/obra/KeyboardioFirmware/wiki/images/arduino_bootloader_top.jpg)
+
+
 Plug the Black wire onto Pin #10 on the bottom side of the board.
+
+![](https://github.com/obra/KeyboardioFirmware/wiki/images/arduino_bootloader_side.jpg)
 
 # Step 5: Flashing a new bootloader onto the Model 01
 
