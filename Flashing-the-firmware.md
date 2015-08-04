@@ -10,7 +10,8 @@ On an Ubuntu Linux machine: [[Arduino Setup Linux]]
 
 2) Launch the Arduino IDE
 
-3) Open ~/KeyboardioFirmware/KeyboardioFirmware.ino  
+3) With the Arduino IDE, open ~/KeyboardioFirmware/KeyboardioFirmware.ino  
+
 4) From the 'Tools' menu, navigate to the 'Board' submenu and pick 'Keyboardio model01'
 
 5) From the 'Tools' menu, navigate to the 'Port' submenu
