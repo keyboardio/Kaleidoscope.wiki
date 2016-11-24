@@ -16,10 +16,7 @@ We're going to use the Arduino Micro as a circuit programmer for the Model 01. T
 
 # Step 1: Install and configure the Arduino IDE with Keyboardio drivers:
 
-On a Mac: [[Arduino Setup OSX]]
-
-On an Ubuntu Linux machine: [[Arduino Setup Linux]]
-
+Follow the instructions [in the Readme](https://github.com/keyboardio/KeyboardioFirmware/blob/master/README.md#getting-started).
 
 # Step 2: Making the programmer
 
