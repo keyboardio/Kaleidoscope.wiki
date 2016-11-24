@@ -22,17 +22,4 @@ $ sudo adduser $USER dialout
 $ su -  $USER
 ```
 
-2) Download the Keyboardio firmware:
-
-```sh
-$ git clone https://github.com/obra/KeyboardioFirmware/
-```
-
-3) Add the Keyboardio hardware definition to your Arduino IDE.
-
-Assuming you've checked out the KeyboardioFirmware git repository into your home directory:
-
-```sh
-$ mkdir -p $HOME/Arduino/hardware 
-$ ln -s ~/KeyboardioFirmware/hardware/keyboardio ~/Arduino/hardware/keyboardio
-```
+Now continue with the [instructions from the Readme](https://github.com/keyboardio/KeyboardioFirmware/blob/master/README.md#install-the-keyboardio-hardware-definitions).
