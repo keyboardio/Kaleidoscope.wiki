@@ -4,9 +4,7 @@ For production, we'll have an optional GUI configurator and cross-platform custo
 
 1) Install and configure the Arduino IDE with Keyboardio drivers:
 
-On a Mac: [[Arduino Setup OSX]]
-
-On an Ubuntu Linux machine: [[Arduino Setup Linux]]
+Follow the instructions [in the Readme](https://github.com/keyboardio/KeyboardioFirmware/blob/master/README.md#getting-started).
 
 2) Launch the Arduino IDE
 
