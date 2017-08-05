@@ -16,6 +16,8 @@ Follow the instructions [in the Readme](https://github.com/keyboardio/Keyboardio
  * On linux, pick 'ttyACM0' (or whatever the highest-numbered ttyACM port is.)
  * On OSX, pick "tty.usbserial1234" (or whatever the highest-numbered tty.usbserial port is.)
 
+6) On your Keyboard, hold the 'Prog' button 
+
 6) From the 'File' menu, select 'Upload'
 
 With the beta bootloader, there's a chance you'll need to 'Upload' twice to make things go. 
