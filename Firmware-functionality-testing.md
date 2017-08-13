@@ -32,6 +32,14 @@ Before a new release of Kaleidoscope, the following test process should be run t
 1. Test Fn-RFV for the three mouse buttons
 1. Test Fn-BGTabEsc for mouse warp
 
+## NKRO
+
+1. Open the platform's native key event viewer
+   (If not available, visit https://www.microsoft.com/appliedsciences/KeyboardGhostingDemo.mspx in a browser)
+1. Press as many keys as your fingers will let you
+1. Verify that the keymap reports all the keys you're pressing
+
+
 ## Test media keys
 
 1. Fn-Any: previous track
@@ -50,6 +58,7 @@ Before a new release of Kaleidoscope, the following test process should be run t
 1. Verify that numpad keys generate numbers
 1. Tap the Num key
 1. Verify that the numpad keys stop being lit up
+1 Verify that 'jkl' don't generate numbers.
 
 ## Test LED Effects 
 
