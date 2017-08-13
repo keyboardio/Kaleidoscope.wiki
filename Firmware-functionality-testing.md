@@ -77,8 +77,8 @@ Before a new release of Kaleidoscope, the following test process should be run t
 ## Programming
 1. If the OS has a way to show serial port devices, verify that the keyboard's serial port shows up.
 1. If you can run stty, as you can on linux and macos, make sure you can tickle the serial port at 1200 bps.
-   # Linux: stty -F /dev/ttyACM0 1200
-   # Mac: 
+    # Linux: stty -F /dev/ttyACM0 1200
+    # Mac: 
 1. If you tickle the serial port without holding down the prog key, verify that the Prog key does not light up red
 1. If you hold down the prog key before tickling the serial port, verify that the Prog key's LED lights up red.
 1. Unplug the keyboard
