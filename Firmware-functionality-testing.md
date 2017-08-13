@@ -31,6 +31,8 @@ Before a new release of Kaleidoscope, the following test process should be run t
 1. Test Fn-WASD to move the mouse
 1. Test Fn-RFV for the three mouse buttons
 1. Test Fn-BGTabEsc for mouse warp
+1. Test that LeftFn+RightFn + hjkl move the cursor
+1. Verify that leftfn+rightfn do not light up the numpad
 
 ## NKRO
 
