@@ -47,7 +47,7 @@ Before a new release of Kaleidoscope, the following test process should be run t
 1. Fn-Any: previous track
 1. Fn-Y: next-track
 1. Fn-Enter: play/pause
-1. Fn-Butterfly: any
+1. Fn-Butterfly: Windows 'menu' key
 1. Fn-n: mute
 1. Fn-m: volume down
 1. Fn-,: volume up
