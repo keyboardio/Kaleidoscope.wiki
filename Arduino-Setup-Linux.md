@@ -1,4 +1,4 @@
-Install version 1.6 of the Arduino IDE from http://arduino.cc/download -- Unfortunately the version packaged in Ubuntu is too ancient to support Arduino's new way of doing 3rd-party hardware. I'm not aware of Ubuntu packages for 1.6. 
+Install version 1.6 or newer of the Arduino IDE from http://arduino.cc/download -- Unfortunately the version packaged in Ubuntu is too ancient to support Arduino's new way of doing 3rd-party hardware. I'm not aware of Ubuntu packages for 1.6 or 1.8
 
 Assuming you're untarring in the download directory:
 
@@ -24,4 +24,4 @@ $ sudo adduser $USER dialout
 $ su -  $USER
 ```
 
-Now continue with the [instructions from the Readme](https://github.com/keyboardio/KeyboardioFirmware/blob/master/README.md#install-the-keyboardio-hardware-definitions).
+Now continue with the [instructions from the Readme](https://github.com/keyboardio/Model01-Firmware/blob/master/README.md)
