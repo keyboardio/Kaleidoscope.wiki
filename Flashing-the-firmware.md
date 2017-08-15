@@ -4,17 +4,17 @@ For production, we'll have an optional GUI configurator and cross-platform custo
 
 1) Install and configure the Arduino IDE with Keyboardio drivers:
 
-Follow the instructions [in the Readme](https://github.com/keyboardio/KeyboardioFirmware/blob/master/README.md#getting-started).
+Follow the instructions [in the Readme](https://github.com/keyboardio/Model01-Firmware/blob/master/README.md#getting-started).
 
 2) Launch the Arduino IDE
 
-3) With the Arduino IDE, open ~/KeyboardioFirmware/KeyboardioFirmware.ino  
+3) With the Arduino IDE, open ~/Model01-Firmware/Model01-Firmware.ino  
 
 4) From the 'Tools' menu, navigate to the 'Board' submenu and pick 'Keyboardio model01'
 
 5) From the 'Tools' menu, navigate to the 'Port' submenu
  * On linux, pick 'ttyACM0' (or whatever the highest-numbered ttyACM port is.)
- * On OSX, pick "tty.usbserial1234" (or whatever the highest-numbered tty.usbserial port is.)
+ * On OSX, pick "tty.Ckbio01" (or some similar port name containing kbio.)
 
 6) On your Keyboard, hold the 'Prog' button 
 
