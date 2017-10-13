@@ -11,6 +11,9 @@
 - Developing for Keyboardio
 	 - [[Design Philosophy]]
 	 - [[firmware functionality testing]]
+
+- Reference docs
+         - [[Keycode meanings]]
 -----------
 
 - [keyboardio website](http://keyboardio.io/)
