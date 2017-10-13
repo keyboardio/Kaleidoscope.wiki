@@ -34,6 +34,6 @@ The Arduino system has been designed to be accessible to people at all skill lev
 
  2.  While holding down the prog key, click on the right arrow in the sketch window menu bar to compile compile and install.
 
- The Keyboardio LED's will flash across the board as the firmware is installed, and then the "LED" key will glow blue. 
+ The Model 01's LED's will flash red across the board as the firmware is installed, and then the "LED" key will glow blue. 
 
 **Congrats, you've just installed the latest firmware!!**
