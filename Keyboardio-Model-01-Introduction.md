@@ -44,7 +44,7 @@ The Model 01 ships with three keymaps installed: QWERTY, FUNCTION, and NUMPAD. T
 
 The default layer is numbered zero, and the zero-layer that ships on the Model 01 is called "QWERTY". 
 
-_**NOTE:** If you want to use a different layout, such as Dvorak and Colemak, you will find those keymaps and instructions to swap out the default layer in an Appendix._ 
+_**NOTE:** If you want to use a different layout, such as Dvorak or Colemak, you will find those keymaps and instructions to swap out the default layer in an Appendix._ 
 
 Next, Layer 1 is FUNCTION, and Layer 2 is NUMPAD. The FUNCTION layer is activated when one of the FN palm keys is held down. NUMPAD gets toggled on and off with the NUM key in the upper right of the right half of the Model 01.
 
