@@ -1,5 +1,3 @@
-<h1>Keyboardio Model 01 Customization</h1>
-
 <h2>Introduction</h2>
 
 Welcome to your Keyboardio Model 01!
