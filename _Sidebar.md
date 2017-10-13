@@ -1,20 +1,25 @@
-- [[Keyboardio Model 01 Introduction]]
+[[Keyboardio Model 01 Introduction]]
 
-- Using Your Keyboardio
-     - [[Install Arduino support on a Mac]]
-     - [[Install Arduino support on Linux]]
-     - [[Edit A Keymap]]
+Using Your Keyboardio
 
-- Advanced Tasks
-	- [[Flashing a new bootloader]]
+- [[Install Arduino support on a Mac]]
+- [[Install Arduino support on Linux]]
+- [[Edit A Keymap]]
 
-- Developing for Keyboardio
-	 - [[Design Philosophy]]
-	 - [[firmware functionality testing]]
+Advanced Tasks
 
-- Reference docs
-	 - [[Keycode meanings]]
+- [[Flashing a new bootloader]]
+
+Developing for Keyboardio
+
+- [[Design Philosophy]]
+- [[firmware functionality testing]]
+
+Reference docs
+
+- [[Keycode meanings]]
 -----------
+Resources
 
 - [keyboardio website](http://keyboardio.io/)
 - [Keyboardio forum](https://community.keyboard.io/)
@@ -24,5 +29,6 @@
 
 ------------
 
-- to be deleted
- 	- [[Flashing the firmware]]
+to be deleted
+
+- [[Flashing the firmware]]
