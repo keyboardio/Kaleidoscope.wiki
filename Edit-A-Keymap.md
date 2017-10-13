@@ -64,6 +64,6 @@ Editing a keymap is core to what the keyboardio is about, and probably one of th
 
  5.   While holding down the prog key, click on the right arrow in the sketch window menu bar to compile compile and install.
 
- The Keyboardio LED's will flash across the board as the firmware is installed, and then the "LED" key will glow blue. 
+ Your keyboard's LED's will red flash across the board as the firmware is installed, and then the "LED" key will glow blue. 
 
  Now when you press the PROG key it will send an ESCAPE to your computer. 

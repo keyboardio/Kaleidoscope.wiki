@@ -12,7 +12,7 @@ The Arduino system has been designed to be accessible to people at all skill lev
 
  3. Install the Arduino IDE. On a mac the application is called "Arduino.app". You probably want to put it in your Applications directory. 
 
-<h4>Step Two: Install keyboardio support into the IDE</h4>
+<h4>Step Two: Install support for your keyboard into the IDE</h4>
 
  1. Open the Arduino IDE. It will open a default sketch; just ignore that (if you close the default sketch window the application will close.)
 
@@ -26,9 +26,7 @@ The Arduino system has been designed to be accessible to people at all skill lev
 
  6. the ‘Tools’ menu again, click on ‘Board’ and then click on ‘Keyboardio Model 01’ – You may have to scroll through a long list of other boards to get there.
 
- 7. in the keyboardio.
-
- 8. the Tools menu again, and scroll down to "Port > ". Select the Keyboardio. (It may already be seleted.)
+ 7. the Tools menu again, and scroll down to "Port > ". Select your keyboard. (It may already be seleted.)
 
 <h4>Step Three: Build the default firmware and load it on the Keyboardio</h4>
 
