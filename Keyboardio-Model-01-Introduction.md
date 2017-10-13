@@ -1,5 +1,3 @@
-<h2>Introduction</h2>
-
 Welcome to your Keyboardio Model 01!
 
 <h3>Audience</h3>
