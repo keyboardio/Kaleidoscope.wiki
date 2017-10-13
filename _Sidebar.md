@@ -13,8 +13,7 @@
 	 - [[firmware functionality testing]]
 
 - Reference docs
-
-         - [[Keycode meanings]]
+	 - [[Keycode meanings]]
 -----------
 
 - [keyboardio website](http://keyboardio.io/)
