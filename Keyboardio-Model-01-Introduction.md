@@ -76,4 +76,4 @@ If you want to change the shifted character on a key, the change will need to be
 
 Another thing to be aware of is the PROG key. It sends a special signal to the Model 01 when you hold it down that allows the firmware to be over-written. 
 
-**Next step: Install Arduino support** [Mac](Install Arduino support on a Mac) [Linux](Install Arduino support on Linux]
+**Next step: Install Arduino support** [Mac](Install-Arduino-support-on-a-Mac) [Linux](Install-arduino-support-on-linux]
