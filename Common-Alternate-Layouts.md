@@ -57,6 +57,10 @@ Then flash the firmware to your Model 01 [following these instructions](edit-a-k
 
 <h1>Colemak</h1>
 
+This is the default Colemak layout for the Model 01:
+
+![colemak layout](images/colemak.png) 
+
 To switch from QWERTY to COLEMAK you will need to do two things. 
 
 First, replace this keymap:
