@@ -2,7 +2,7 @@
 
 This is the default Dvorak layout for the Model 01:
 
-![Dvorak layout](https://github.com/keyboardio/Kaleidoscope/wiki/images/dvorak.png)
+![Dvorak layout](images/dvorak.png)
 
 To switch from QWERTY to DVORAK you will need to do two things. 
 
