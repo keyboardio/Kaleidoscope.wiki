@@ -18,6 +18,7 @@ Developing for Keyboardio
 Reference docs
 
 - [[Keycode meanings]]
+- [[Common Alternate Layouts]]
 -----------
 Resources
 
