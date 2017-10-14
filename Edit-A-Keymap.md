@@ -1,3 +1,5 @@
+_**NOTE:** If you don't have Arduino support installed yet, you should work through those instructions first. If you want to switch to Dvorak or Colemak, you should work through this page, and then [look at this page](Common-Alternate-Layouts)._ 
+
 Editing a keymap is core to what Kaleidoscope (the firmware that powers your keyboard) is about, and probably one of the first things to try. For this example, let's imagine you want to map ESCAPE to the PROG key in the default keymap, as the QWERTY G-ds intended. 
 
 <h4> Step One: Edit  </h4>
