@@ -1,5 +1,9 @@
 <h1>Dvorak</h1>
 
+This is the default Dvorak layout for the Model 01:
+
+![Dvorak layout](https://github.com/keyboardio/Kaleidoscope/wiki/images/dvorak.png)
+
 To switch from QWERTY to DVORAK you will need to do two things. 
 
 First, replace this keymap:
