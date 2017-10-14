@@ -12,12 +12,14 @@ The Model 01 was built for uncompromising typists like you—those who love to e
 
 If you're already familiar with Arduino and/or prefer to work on the command line of your computer we encourage you to look at the Model 01 git repository. If the following commands are familiar territory for you then the configuration guides may be more of a reference for you:
 
-```
+```shell
+## Create the destination directory...
 mkdir -p hardware/keyboardio
 
- ## then clone the hardware definitions to make them available to the arduino environment:
-
-git clone --recursive https://github.com/keyboardio/Arduino-Boards.git hardware/keyboardio/avr
+## ..then clone the hardware definitions to make them available to
+## the arduino environment:
+git clone --recursive https://github.com/keyboardio/Arduino-Boards.git \
+    hardware/keyboardio/avr
 ```
 
 For our more tech-savvy users, it's probably worth reading through the next section, and reference the [keycode definitions](Keycode-meanings). We hope you come up with new ideas for customizing Kaleidoscope and let us know about them!
