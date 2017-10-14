@@ -49,4 +49,4 @@ with this one:
 
 ``enum { DVORAK, FUNCTION, NUMPAD };``
 
-Then flash the firmware to your Model 01 [following these instructions](Add-a-keymap), and you'll be all set!
+Then flash the firmware to your Model 01 [following these instructions](edit-a-keymap), and you'll be all set!
