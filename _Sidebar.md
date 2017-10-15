@@ -27,9 +27,3 @@ Resources
 - [Git repository for the Model 01 basic firmware](https://github.com/keyboardio/Model01-Firmware)
 - [Git repository for Kaleidoscope, which contains all the keyboardio modules](https://github.com/keyboardio/Kaleidoscope)
 - [Git repository for Chrysalis the GUI tool for configuring the keyboardio (under development)](https://github.com/Lepidopterarium/Chrysalis)
-
-------------
-
-to be deleted
-
-- [[Flashing the firmware]]
