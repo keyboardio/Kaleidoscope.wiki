@@ -18,6 +18,7 @@ Developing for Keyboardio
 Reference docs
 
 - [[Keycode meanings]]
+- [[Default Model 01 QWERTY Layout]]
 - [[Common Alternate Layouts]]
 -----------
 Resources
