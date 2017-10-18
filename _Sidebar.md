@@ -7,7 +7,7 @@ Configuring Your Keyboardio
 - [[Edit A Keymap]]
 
 Advanced Tasks
-- [[EEPROM Customizing Without Programming]]
+- [[Editing EEPROM Customizing Without Programming]]
 - [[Flashing a new bootloader]]
 
 Developing for Keyboardio
