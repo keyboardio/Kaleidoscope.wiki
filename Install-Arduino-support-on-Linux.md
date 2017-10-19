@@ -8,11 +8,11 @@ $ tar xvf ./arduino-1.6.3-linux64.tar.xz -C /usr/local/arduino
 $ cd /usr/local/arduino
 $ ./install.sh
 ```
-mant
+
 To let Arduino talk to the device over the serial port, you'll need to be in the 'dialout' group.
 
 From a shell:
-4
+
 ```sh
 $ groups 
 ```
