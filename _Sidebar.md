@@ -17,8 +17,8 @@ Developing for Keyboardio
 
 Reference docs
 
-- [[LED Effects]]
-- [[Plugins]]
+- [[Core LED Effects]]
+- [[Core Plugins]]
 - [[Keycode meanings]]
 - [[Default Model 01 QWERTY Layout]]
 - [[Common Alternate Layouts]]
