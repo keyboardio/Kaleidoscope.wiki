@@ -8,11 +8,11 @@ $ tar xvf ./arduino-1.6.3-linux64.tar.xz -C /usr/local/arduino
 $ cd /usr/local/arduino
 $ ./install.sh
 ```
-
+mant
 To let Arduino talk to the device over the serial port, you'll need to be in the 'dialout' group.
 
 From a shell:
-
+4
 ```sh
 $ groups 
 ```
@@ -22,6 +22,12 @@ If you see dialout in the list, you're good to go. If you don't, you'll have to 
 ```sh
 $ sudo adduser $USER dialout
 $ su -  $USER
+```
+On Manjaro linux, and probably Arch, the group for the device access is `uucp`. To add yourself to this group if necessary, use
+
+```sh
+$ sudo usermod -a -G uucp
+$ su - $USER
 ```
 
 Now continue with the [instructions from the Readme](https://github.com/keyboardio/Model01-Firmware/blob/master/README.md)
