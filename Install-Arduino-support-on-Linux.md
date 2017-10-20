@@ -9,6 +9,14 @@ $ sudo mv arduino-1.8.5 /usr/local/arduino
 $ cd /usr/local/arduino
 $ sudo ./install.sh
 ```
+On Ubuntu, you will have to prevent ModemManager from attempting to grab the keyboard virtual serial port when it goes into bootloader mode:
+
+```sh
+$ wget https://raw.githubusercontent.com/keyboardio/Kaleidoscope/master/etc/99-kaleidoscope.rules
+$ sudo cp 99-kaleidoscope.rules /etc/udev/rules.d
+```
+
+Then disconnect and reconnect the keyboardio for that change to take effect.
 
 To let Arduino talk to the device over the serial port, you'll need to be in the 'dialout' group.
 
