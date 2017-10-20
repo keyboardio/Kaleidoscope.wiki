@@ -4,7 +4,8 @@ Assuming you're untarring in the download directory:
 
 ```sh
 $ cd ~/Downloads
-$ tar xvf ./arduino-1.8.5-linux64.tar.xz -C /usr/local/arduino
+$ tar xvf arduino-1.8.5-linux64.tar.xz
+$ mv arduino-1.8.5 /usr/local/arduino
 $ cd /usr/local/arduino
 $ ./install.sh
 ```
