@@ -5,9 +5,9 @@ Assuming you're untarring in the download directory:
 ```sh
 $ cd ~/Downloads
 $ tar xvf arduino-1.8.5-linux64.tar.xz
-$ mv arduino-1.8.5 /usr/local/arduino
+$ sudo mv arduino-1.8.5 /usr/local/arduino
 $ cd /usr/local/arduino
-$ ./install.sh
+$ sudo ./install.sh
 ```
 
 To let Arduino talk to the device over the serial port, you'll need to be in the 'dialout' group.
