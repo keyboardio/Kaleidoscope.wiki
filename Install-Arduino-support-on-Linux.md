@@ -32,6 +32,7 @@ If you see dialout in the list, you're good to go. If you don't, you'll have to 
 $ sudo adduser $USER dialout
 $ su -  $USER
 ```
+
 On Manjaro linux, and probably Arch, the group for the device access is `uucp`. To add yourself to this group if necessary, use
 
 ```sh
@@ -39,4 +40,9 @@ $ sudo usermod -a -G uucp
 $ su - $USER
 ```
 
+and you most likely will have to tweak the `ARDUINO_PATH` (put this line in your shell-rc - minus the prompt of course)
+
+```sh
+$ export ARDUINO_PATH=/usr/share/arduino
+```
 Now continue with the [instructions from the Readme](https://github.com/keyboardio/Model01-Firmware/blob/master/README.md)
