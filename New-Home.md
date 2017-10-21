@@ -15,7 +15,7 @@ It is intended to support both users and developers working with (or contributin
 
 Some resources and ways of getting in touch:
 
-- [keyboardio website](http://keyboardio.io/)
+- [keyboardio website](http://keyboard.io/)
 - [Keyboardio forum](https://community.keyboard.io/)
 - [Git repository for the Model 01 basic firmware](https://github.com/keyboardio/Model01-Firmware)
 - [Git repository for Kaleidoscope, which contains all the keyboardio modules](https://github.com/keyboardio/Kaleidoscope)
