@@ -1,5 +1,3 @@
-![Keyboardio logo](images/logo_orange_on_transparent.png)
-
 <h1>Welcome to the Kaleidoscope firmware wiki!</h1>
 
 This wiki is the main source of documentation for the Kaleidoscope firmware that powers Keyboardio keyboards. 
