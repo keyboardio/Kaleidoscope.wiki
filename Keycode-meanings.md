@@ -6,8 +6,8 @@ Eventually there should be a helpful table here with good definitions for the co
 
  - Key codes for system tasks like shutting down, switching windows, and moving through menus are here: 
     
-   [https://github.com/keyboardio/Kaleidoscope/blob/master/src/](key_defs_sysctl.h)
+   [key_defs_sysctl.h](https://github.com/keyboardio/Kaleidoscope/blob/master/src/key_defs_sysctl.h)
 
  - A wide range of key codes for controlling consumer electronics, most of which are probably not relevant, are in this file:  
 
-    [https://github.com/keyboardio/Kaleidoscope/blob/master/src/key_defs_consumerctl.h](key_defs_consumerctl.h)
+    [key_defs_consumerctl.h](https://github.com/keyboardio/Kaleidoscope/blob/master/src/key_defs_consumerctl.h)
