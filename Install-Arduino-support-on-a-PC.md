@@ -4,11 +4,11 @@ The Arduino system has been designed to be accessible to people at all skill lev
 
  1. Download the Arduino IDE install package from:
 
- https://www.arduino.cc/en/Main/Software
+    https://www.arduino.cc/en/Main/Software
 
  2. Click on your operating system name to download the correct version.
 
-  _**Note:** This tutorial has been written using Windows 10._
+     _**Note:** This tutorial has been written using Windows 10._
 
  3. Install the Arduino IDE. On a mac the application is called "Arduino.app". You probably want to put it in your Applications directory. 
 
@@ -38,30 +38,30 @@ The Arduino system has been designed to be accessible to people at all skill lev
 
  1.  In the “File” menu, click on the “Examples” submenu. Scroll down to ‘Model01-Firmware’
 
- A new window will open that contains the firmware configuration sketch at the top with a white background, and a black section at the bottom that will fill with errors and messages. It will be helpful to expand the bottom section so you can read the messages a little better.
+    A new window will open that contains the firmware configuration sketch at the top with a white background, and a black section at the bottom that will fill with errors and messages. It will be helpful to expand the bottom section so you can read the messages a little better.
 
  2. Click on the check mark icon below "File" to build your firmware. Hopefully it will build cleanly and you can skip down to the next step!
 
- If there are any errors they will show up in the black section. If you don't understand them you can search the community forums to see if someone else has had the same problem, and if you don't find the help you need just make a new post with the errors and we'll help you resolve them:
+    If there are any errors they will show up in the black section. If you don't understand them you can search the community forums to see if someone else has had the same problem, and if you don't find the help you need just make a new post with the errors and we'll help you resolve them:
 
- https://community.keyboard.io/c/help
+    https://community.keyboard.io/c/help
 
- There are a lot of versions of Windows out there and a lot of unique system configurations. Hopefully your install will go smoothly, but if it doesn't we want to know, so we can help not just you but also everyone else who may have the same issues you have. Even if you can solve the issue on your own we would appreciate hearing about what happened and how you solved it, so we can help other folks who have the same issues later.
+    There are a lot of versions of Windows out there and a lot of unique system configurations. Hopefully your install will go smoothly, but if it doesn't we want to know, so we can help not just you but also everyone else who may have the same issues you have. Even if you can solve the issue on your own we would appreciate hearing about what happened and how you solved it, so we can help other folks who have the same issues later.
 
  3.  Once you build your firmware succefully, you need to install it on the keyboard! 
 
-  _**Note:**  We recommend testing the install of the default firmware before making any changes to it, so you can make sure the process works for you._
+     _**Note:**  We recommend testing the install of the default firmware before making any changes to it, so you can make sure the process works for you._
 
- Hold down the prog key which is in the upper left of the keyboard, and then click on the right arrow in the sketch window menu bar to install.
+    Hold down the prog key which is in the upper left of the keyboard, and then click on the right arrow in the sketch window menu bar to install.
 
- If it's successful, the Model 01's LED's will flash red across the board as the firmware is installed, and then the "LED" key will glow blue. 
+    If it's successful, the Model 01's LED's will flash red across the board as the firmware is installed, and then the "LED" key will glow blue. 
 
-**Congrats, you've just installed the latest firmware!!**
+   **Congrats, you've just installed the latest firmware!!**
 
- If there are any errors they will show up in the black section. If you don't understand them you can search the community forums to see if someone else has had the same problem, and if you don't find the help you need just make a new post with the errors and we'll help you resolve them:
+    If there are any errors they will show up in the black section. If you don't understand them you can search the community forums to see if someone else has had the same problem, and if you don't find the help you need just make a new post with the errors and we'll help you resolve them:
 
- https://community.keyboard.io/c/help
+    https://community.keyboard.io/c/help
 
- There are a lot of versions of Windows out there and a lot of unique system configurations. Hopefully your install will go smoothly, but if it doesn't we want to know, so we can help not just you but also everyone else who may have the same issues you have. Even if you can solve the issue on your own we would appreciate hearing about what happened and how you solved it, so we can help other folks who have the same issues later. 
+    There are a lot of versions of Windows out there and a lot of unique system configurations. Hopefully your install will go smoothly, but if it doesn't we want to know, so we can help not just you but also everyone else who may have the same issues you have. Even if you can solve the issue on your own we would appreciate hearing about what happened and how you solved it, so we can help other folks who have the same issues later. 
 
 Next step: [Edit a Keymap](Edit-a-keymap)
