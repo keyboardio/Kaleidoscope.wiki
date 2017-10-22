@@ -36,7 +36,7 @@ The Arduino system has been designed to be accessible to people at all skill lev
 
 <h4>Step Three: Build the default firmware and load it on the Keyboardio</h4>
 
- 1.  In the “File” menu, click on the “Examples” submenu. Scroll down to ‘Model01-Firmware’
+ 1.  In the “File” menu, click on the “Examples” submenu. Scroll down to "Model01-Firmware"
 
     A new window will open that contains the firmware configuration sketch at the top with a white background, and a black section at the bottom that will fill with errors and messages. It will be helpful to expand the bottom section so you can read the messages a little better.
 
