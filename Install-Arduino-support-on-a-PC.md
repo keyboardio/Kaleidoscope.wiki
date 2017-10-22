@@ -12,7 +12,7 @@ The Arduino system has been designed to be accessible to people at all skill lev
 
  3. Install the Arduino IDE. On a mac the application is called "Arduino.app". You probably want to put it in your Applications directory. 
 
-You will need to open the Microsoft Store to download it. If Windows Firewall gives you a warning, allow Java access. Feel free to disable the access later when you aren't actively using the app. 
+    You will need to open the Microsoft Store to download it. If Windows Firewall gives you a warning, allow Java access. Feel free to disable the access later when you aren't actively using the app. 
 
 <h4>Step Two: Install support for your keyboard into the IDE</h4>
 
@@ -20,7 +20,11 @@ You will need to open the Microsoft Store to download it. If Windows Firewall gi
 
  2. Open the “File” menu and click on “Preferences”
 
- 3. At the bottom of the "Settings" tab is the 'Additional Board Manager URLs' box. Paste this into it:  https://raw.githubusercontent.com/keyboardio/boardsmanager/master/package_keyboardio_index.json then click ‘OK’ to close the dialog
+ 3. At the bottom of the "Settings" tab is the 'Additional Board Manager URLs' box. Paste this into it:  
+
+     https://raw.githubusercontent.com/keyboardio/boardsmanager/master/package_keyboardio_index.json 
+
+    then click ‘OK’ to close the dialog
 
  4. Go into the ‘Tools’ menu, click on ‘Board’ and then click on ‘Boards Manager’
 
