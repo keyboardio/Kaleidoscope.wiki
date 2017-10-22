@@ -2,9 +2,15 @@ The Arduino system has been designed to be accessible to people at all skill lev
 
 <h4>Step One: Set up the Arduino IDE</h4>
 
-1. Download the Arduino IDE install package from: https://www.arduino.cc/en/Main/Software
+1. Download the Arduino IDE install package from:
 
-2. Click on Windows Installer to download the correct version. Or get it from the [Windows store](https://www.microsoft.com/store/apps/9nblggh4rsd8?ocid=badge).
+    https://www.arduino.cc/en/Main/Software
+
+2. Click on Windows Installer to download the correct version.
+
+   Or get it from the [Windows store](https://www.microsoft.com/store/apps/9nblggh4rsd8?ocid=badge).
+
+   _**Note:** This tutorial has been written using Windows 10._
 
 <h4>Step Two: Install support for your keyboard into the IDE</h4>
 
@@ -28,7 +34,7 @@ The Arduino system has been designed to be accessible to people at all skill lev
 
 2. While holding down the prog key, click on the right arrow in the sketch window menu bar to compile compile and install.
 
-The Model 01's LED's will flash red across the board as the firmware is installed, and then the "LED" key will glow blue. 
+The Model 01's LED's will flash red across the board as the firmware is installed, and then the "LED" key will glow blue.
 
 **Congrats, you've just installed the latest firmware!!**
 
