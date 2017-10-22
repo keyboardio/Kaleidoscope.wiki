@@ -36,7 +36,7 @@ The Arduino system has been designed to be accessible to people at all skill lev
 
 <h4>Step Three: Build the default firmware and load it on the Keyboardio</h4>
 
- 1.  In the “File” menu, click on the “Examples” submenu. Scroll down to "Model01-Firmware"
+ 1. In the “File” menu, click on the “Examples” submenu. Scroll down to "Model01-Firmware"
 
     A new window will open that contains the firmware configuration sketch at the top with a white background, and a black section at the bottom that will fill with errors and messages. It will be helpful to expand the bottom section so you can read the messages a little better.
 
@@ -48,7 +48,7 @@ The Arduino system has been designed to be accessible to people at all skill lev
 
     There are a lot of versions of Windows out there and a lot of unique system configurations. Hopefully your install will go smoothly, but if it doesn't we want to know, so we can help not just you but also everyone else who may have the same issues you have. Even if you can solve the issue on your own we would appreciate hearing about what happened and how you solved it, so we can help other folks who have the same issues later.
 
- 3.  Once you build your firmware succefully, you need to install it on the keyboard! 
+ 3. Once you build your firmware succefully, you need to install it on the keyboard! 
 
      _**Note:**  We recommend testing the install of the default firmware before making any changes to it, so you can make sure the process works for you._
 
