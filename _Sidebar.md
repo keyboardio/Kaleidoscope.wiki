@@ -4,6 +4,7 @@ Configuring Your Keyboardio
 
 - [[Install Arduino support on a Mac]]
 - [[Install Arduino support on Linux]]
+- [[Install Arduino support on Windows]]
 - [[Edit A Keymap]]
 
 Advanced Tasks
