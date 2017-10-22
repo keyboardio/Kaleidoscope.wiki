@@ -32,7 +32,7 @@ The Arduino system has been designed to be accessible to people at all skill lev
 
  6. Open the ‘Tools’ menu again, click on ‘Board’ and then click on ‘Keyboardio Model 01’ – You may have to scroll through a long list of other boards to get there.
 
- 7. the Tools menu again, and scroll down to "Port > ". Select your keyboard. (It may already be seleted.)
+ 7. the Tools menu again, and scroll down to "Port > ". Select your keyboard. (It may already be selected.) If there is only one option such as "COM3" try it- it's almost certainly the correct port.
 
 <h4>Step Three: Build the default firmware and load it on the Keyboardio</h4>
 
@@ -54,7 +54,7 @@ The Arduino system has been designed to be accessible to people at all skill lev
 
     Hold down the prog key which is in the upper left of the keyboard, and then click on the right arrow in the sketch window menu bar to install.
 
-    If it's successful, the Model 01's LED's will flash red across the board as the firmware is installed, and then the "LED" key will glow blue. 
+    If it's successful, the Model 01's LED's will flash red across the board as the firmware is installed, and then the "LED" key will glow blue. You may also see messages that "the device "Model 01 is undergoing additional configuration."
 
     **Congrats, you've just installed the latest firmware!!**
 
