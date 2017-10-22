@@ -56,7 +56,7 @@ The Arduino system has been designed to be accessible to people at all skill lev
 
     If it's successful, the Model 01's LED's will flash red across the board as the firmware is installed, and then the "LED" key will glow blue. 
 
-   **Congrats, you've just installed the latest firmware!!**
+    **Congrats, you've just installed the latest firmware!!**
 
     If there are any errors they will show up in the black section. If you don't understand them you can search the community forums to see if someone else has had the same problem, and if you don't find the help you need just make a new post with the errors and we'll help you resolve them:
 
