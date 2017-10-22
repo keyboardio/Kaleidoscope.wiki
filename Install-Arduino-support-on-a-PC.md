@@ -38,7 +38,7 @@ The Arduino system has been designed to be accessible to people at all skill lev
 
  1.  In the “File” menu, click on the “Examples” submenu. Scroll down to ‘Model01-Firmware’
 
-   A new window will open that contains the firmware configuration sketch at the top with a white background, and a black section at the bottom that will fill with errors and messages. It will be helpful to expand the bottom section so you can read the messages a little better.
+    A new window will open that contains the firmware configuration sketch at the top with a white background, and a black section at the bottom that will fill with errors and messages. It will be helpful to expand the bottom section so you can read the messages a little better.
 
  2. Click on the check mark icon below "File" to build your firmware. Hopefully it will build cleanly and you can skip down to the next step!
 
