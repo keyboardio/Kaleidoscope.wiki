@@ -1,6 +1,6 @@
 <h1>Dvorak</h1>
 
-This is the default Dvorak layout for the Model 01:
+This is the default Dvorak layout for the Model 01 ([PDF and SVG legend source here](https://github.com/keyboardio/Model01-Legends/tree/master/layout_card)):
 
 ![Dvorak layout](images/dvorak.png)
 
