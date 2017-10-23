@@ -4,7 +4,7 @@ This is the default Dvorak layout for the Model 01 ([PDF and SVG legend source h
 
 ![Dvorak layout](images/dvorak.png)
 
-To switch from QWERTY to DVORAK you will need to do two things. 
+To switch from QWERTY to Dvorak you will need to do two things. 
 
 First, replace this keymap:
 
