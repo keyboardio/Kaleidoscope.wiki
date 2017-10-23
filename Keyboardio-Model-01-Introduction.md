@@ -80,3 +80,4 @@ Another thing to be aware of is the PROG key. It sends a special signal to the M
 
 - [Mac](Install-Arduino-support-on-a-Mac)
 - [Linux](Install-arduino-support-on-linux)
+- [Windows](Install-arduino-support-on-Windows)
