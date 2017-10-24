@@ -18,7 +18,7 @@ $ sudo cp 99-kaleidoscope.rules /etc/udev/rules.d
 
 Then disconnect and reconnect the keyboardio for that change to take effect.
 
-To let Arduino talk to the device over the serial port, you'll need to be in the 'dialout' group.
+To let Arduino talk to the device over the serial port, you'll need to be in the appropriate group.  On Ubuntu and some other Linux distributions, the group you need is the 'dialout' group.
 
 From a shell:
 
