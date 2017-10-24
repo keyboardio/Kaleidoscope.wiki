@@ -26,7 +26,7 @@ The Arduino system has been designed to be accessible to people at all skill lev
 
  6. the ‘Tools’ menu again, click on ‘Board’ and then click on ‘Keyboardio Model 01’ – You may have to scroll through a long list of other boards to get there.
 
- 7. the Tools menu again, and scroll down to "Port > ". Select your keyboard. (It may already be seleted.)
+ 7. the Tools menu again, and scroll down to "Port > ". Select your keyboard. (It may already be selected.)
 
 <h4>Step Three: Build the default firmware and load it on the Keyboardio</h4>
 
