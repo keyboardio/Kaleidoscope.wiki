@@ -4,7 +4,7 @@ This is the default Dvorak layout for the Model 01 ([PDF and SVG legend source h
 
 ![Dvorak layout](images/dvorak.png)
 
-To switch from QWERTY to Dvorak you will need to do two things. 
+To switch from the QWERTY map to the DVORAK map you will need to do two things. 
 
 First, replace this keymap:
 
@@ -60,7 +60,7 @@ This is the default Colemak layout for the Model 01:
 
 ![colemak layout](images/colemak.png) 
 
-To switch from QWERTY to COLEMAK you will need to do two things. 
+To switch from the QWERTY map to the COLEMAK map you will need to do two things. 
 
 First, replace this keymap:
 
