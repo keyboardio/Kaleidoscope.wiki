@@ -33,10 +33,10 @@ $ sudo adduser $USER dialout
 $ su -  $USER
 ```
 
-On Manjaro linux, and probably Arch, the group for the device access is `uucp`. To add yourself to this group if necessary, use
+On Arch linux, Manjaro linux, and probably other Arch derivatives, the group for the device access is `uucp`. To add yourself to this group if necessary, use
 
 ```sh
-$ sudo usermod -a -G uucp
+$ sudo usermod -a -G uucp $USER
 $ su - $USER
 ```
 
