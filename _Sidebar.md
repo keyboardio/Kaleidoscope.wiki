@@ -7,7 +7,7 @@ Configuring Your Keyboardio
 - [[Install Arduino support on Windows]]
 - [[Edit A Keymap]]
 
-Advanced Tasks
+Advanced Topics
 - [[EEPROM Customizing Without Programming]]
 - [[Flashing a new bootloader]]
 
