@@ -43,6 +43,6 @@ $ su - $USER
 and you most likely will have to tweak the `ARDUINO_PATH` (put this line in your shell-rc - minus the prompt of course)
 
 ```sh
-$ export ARDUINO_PATH=/usr/share/arduino
+$ export ARDUINO_PATH=/usr/local/arduino
 ```
 Now continue with the [instructions from the Readme](https://github.com/keyboardio/Model01-Firmware/blob/master/README.md)
