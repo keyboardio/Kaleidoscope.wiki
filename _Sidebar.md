@@ -15,6 +15,7 @@ Developing for Keyboardio
 
 - [[Design Philosophy]]
 - [[firmware functionality testing]]
+- [[Develop interdependent Kaleidoscope Plugins]]
 
 Reference docs
 
