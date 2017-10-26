@@ -26,7 +26,7 @@ To be on the safe side and only if the sketch does not reference symbols from `A
 
 ```cpp
 // my_sketch.ino
-// Do not include a_header.h directly. I is already included by a_header.h.
+// Do not include a_header.h directly. It is already included by b_header.h.
 #include "b_header.h"
 ...
 ```
