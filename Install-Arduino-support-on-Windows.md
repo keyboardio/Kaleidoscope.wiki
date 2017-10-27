@@ -1,6 +1,8 @@
 <h2> Note: There are known issues right now with Windows 7. </h2>
 
-_We are very sorry and working diligently to correct them. Status updates here: https://community.keyboard.io/t/windows-7-com-port-for-model-01-not-showing-up/503_
+_**We are very sorry and working diligently to correct them. Status updates here:**_ 
+
+https://community.keyboard.io/t/windows-7-com-port-for-model-01-not-showing-up/503
 
 The Arduino system has been designed to be accessible to people at all skill levels, and Keyboardio is built on top of the Arduino platform because we share that goal. There are many ways to set up your system to work with the Keyboardio firmware, the most typical is to use the Arduino Integrated Development Environment (IDE); an application that gives some visual context to the code you want to send to your Arduino device. This is the easiest process for folks who are new to Arduino, or to programming generally. If you follow the instructions below step by step you should be fine. :-)
 
