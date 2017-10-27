@@ -64,7 +64,7 @@ Editing a keymap is core to what Kaleidoscope (the firmware that powers your key
  
  4. Save the file.
 
- 5.   Click on the right arrow in the sketch window menu bar then hold down the "PROG" key to compile and install. If you get an error, some systems seem to work better if you hold down the "PROG" key and *then* press the arrow We aren't sure why some systems work better in different order yet, so try both and do whatever works better for you. :-)
+ 5.   Click on the right arrow in the sketch window menu bar then hold down the "PROG" key to compile and install. If you get an error, some systems seem to work better if you hold down the "PROG" key and *then* press the arrow. We aren't sure why some systems work better in different order yet, so try both and do whatever works better for you. :-)
 
  Your keyboard's LED's will red flash across the board as the firmware is installed, and then the "LED" key will glow blue. 
 
