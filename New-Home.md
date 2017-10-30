@@ -6,9 +6,9 @@ It is intended to support both users and developers working with (or contributin
 
 ## Quick navigation
 
-| [About Kaleidoscope](Keyboardio-Model-01-Introduction) | New User Setup | Technical Documentation | Community |
+| About Kaleidoscope | [New User Setup](Keyboardio-Model-01-Introduction) | Technical Documentation | Community |
 |--------------------|----------------|------------------------|-----------|
-| ![Keyboardio butterfly](images/butterfly.png) | !["preferences" by ProSymbols from the Noun Project](images/preferences.png) | !["books" by Gonzalo Bravo from the Noun Project](images/books2x.png) | ![icon created by Hans Gerhard Meier for the Noun Project](images/community2x.png) |
+| ![Question Mark picture](images/question.png) | !["preferences" by ProSymbols from the Noun Project](images/preferences.png) | !["books" by Gonzalo Bravo from the Noun Project](images/books2x.png) | ![icon created by Hans Gerhard Meier for the Noun Project](images/community2x.png) |
 | Introducing Kaleidoscope: what it does and how to use it | A step-by-step guide to configuring Kaleidoscope on your Model 01 | In depth resources for curious users and developers | About the open-source project, our community and how to contribute |
 
 ## Questions or need help?
