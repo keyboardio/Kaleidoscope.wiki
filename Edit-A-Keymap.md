@@ -39,7 +39,7 @@ Editing a keymap is core to what Kaleidoscope (the firmware that powers your key
 
     At the end of the fourth row is `Key\_Escape,` which corresponds to the ESC key on your keyboard. That means `Key\_Escape,` is the keycode for the ESC key.
 
-3.   Replace `\_\_\_,` with `Key\_Escape,` in the first row, so your keymap now looks like this:
+3.  Replace `\_\_\_,` with `Key\_Escape,` in the first row, so your keymap now looks like this:
 
          [QWERTY] = KEYMAP_STACKED
         (Key_Escape,   Key_1, Key_2, Key_3, Key_4, Key_5, Key_LEDEffectNext,
