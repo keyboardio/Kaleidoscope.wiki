@@ -5,7 +5,10 @@ Configuring Your Keyboardio
 - [[Install Arduino support on a Mac]]
 - [[Install Arduino support on Linux]]
 - [[Install Arduino support on Windows]]
+    - [[Installing USB Driver on Windows]]
+    - [[Command Line Upload Instructions for Windows]]
 - [[Edit A Keymap]]
+- [[Troubleshooting-Firmware-Upload-Issues]]
 
 Advanced Topics
 - [[EEPROM Customizing Without Programming]]
