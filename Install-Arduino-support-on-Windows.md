@@ -1,10 +1,8 @@
-<h2> Note: There are known issues right now with Windows 7. </h2>
-
-_**We are very sorry and working diligently to correct them. Status updates here:**_ 
-
-https://community.keyboard.io/t/windows-7-com-port-for-model-01-not-showing-up/503
-
 The Arduino system has been designed to be accessible to people at all skill levels, and Keyboardio is built on top of the Arduino platform because we share that goal. There are many ways to set up your system to work with the Keyboardio firmware, the most typical is to use the Arduino Integrated Development Environment (IDE); an application that gives some visual context to the code you want to send to your Arduino device. This is the easiest process for folks who are new to Arduino, or to programming generally. If you follow the instructions below step by step you should be fine. :-)
+
+<h4>Prerequisite: Install USB Driver (Win 7, 8, & 8.1)</h4>
+
+For Windows 7, 8, and 8.1, please follow the instructions on the [Installing USB Driver on Windows](Installing-USB-Driver-on-Windows) page before proceeding with the instructions on this page.
 
 <h4>Step One: Set up the Arduino IDE</h4>
 
@@ -60,7 +58,7 @@ The Arduino system has been designed to be accessible to people at all skill lev
 
    Hold down the prog key which is in the upper left of the keyboard, and then click on the right arrow in the sketch window menu bar to install.
 
-   If it's successful, the Model 01's LED's will flash red across the board as the firmware is installed, and then the "LED" key will glow blue. You may also see messages that "the device "Model 01 is undergoing additional configuration."
+   If it's successful, the Model 01's LED's will flash red across the board as the firmware is installed, and then the "LED" key will glow blue. You may also see messages that "the device "Model 01 is undergoing additional configuration." If you have any problem, see the [Troubleshooting Firmware Upload Issues](Troubleshooting-Firmware-Upload-Issues.md) page.
 
    **Congrats, you've just installed the latest firmware!!**
 
