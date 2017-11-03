@@ -35,11 +35,11 @@ Editing a keymap is core to what Kaleidoscope (the firmware that powers your key
          Key_RightShift, Key_LeftAlt, Key_Spacebar, Key_RightControl,
          ShiftToLayer(FUNCTION)),
 
-    It's a map of your keyboard's layout. The top block that starts with `(\_\_\_,` and ends with `ShiftToLayer(FUNCTION),` is the left half of the keyboardio. that first `\_\_\_,` represets the PROG key. It is a transparent key in the keymap, free to be mapped to anything you like.
+    It's a map of your keyboard's layout. The top block that starts with `(___,` and ends with `ShiftToLayer(FUNCTION),` is the left half of the keyboardio. that first `___,` represents the PROG key. It is a transparent key in the keymap, free to be mapped to anything you like.
 
-    At the end of the fourth row is `Key\_Escape,` which corresponds to the ESC key on your keyboard. That means `Key\_Escape,` is the keycode for the ESC key.
+    At the end of the fourth row is `Key_Escape,` which corresponds to the ESC key on your keyboard. That means `Key\_Escape,` is the keycode for the ESC key.
 
-3.  Replace `\_\_\_,` with `Key\_Escape,` in the first row, so your keymap now looks like this:
+3.  Replace `___,` with `Key_Escape,` in the first row, so your keymap now looks like this:
 
          [QWERTY] = KEYMAP_STACKED
         (Key_Escape,   Key_1, Key_2, Key_3, Key_4, Key_5, Key_LEDEffectNext,
