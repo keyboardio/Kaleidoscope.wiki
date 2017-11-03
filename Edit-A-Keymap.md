@@ -65,3 +65,5 @@ Editing a keymap is core to what Kaleidoscope (the firmware that powers your key
 2.  Your keyboard's LED's will red flash across the board as the firmware is installed, and then the `LED` key will glow blue.
 
 3.  Now when you press the `PROG` key it will send an `ESCAPE` to your computer.
+
+Alternatively you can trigger the firmware upload by typing `make flash` from the `Model01-Firmware` repo.
