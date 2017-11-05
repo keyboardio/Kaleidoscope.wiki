@@ -8,6 +8,7 @@ _**NOTE:** Consider the source before installing software on your computer. For 
 
 ## Installing core plugins
 
+(Coming soon)
 
 ## Installing third party plugins
 

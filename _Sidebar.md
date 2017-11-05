@@ -35,3 +35,5 @@ Resources
 - [Model 01 firmware repo](https://github.com/keyboardio/Model01-Firmware)
 - [Keyboardio core repo](https://github.com/keyboardio)
 - [Chrysalis repo](https://github.com/Lepidopterarium/Chrysalis)
+- [Code of Conduct](https://github.com/keyboardio/Kaleidoscope/blob/master/CODE_OF_CONDUCT.md)
+- [License](https://github.com/keyboardio/Kaleidoscope/blob/master/LICENSE)
