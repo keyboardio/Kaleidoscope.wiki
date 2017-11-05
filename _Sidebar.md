@@ -32,6 +32,6 @@ Resources
 
 - [keyboardio website](http://keyboard.io/)
 - [Keyboardio forum](https://community.keyboard.io/)
-- [Model 01 git repo](https://github.com/keyboardio/Model01-Firmware)
-- [Kaleidoscope core git repo](https://github.com/keyboardio/Kaleidoscope)
-- [Chrysalis git repo](https://github.com/Lepidopterarium/Chrysalis)
+- [Model 01 firmware repo](https://github.com/keyboardio/Model01-Firmware)
+- [Kaleidoscope core repo](https://github.com/keyboardio/Kaleidoscope)
+- [Chrysalis repo](https://github.com/Lepidopterarium/Chrysalis)
