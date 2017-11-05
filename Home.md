@@ -17,6 +17,8 @@ It is intended to support both users and developers working with (or contributin
 Some resources and ways of getting in touch:
 
 
- * [Model 01 Git repo](https://github.com/keyboardio/Model01-Firmware)
- * [Kaleidoscope core repo](https://github.com/keyboardio/Kaleidoscope)
- * [Chrysalis repo](https://github.com/Lepidopterarium/Chrysalis)</li></ul>
+- [keyboardio website](http://keyboard.io/)
+- [Keyboardio forum](https://community.keyboard.io/)
+- [Model 01 Git repo](https://github.com/keyboardio/Model01-Firmware)
+- [Kaleidoscope core repo](https://github.com/keyboardio/Kaleidoscope)
+- [Chrysalis repo](https://github.com/Lepidopterarium/Chrysalis)</li></ul>
