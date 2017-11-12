@@ -91,8 +91,8 @@ There are a number of ways a location in the keymap can be defined:
 	#include "Kaleidoscope-LEDControl.h"
 	
 	// Support for "Numlock" mode, which is mostly just the Numlock specific LED mode
-#include "Kaleidoscope-Numlock.h"
-```
+        #include "Kaleidoscope-Numlock.h"
+        ```
 8. At other times a plugin may add functions that can be used in a keymap. There aren't examples of this in the default config, but the plugin `OneShot` is a fan favorite. You can [read more about it here](https://asylum.madhouse-project.org/blog/2016/10/15/multi-purpose-keys/) and find it in the [firmware repository here](https://github.com/keyboardio/Kaleidoscope-OneShot) if you want to try it out. 
 
 The Model 01 ships with three keymaps installed: `QWERTY`, `FUNCTION`, and `NUMPAD`. The laminated sheet that came with your keyboard shows the `QWERTY` layer in black, the `FUNCTION` layer in blue, and the `NUMPAD` layer in red. The back side of the sheet has a blank layout you can write on with a grease pencil or a whiteboard marker to represent a changed layout.
