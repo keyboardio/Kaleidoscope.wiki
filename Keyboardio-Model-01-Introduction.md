@@ -105,12 +105,6 @@ Next, Layer 1 is `FUNCTION`, and Layer 2 is `NUMPAD`. The `FUNCTION` layer is ac
 
 Imagine the default layer as the base of a stack, and the higher layers as overlays. Keys on the upper layers can be transparent, in which case the default layer "shines through." For example: if `NUMPAD` is toggled on, all the keys on the left half of the keymap (and some keys on the right side) are transparent. If you press a key on the left half, the keycode corresponding to that key on the `QWERTY` map will be generated, unless you are also holding down function, in which case you'll send the relevant keycode from the `FUNCTION` keymap.
 
-  *   using ___ to let keypresses fall through to the previously active layer
-  *   using XXX to mark a keyswitch as 'blocked' on this layer
-  *   using ShiftToLayer() and LockLayer() keys to change the active keymap.
-  *   the special nature of the PROG key
-  *   keeping NUM and FN consistent and accessible on all layers
-
 The layer numbers are defined in the config, so in the default firmware `NUMPAD` overlays both `QWERTY` and `FUNCTION`. However, turning on higher layers doesn't turn on the ones below them. Each layer gets turned on and off independently. In the example above, when `NUMPAD` is active, the left side of the keyboard (and all the transparent keys on the right side as well) will send their `QWERTY` definitions by default, and their `FUNCTION` definitions when the FN key is held down. 
 
 Layers can be locked on, like the `NUMPAD`, so that their activating key acts like a switch that turns them on when initially pressed, and then off again when pressed again. Layers can also be shifted to, as the `FUNCTION` layer works. In that case the layer is active if the activating key is held down, and inactive when it's released.
