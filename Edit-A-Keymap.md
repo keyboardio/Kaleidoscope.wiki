@@ -69,4 +69,4 @@ Editing a keymap is core to what Kaleidoscope (the firmware that powers your key
 
 3.  Now when you press the `PROG` key it will send an `ESCAPE` to your computer.
 
-Alternatively you can trigger the firmware upload by typing `make flash` from the `Model01-Firmware` repo.
+Alternatively you can trigger the firmware upload by typing `make flash` from the `Model01-Firmware` directory.
