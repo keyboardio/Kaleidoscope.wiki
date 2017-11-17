@@ -8,8 +8,8 @@ Configuring Your Keyboardio
     - [[Installing USB Driver on Windows]]
     - [[Command Line Upload Instructions for Windows]]
 - [[Edit A Keymap]]
-- [[Troubleshooting-Firmware-Upload-Issues]]
-- [[Mac-Keyboard-Assistant]]
+- [[Troubleshooting Firmware Upload Issues]]
+- [[Mac Keyboard Assistant]]
 
 Advanced Topics
 - [[EEPROM Customizing Without Programming]]
