@@ -6,7 +6,22 @@ This article will give prospective contributors a set of procedures that they ca
 
 ## The Arduino-Boards repository tree
 
+All of the Kaleidoscope code is contained in a single repository: [Arduino-Boards](https://github.com/keyboardio/Arduino-Boards), which includes many other repositories as git submodules. If you haven't already done so, start by cloning that repository like this:
+```
+git clone --recurse-submodules https://github.com/keyboardio/Arduino-Boards.git
+```
+Not surprisingly, the `--recurse-submodules` option causes git to check out all the submodules. Alternatively, this can be done in two separate steps:
+```
+git clone https://github.com/keyboardio/Arduion-Boards.git
+git submodule --init --recursive
+```
+Either way, you'll now have a copy of `Arduino-Boards` and all of its submodules, including `Kaleidoscope` and all of the core Kaleidoscope plugins (named `Kaleidoscope-*`). Assuming you've got Arduino installed, the last thing you need to do is link `Arduino-Boards` to the Arduino build directory on your computer (instructions in the [README](https://github.com/keyboardio/Kaleidoscope/blob/master/README.md)).
+
 ## Forking a submodule and managing multiple remotes
+
+So, you've now got a copy of `Arduino-Boards`, and with it, Kaleidoscope and all of the core plugins, and you're looking through the code in one of those submodules, and you see something that you want to change. Now comes the tricky part.
+
+Suppose you want to change something in `Kaleidoscope`, and you want to test it out by building `Model01-Firmware`. If you make a separate copy of Kaleidoscope elsewhere, that won't get used in your firmware build unless you take pains to change the build parameters.
 
 ## Branch management
 
