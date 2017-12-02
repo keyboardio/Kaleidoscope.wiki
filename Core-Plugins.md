@@ -23,7 +23,10 @@ In short, this plugin allows us to change our keymaps, without having to compile
 [Kaleidoscope-Escape-OneShot Documentation](https://github.com/keyboardio/Kaleidoscope-Escape-OneShot)
 
 Turn the Esc key into a special key, that can cancel any active OneShot effect - or act as the normal Esc key if none are active. For those times when one accidentally presses a one-shot key, or change their minds.
+
 <h4>Kaleidoscope-KeyLogger</h4>
+
+[Kaleidoscope-KeyLogger Documentation](https://github.com/keyboardio/Kaleidoscope-KeyLogger)
 
 The KeyLogger plugin, as the name suggests, implements a key logger for the Kaleidoscope firmware. It logs the row and column of every key press and release, along with the event, and the layer number, in a format that is reasonably easy to parse, to the Serial interface.
 
