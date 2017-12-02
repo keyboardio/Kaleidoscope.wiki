@@ -1,6 +1,6 @@
 This is a list of the stable core plugins.
 
-<h4>Kaleidoscope-DualUse</h4>
+<h4>[Kaleidoscope-DualUse](https://github.com/keyboardio/Kaleidoscope-DualUse)</h4>
 
 There are a number of keys on our keyboards that we usually hold in combination with others. We also have keys that we usually press and release, and don't want to hold them for repeating. Then we have the others which we sometimes hold to repeat them, such as Space held to insert a number of whitespace characters. The interesting thing that falls out of this, is that there are keys we hold, but never tap, and others which we never hold. What if we could combine these?
 
