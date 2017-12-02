@@ -12,11 +12,15 @@ Dual-use keys do just this: if you hold them, and press any other key, they will
 
 <h4>Kaleidoscope-EEPROM-Keymap</h4>
 
+[Kaleidoscope-EEPROM-Keymap Documentation](https://github.com/keyboardio/Kaleidoscope-EEPROM-Keymap)
+
 While keyboards usually ship with a keymap programmed in, to be able to change that keymap, without flashing new firmware, we need a way to place the keymap into a place we can update at run-time, and which persists across reboots. Fortunately, we have a bit of EEPROM on the keyboard, and can use it to store either the full keymap (and saving space in the firmware then), or store an overlay there. In the latter case, whenever there is a non-transparent key on the overlay, we will use that instead of the keyboard default.
 
 In short, this plugin allows us to change our keymaps, without having to compile and flash new firmware. It does so through the use of the Focus plugin.
 
 <h4>Kaleidoscope-Escape-OneShot</h4>
+
+[Kaleidoscope-Escape-OneShot Documentation](https://github.com/keyboardio/Kaleidoscope-Escape-OneShot)
 
 Turn the Esc key into a special key, that can cancel any active OneShot effect - or act as the normal Esc key if none are active. For those times when one accidentally presses a one-shot key, or change their minds.
 <h4>Kaleidoscope-KeyLogger</h4>
@@ -47,6 +51,8 @@ This can be used to tie complex actions to key chords.
 
 <h4>Kaleidoscope-OneShot</h4>
 
+[Kaleidoscope-OneShot Documentation](https://github.com/keyboardio/Kaleidoscope-OneShot)
+
 One-shots are a new kind of behaviour for your standard modifier and momentary layer keys: instead of having to hold them while pressing other keys, they can be tapped and released, and will remain active until any other key is pressed. In short, they turn ``Shift, A`` into ``Shift+A``, and ``Fn, 1`` to ``Fn+1``. The main advantage is that this allows us to place the modifiers and layer keys to positions that would otherwise be awkward when chording. Nevertheless, they still act as normal when held, that behaviour is not lost.
 
 Furthermore, if a one-shot key is tapped two times in quick succession, it becomes sticky, and remains active until disabled with a third tap. This can be useful when one needs to input a number of keys with the modifier or layer active, and still does not wish to hold the key down. If this feature is undesirable, unset the ``OneShot.double_tap_sticky property`` (see later).
@@ -70,6 +76,8 @@ But if you wish to write capital letters, you hold it, as usual, and you will no
 After getting used to the Space Cadet style of typing, you may wish to enable this sort of functionality on other keys, as well. Fortunately, the Space Cadet plugin is configurable and extensible to support adding symbols to other keys. Along with ``(`` on your left ``Shift`` key and ``)`` on your right ``Shift`` key, you may wish to add other such programming mainstays as ``{`` to your left-side ``cmd`` key, ``}`` to your right-side ``alt`` key, [ to your left ``Control`` key, and ``]`` to your right ``Control`` key. You can map the keys in whatever way you may wish to do, so feel free to experiment with different combinations and discover what works best for you!
 
 <h4>Kaleidoscope-TapDance</h4>
+
+[Kaleidoscope-TapDance Documentation](https://github.com/keyboardio/Kaleidoscope-TapDance)
 
 Tap-dance keys are general purpose, multi-use keys, which trigger a different action based on the number of times they were tapped in sequence. As an example to make this clearer, one can have a key that inputs ``A`` when tapped once, inputs ``B`` when tapped twice, and lights up the keyboard in Christmas colors when tapped a third time.
 
