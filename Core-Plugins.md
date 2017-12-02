@@ -31,6 +31,8 @@ The KeyLogger plugin, as the name suggests, implements a key logger for the Kale
 
 <h4>Kaleidoscope-Leader</h4>
 
+[Kaleidoscope-Leader Documentation](https://github.com/keyboardio/Kaleidoscope-Leader)
+
 Leader keys are a kind of key where when they are tapped, all following keys are swallowed, until the plugin finds a matching sequence in the dictionary, it times out, or fails to find any possibilities. When a sequence is found, the corresponding action is executed, but the processing still continues. If any key is pressed that is not the continuation of the existing sequence, processing aborts, and the key is handled normally.
 
 This behaviour is best described with an example. Suppose we want a behaviour where ``LEAD u`` starts unicode input mode, and ``LEAD u h e a r t`` should result in a heart symbol being input, and we want ``LEAD u 0 0 e 9 SPC`` to input é, and any other hex code that follows ``LEAD u``, should be handled as-is, and passed to the host. Obviously, we can't have all of this in a dictionary.
@@ -39,11 +41,15 @@ So we put ``LEAD u`` and ``LEAD u h e a r t`` in the dictionary only. The first 
 
 <h4>Kaleidoscope-Macros</h4>
 
+[Kaleidoscope-Macros Documentation](https://github.com/keyboardio/Kaleidoscope-Macros)
+
 Macros are a standard feature on many keyboards and Kaleidoscope-powered ones are no exceptions. Macros are a way to have a single key-press do a whole lot of things under the hood: conventionally, macros play back a key sequence, but with Kaleidoscope, there is much more we can do. Nevertheless, playing back a sequence of events is still the primary use of macros.
 
 Playing back a sequence means that when we press a macro key, we can have it play pretty much any sequence. It can type some text for us, or invoke a complicated shortcut - the possibilities are endless!
 
 <h4>Kaleidoscope-MagicCombo</h4>
+
+[Kaleidoscope-MagicCombo Documentation](https://github.com/keyboardio/Kaleidoscope-MagicCombo)
 
 The MagicCombo extension provides a way to perform custom actions when a particular set of keys are held down together. The functionality assigned to these keys are not changed, and the custom action triggers as long as all keys within the set are pressed. The order in which they were pressed do not matter.
 
@@ -61,11 +67,15 @@ To make multi-modifier, or multi-layer shortcuts possible, one-shot keys remain 
 
 <h4>Kaleidoscope-ShapeShifter</h4>
 
+[Kaleidoscope-ShapeShifter Documentation](https://github.com/keyboardio/Kaleidoscope-ShapeShifter)
+
 ShapeShifter is a plugin that makes it considerably easier to change what symbol is input when a key is pressed together with ``Shift``. If one wants to rearrange the symbols on the number row for example, without modifying the layout on the operating system side, this plugin is where one can turn to.
 
 What it does, is very simple: if any key in its dictionary is found pressed while ``Shift`` is held, it will press another key instead of the one triggering the event. For example, if it sees ``Shift + 1`` pressed together, which normally results in a ``!``, it will press ``4`` instead of ``1``, inputting ``$``.
 
 <h4>Kaleidoscope-SpaceCadet</h4>
+
+[Kaleidoscope-SpaceCadet Documentation](https://github.com/keyboardio/Kaleidoscope-SpaceCadet)
 
 Space Cadet is a way to make it more convenient to input parens - those ``(`` and ``)`` things -, symbols that a lot of programming languages use frequently. If you are working with Lisp, you are using these all the time.
 
@@ -98,5 +108,7 @@ These actions allow us to create sophisticated tap-dance setups, where one can t
 There is one additional value the tapDanceAction parameter can ``take: kaleidoscope::TapDance::Tap``. It is called with this argument for each and every tap, even if no action is to be triggered yet. This is so that we can have a way to do some side-effects, like light up LEDs to show progress, and so on.
 
 <h4>Kaleidoscope-TopsyTurvy</h4>
+
+[Kaleidoscope-TopsyTurvy Documentation](https://github.com/keyboardio/Kaleidoscope-TopsyTurvy)
 
 TopsyTurvy is a plugin that inverts the behaviour of the Shift key for some selected keys. That is, if configured so, it will input ``!`` when pressing the ``1`` key without ``Shift``, but with the modifier pressed, it will input the original ``1`` symbol.
