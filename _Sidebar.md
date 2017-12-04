@@ -16,8 +16,8 @@ Advanced Topics
 - [[Flashing a new bootloader]]
 
 Developing for Keyboardio
-
 - [[Design Philosophy]]
+- [[Developer Setup]]
 - [[firmware functionality testing]]
 - [[Develop interdependent Kaleidoscope Plugins]]
 
