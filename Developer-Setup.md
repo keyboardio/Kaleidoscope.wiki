@@ -14,10 +14,10 @@ See instructions [in the Model01-Firmware readme](https://github.com/keyboardio/
 1. Follow the instructions in the [Kaleidoscope readme](https://github.com/keyboardio/Kaleidoscope). This will create a directory structure like this:
 ```
 $HOME 
-    |____ Kaleidoscope
+    |____ kaleidoscope (note lower-case k)
     |     \
     |      |--- Arduino-Boards
-    |      |--- Kaleidoscope
+    |      |--- Kaleidoscope (upper-case k)
     |
     |----Documents
         \
