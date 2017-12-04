@@ -11,7 +11,7 @@ See instructions [in the Model01-Firmware readme](https://github.com/keyboardio/
 
 ### Mac OS X Developer setup
 0. If you are using the Arduino GUI's boards manager, stop. (TODO: explain how.)
-1. Follow the instructions in the [Kaleidoscope readme][https://github.com/keyboardio/Kaleidoscope]. This will create a directory structure like this:
+1. Follow the instructions in the [Kaleidoscope readme](https://github.com/keyboardio/Kaleidoscope). This will create a directory structure like this:
 ```
 $HOME 
     |____ Kaleidoscope
