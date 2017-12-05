@@ -29,7 +29,6 @@ $HOME
 2. You will also have a link from `$HOME/kaleidoscope/Arduino-Boards` to `$HOME/Documents/Arduino/hardware/keyboardio/avr` (Why? See below.)
 3. `cd Model01-Firmware`
 4. `make flash`. When you get the `Press ENTER to continue` prompt, hold down the `Prog` key on your keyboard, then press enter. You should see orange leds light up along the left half of your keyboard. When that command completes, the board should have the new layout. 
-5. (TODO: is this actually necessary?) Clone the Model01-Sketch into `$HOME/kaleidoscope` 
 
 ### Some explanations
 Q: Why link from `$HOME/..../Arduino-Boards` into `$HOME/Documents/Arduino/hardware/keyboardio/avr`?
