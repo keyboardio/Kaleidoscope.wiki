@@ -32,9 +32,9 @@ $HOME
 
 At this point, you've got a command-line workflow to install the default sketch. The next step is...
 
-## How to modify your own sketch
-
-To modify the firmware and keep your own copy of it, fork the`Model01-Firmware` repo on github and check that out locally:
+## How to use github to share your sketch
+If you only want to develop locally, and don't want to share your setup or have public backups on github, you're done! You can make all the changes you want in the directories you cloned above.  
+To modify the firmware and keep your own copy of it on github, fork the`Model01-Firmware` repo on github and check that out locally:
 ```
 $ cd $HOME/kaleidoscope
 $ git clone git@github.com:mygithubuname/Model01-Firmware.git mygithubuname-firmware
