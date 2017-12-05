@@ -28,7 +28,23 @@ $HOME
 ```
 2. You will also have a link from `$HOME/kaleidoscope/Arduino-Boards` to `$HOME/Documents/Arduino/hardware/keyboardio/avr` (Why? See below.)
 3. `cd Model01-Firmware`
-4. `make flash`. When you get the `Press ENTER to continue` prompt, hold down the `Prog` key on your keyboard, then press enter. You should see orange leds light up along the left half of your keyboard. When that command completes, the board should have the new layout. 
+4. `make flash`. When you get the `Press ENTER to continue` prompt, hold down the `Prog` key on your keyboard, then press enter, and release the prog key. You should see orange leds light up along the left half of your keyboard. When that command completes, the board should have the new layout. 
+
+At this point, you've got a command-line workflow to install the default sketch. The next step is...
+
+## How to modify your own sketch
+
+To modify the firmware and keep your own copy of it, fork the`Model01-Firmware` repo on github and check that out locally:
+```
+$ cd $HOME/kaleidoscope
+$ git clone git@github.com:mygithubuname/Model01-Firmware.git mygithubuname-firmware
+$ cd mygithubuname-firmware
+$ make flash
+edit edit edit edit
+$ make flash
+```
+
+Modify your local copy to your heart's content, and push your changes to github whenever you want.
 
 ### Some explanations
 Q: Why link from `$HOME/..../Arduino-Boards` into `$HOME/Documents/Arduino/hardware/keyboardio/avr`?
