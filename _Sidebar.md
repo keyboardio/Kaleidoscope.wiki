@@ -20,6 +20,10 @@ Developing for Kaleidoscope
 - [[firmware functionality testing]]
 - [[Develop interdependent Kaleidoscope Plugins]]
 
+Platform-specific docs
+
+- [Command Line Instructions for Windows](Command-Line-Upload-Instructions-for-Windows)
+
 Reference docs
 
 - [[Core LED Effects]]
