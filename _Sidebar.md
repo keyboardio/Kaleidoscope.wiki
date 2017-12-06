@@ -15,9 +15,8 @@ Advanced Topics
 - [[EEPROM Customizing Without Programming]]
 - [[Flashing a new bootloader]]
 
-Developing for Keyboardio
+Developing for Kaleidoscope
 - [[Design Philosophy]]
-- [[Developer Setup]]
 - [[firmware functionality testing]]
 - [[Develop interdependent Kaleidoscope Plugins]]
 
