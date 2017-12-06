@@ -64,3 +64,49 @@ A: Most people like to keep their git checkouts in one top-level directory like 
 1. One is their boards manager directory. 
 2. The other is inside the _sketchbook_ directory. On OSX, that’s `Documents/Arduino/`. On linux, that’s just `Arduino/`.
 This link lets us keep the git checkout in a top-level dir we control -- in this case, `$HOME/kaleidoscope` -- rather than buried in a directory owned by Arduino.
+
+## An alternative procedure
+
+1. Install Arduino (OS dependent)
+2. Create a working directory:
+```
+mkdir $HOME/kaleidoscope
+```
+3. Get a copy of the Kaleidoscope core:
+```
+cd $HOME/kaleidoscope
+git clone --recursive --branch v1.22 https://github.com/keyboardio/Arduino-Boards.git
+```
+4. Link the Arduino-Boards directory (OS dependent):
+```
+ln -s $HOME/kaleidoscope/Arduino-Boards $SKETCHBOOK_DIR/hardware/keyboardio/avr
+```
+5. Get a copy of the firmware sketch to work on:
+```
+cd $HOME/kaleidoscope
+git clone https://github.com/keyboardio/Model01-Firmware.git
+```
+6. Build the default firmware:
+```
+cd $HOME/kaleidoscope/Model01-Firmware
+make
+```
+7. Flash the firmware (hold down `prog` and press `enter` when prompted):
+```
+make flash
+```
+8. Edit your sketch file:
+```
+$EDITOR $HOME/kaleidoscope/Model01-Firmware/Model01-Firmware.ino
+```
+If you want to store your changes in GitHub, create a github account, then fork the Model01-Firmware repository. After that, add your repository as a remote on your existing local repository:
+```
+cd $HOME/kaleidoscope/Model01-Firmware
+git remote add <remote-name> <fork-url>
+```
+At some point, you'll probably want to update the version of `Arduino-Boards`, too:
+```
+cd $HOME/kaleidoscope/Arduino-Boards
+git pull
+git submodule update --recursive --remote --init
+```
