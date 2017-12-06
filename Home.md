@@ -62,6 +62,7 @@ It is intended to support both users and developers working with (or contributin
 * [Code of Conduct](https://github.com/keyboardio/Kaleidoscope/blob/master/CODE_OF_CONDUCT.md)
 * [Keyboardio website](http://keyboard.io/)
 * [Keyboardio community forum](https://community.keyboard.io/)
+* [#keyboardio on Freenode IRC](http://webchat.freenode.net/?channels=keyboardio)
 
 </td>
 </table>
