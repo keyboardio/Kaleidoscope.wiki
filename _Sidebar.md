@@ -1,6 +1,6 @@
 [[Keyboardio Model 01 Introduction]]
 
-Configuring Your Keyboardio
+Configuring Your keyboard
 
 - [[Install Arduino support on a Mac]]
 - [[Install Arduino support on Linux]]
