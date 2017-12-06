@@ -47,7 +47,7 @@ It is intended to support both users and developers working with (or contributin
 * [Install on Linux](Install-Arduino-support-on-Linux)
 * [Install on Windows](Install-Arduino-support-on-Windows)
 * [USB Driver on Windows](Installing-USB-Driver-on-Windows)
-* [Edit a Keymap](Edit-A-Keymap)
+* [Change the keyboard layout](Edit-A-Keymap)
 * [Troubleshooting](Troubleshooting-Firmware-Upload-Issues)
 
 </td>
