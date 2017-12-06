@@ -58,6 +58,7 @@ It is intended to support both users and developers working with (or contributin
 * [Chrysalis repo](https://github.com/Lepidopterarium/Chrysalis)
 
 </td><td valign="top">
+
 * [Code of Conduct](https://github.com/keyboardio/Kaleidoscope/blob/master/CODE_OF_CONDUCT.md)
 * [Keyboardio website](http://keyboard.io/)
 * [Keyboardio community forum](https://community.keyboard.io/)
