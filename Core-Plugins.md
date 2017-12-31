@@ -1,4 +1,4 @@
-This is a list of the stable core plugins.
+This is a list of the stable core plugins. Noncore plugins can be found at https://community.keyboard.io/c/programming/Discuss-Kaleidoscope-Plugins-one-thread-per-plugin
 
 <h4>Kaleidoscope-DualUse</h4>
 
