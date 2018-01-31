@@ -26,7 +26,7 @@ git clone --recursive https://github.com/keyboardio/Arduino-Boards.git \
     hardware/keyboardio/avr
 ```
 
-For our more tech-savvy users, it's probably still worth reading through this wiki page to get a senes for the architecture of the firmware, and you may wish to reference the [keycode definitions](Keycode-meanings). We hope you come up with new ideas for customizing Kaleidoscope and let us know about them!
+For our more tech-savvy users, it's probably still worth reading through this wiki page to get a sense for the architecture of the firmware, and you may wish to reference the [keycode definitions](Keycode-meanings). We hope you come up with new ideas for customizing Kaleidoscope and let us know about them!
 
 <h3>Kaleidoscope Firmware Overview</h3>
 
