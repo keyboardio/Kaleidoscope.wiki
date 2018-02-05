@@ -22,7 +22,7 @@ You need to know the COM of the Bootloader. **Do not confuse this with the COM p
 
 ## Part 2: Create the Command to Use
 
-In the examples below, `UserName` is used as a generic name. In your case it will be the actual user name you have on your computer. Similarly the examples use a sketch named `My-Model01-Firmware`. This will vary depending on what you named yur sketch when yuo saved it.
+In the examples below, `UserName` is used as a generic name. In your case it will be the actual user name you have on your computer. Similarly the examples use a sketch named `My-Model01-Firmware`. This will vary depending on what you named your sketch when you saved it.
 
 For those unfamiliar with using command line commands, here is a quick tutorial. Command line commands use what are called switches. They are single case sensitive values that are proceeded by a dash `-` For example the switch `-v` turns on verbose output. Some switches take arguments. These are entered immediately after the switch without a space. For example, giving the `-P` (for port) switch an argument of `COM6` results in `-PCOM6`. Spaces separate switches. So combing the precious two examples we would have `-v -PCOM6`. Because spaces separate switches, an argument cannot contain spaces unless it is quoted. So if we want to pass the value `Charlie Brown` to the example name switch `-N`, we would write `-N"Charlie Brown"`. The instructions below will walk you through creating the command we need. As part of that, it will be quoting some arguments to some of the switches.
 
@@ -57,7 +57,7 @@ There are two options on how yuo can create the command. Either should work.
       ```
       -C"C:\Users\UserName\AppData\Local\Arduino15\packages\arduino\tools\avrdude\6.3.0-arduino9\etc\avrdude.conf"
       ```
-10. The next thing we need to do is to change the COM port. The value in the command may either be that of the "Keyboardio Model 01" (most likely), or the value of the "Keyboardio Model 01 Bootloader", or simply the bootloader. In the [Prerequisite](#prerequisite-determine-bootloader-com-port) section above, you determined the COM port for the bootloader. Edit the command;s `-P` swtch so that it has the COM port of the Bootloader. In this example, the Keyboardio Model 01 is on COM7 and the Bootloader is on COM6. So we change `PCOM7` to -PCOM6`.
+10. The next thing we need to do is to change the COM port. The value in the command may either be that of the "Keyboardio Model 01" (most likely), or the value of the "Keyboardio Model 01 Bootloader", or simply the bootloader. In the [Prerequisite](#prerequisite-determine-bootloader-com-port) section above, you determined the COM port for the bootloader. Edit the command;s `-P` swtch so that it has the COM port of the Bootloader. In this example, the Keyboardio Model 01 is on COM7 and the Bootloader is on COM6. So we change `PCOM7` to `-PCOM6`.
 11. The final switch, `-U`, and its argument is a little different in the syntax it uses.  In addition to a path, it contains some other values delimited with a colon `:`. We are simply going ot quote the full argument in case the path contains spaces. So this:
       ```
       -Uflash:w:C:\Users\UserName\AppData\Local\Temp\arduino_build_313920\My-Model01-Firmware.ino.hex:i
