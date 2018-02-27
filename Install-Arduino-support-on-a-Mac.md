@@ -24,15 +24,15 @@ The Arduino system has been designed to be accessible to people at all skill lev
 
  5. Enter ‘Keyboardio’ into the search box. You will see an entry that says "keyboardio by Keyboardio" click on it to select it, and then click ‘Install’. Once the install completes, click "Close".
 
- 6. the ‘Tools’ menu again, click on ‘Board’ and then click on ‘Keyboardio Model 01’ – You may have to scroll through a long list of other boards to get there.
+ 6. Go into the ‘Tools’ menu again, click on ‘Board’ and then click on ‘Keyboardio Model 01’ – You may have to scroll through a long list of other boards to get there.
 
- 7. the Tools menu again, and scroll down to "Port > ". Select your keyboard. (It may already be selected.)
+ 7. Go into the Tools menu again, and scroll down to "Port > ". Select your keyboard. (It may already be selected.)
 
 <h4>Step Three: Build the default firmware and load it on the Keyboardio</h4>
 
  1.  In the “File” menu, click on the “Examples” submenu. Scroll down to ‘Model01-Firmware’
 
- 2.  While holding down the prog key, click on the right arrow in the sketch window menu bar to compile compile and install.
+ 2.  While holding down the "prog" key on your keyboard, click on the right arrow in the sketch window menu bar to compile and install.
 
  The Model 01's LED's will flash red across the board as the firmware is installed, and then the "LED" key will glow blue. 
 
