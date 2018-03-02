@@ -35,6 +35,6 @@ After initially pressing the `prog` button, either use a clock/timer or count th
 
 While the above mitigation suggestions work most of the time, an alternative and almost surefire way to deal with the timing issue is to upload the firmware via the command line. This breaks the _Upload_ process into two distinct steps -- creating the binary and then uploading it -- rather than a single combined process.
 
-* [Command Line Upload Instructions for Windows](Command-Line-Upload-Instructions-for-Windows.md)
+* [Command Line Upload Instructions for Windows](Command-Line-Upload-Instructions-for-Windows)
 * Command Line Upload Instructions for Mac _PENDING_
 * Command Line Upload Instructions for Linux _PENDING_
