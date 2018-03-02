@@ -1,4 +1,4 @@
-While the mitigation suggestions for time out issues presented on the [Troubleshooting Firmware Upload Issues](Troubleshooting-Firmware-Upload-Issues.md) page work most of the time, an alternative and almost surefire way to deal with the timing issue is to upload the firmware via the command line. This breaks the _Upload_ process into two distinct steps -- creating the binary and then uploading it -- rather than a single combined process.
+While the mitigation suggestions for time out issues presented on the [Troubleshooting Firmware Upload Issues](Troubleshooting-Firmware-Upload-Issues) page work most of the time, an alternative and almost surefire way to deal with the timing issue is to upload the firmware via the command line. This breaks the _Upload_ process into two distinct steps -- creating the binary and then uploading it -- rather than a single combined process.
 
 _If it proves out that people need to use this process frequently, the community is hoping to put together a PowerShell script that will make this process much simpler. In the meantime, this more manual process works._
 
@@ -6,7 +6,7 @@ Once you work through this process, you should only ever need to do [Part 3: Exe
 
 ## Prerequisite: Determine Bootloader COM Port
 
-You need to know the COM of the Bootloader. **Do not confuse this with the COM port of the Keyboardio Model 01 itself.** See the [Verify Bootloader Driver Installation or Determine its COM Port](Installing-USB-Driver-on-Windows.md#verify-bootloader-driver-installation-or-determine-its-com-port) instructions on how to detemine the Bootloader's COM port.
+You need to know the COM of the Bootloader. **Do not confuse this with the COM port of the Keyboardio Model 01 itself.** See the [Verify Bootloader Driver Installation or Determine its COM Port](Installing-USB-Driver-on-Windows#verify-bootloader-driver-installation-or-determine-its-com-port) instructions on how to detemine the Bootloader's COM port.
 
 ## Part 1: Create the Binary
 
@@ -29,7 +29,7 @@ For those unfamiliar with using command line commands, here is a quick tutorial.
 There are two options on how yuo can create the command. Either should work.
 
 ### Option 1: Copy the command from upload output
-1. Be sure that Verbose Output is turned on for the Upload process. See [Turn on Verbose Upload Output](Troubleshooting-Firmware-Upload-Issues.md#turn-on-verbose-upload-output)
+1. Be sure that Verbose Output is turned on for the Upload process. See [Turn on Verbose Upload Output](Troubleshooting-Firmware-Upload-Issues#turn-on-verbose-upload-output)
 2. Run the _Upload_ process from the Arduino IDE (It's ok is this step fails. We just need to copy a line from the output.)
 3. After the process completes, scroll through the output. After a series of lines that read similar to `PORTS {COM1, COM7, } / {COM1, COM7, } => {}` (the port values may differ) will be a long line that is the command used to do the upload. It will look _similar_ to this:
     ```
