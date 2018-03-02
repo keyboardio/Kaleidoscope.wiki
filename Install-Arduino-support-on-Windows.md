@@ -58,7 +58,7 @@ For Windows 7, 8, and 8.1, please follow the instructions on the [Installing USB
 
    Hold down the prog key which is in the upper left of the keyboard, and then click on the right arrow in the sketch window menu bar to install.
 
-   If it's successful, the Model 01's LED's will flash red across the board as the firmware is installed, and then the "LED" key will glow blue. You may also see messages that "the device "Model 01 is undergoing additional configuration." If you have any problem, see the [Troubleshooting Firmware Upload Issues](Troubleshooting-Firmware-Upload-Issues.md) page.
+   If it's successful, the Model 01's LED's will flash red across the board as the firmware is installed, and then the "LED" key will glow blue. You may also see messages that "the device "Model 01 is undergoing additional configuration." If you have any problem, see the [Troubleshooting Firmware Upload Issues](Troubleshooting-Firmware-Upload-Issues) page.
 
    **Congrats, you've just installed the latest firmware!!**
 
