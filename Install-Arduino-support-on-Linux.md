@@ -30,7 +30,7 @@ If you see dialout in the list, you're good to go. If you don't, you'll have to 
 
 ```sh
 $ sudo adduser $USER dialout
-$ su -  $USER
+$ newgrp dialout   # or su - $USER, or log out and in again
 ```
 
 On Arch linux, Manjaro linux, and probably other Arch derivatives, the group for the device access is `uucp`. To add yourself to this group if necessary, use
