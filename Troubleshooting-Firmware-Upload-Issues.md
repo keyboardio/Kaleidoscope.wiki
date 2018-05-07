@@ -38,3 +38,17 @@ While the above mitigation suggestions work most of the time, an alternative and
 * [Command Line Upload Instructions for Windows](Command-Line-Upload-Instructions-for-Windows)
 * Command Line Upload Instructions for Mac _PENDING_
 * Command Line Upload Instructions for Linux _PENDING_
+
+## Issue: Help, I bricked my Model01 with bad firmware!
+
+First of all: do not worry! It is **very** hard to completely brick a Model01!
+
+If you managed to flash a firmware that does not function properly, which prevents you from flashing the normal way, that's no problem: there's a way to flash still, and it requires no extra hardware, nor disassembly, nor anything drastic like that!
+
+Take a known-good firmware, like the factory one, or go back to a version of your sketch that used to work. Compile it, if you have to, but before flashing it the usual way, pull the keyboard out from the computer. Before plugging it back in, press and hold the `PROG` key, and continue holding it even after you plugged the board back. Then, flash it as per usual.
+
+The trick here is that the boot loader of the Model01 is set up in such a way that if it detects `PROG` being held when the board is plugged in, it will not load the firmware flashed onto it. This way, a buggy firmware can't crash, can't prevent you from entering programming mode. Therefore, you can flash a known-good firmware, and start figuring out what caused the issue.
+
+If this method still does not work, you still don't have to panic: there are other ways to fix your keyboard. There's a reset button hidden below the enclosure, for example. You can press that at any time to reboot into the bootloader, you don't have to hold it either.
+
+As long as you can put the keyboard into programmable mode, you can fix any bad firmware you may have flashed.
