@@ -17,8 +17,9 @@ Advanced Topics
 
 Developing for Kaleidoscope
 - [[Design Philosophy]]
-- [[firmware functionality testing]]
-- [[Develop interdependent Kaleidoscope Plugins]]
+- [[Firmware Functionality Testing]]
+- [[Develop Interdependent Kaleidoscope Plugins]]
+- [Kaleidoscope C++ Coding Style Guide](https://github.com/keyboardio/Kaleidoscope/blob/master/doc/CODING_STYLE.md)
 
 Reference docs
 
