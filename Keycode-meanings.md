@@ -24,4 +24,4 @@ In addition, as long as you have Macros enabled, any of the standard modifiers
 
 can be used to add chorded keys to your keymap.
 
-e.g. LCTRL(LALT(Key_Delete)) can be used to created chorded combinations. The innermost bracket must be of the standard format as taken from the above key definitions, and all other modifiers must be from the bullets above and in that format. This does allow you to create single keys for multiple modifiers, e.g. LCTRL(LALT(LSHIFT(Key_LeftGui))), when held, would have the effect of all left modifiers at once.
+e.g. LCTRL(LALT(Key_Delete)) can be used to add control-alt-delete as a single key to your keymap, should you wish. The innermost bracket must be of the standard format as taken from the above key definitions, and all other modifiers must be from the bullets above and in that format. This does allow you to create single keys for multiple modifiers, e.g. LCTRL(LALT(LSHIFT(Key_LeftGui))), when held, would have the effect of all left modifiers at once.
