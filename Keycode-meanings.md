@@ -11,3 +11,17 @@ Eventually there should be a helpful table here with good definitions for the co
  - A wide range of key codes for controlling consumer electronics, most of which are probably not relevant, are in this file:  
 
     [key_defs_consumerctl.h](https://github.com/keyboardio/Kaleidoscope/blob/master/src/key_defs_consumerctl.h)
+
+In addition, as long as you have Macros enabled, any of the standard modifiers
+* LCTRL
+* LSHIFT
+* LALT
+* LGUI
+* RCTRL
+* RSHIFT
+* RALT
+* RGUI
+
+can be used to add chorded keys to your keymap.
+
+e.g. LCTRL(LALT(Key_Delete)) can be used to created chorded combinations. The innermost bracket must be of the standard format as taken from the above key definitions, and all other modifiers must be from the bullets above and in that format. This does allow you to create single keys for multiple modifiers, e.g. LCTRL(LALT(LSHIFT(Key_LeftGui))), when held, would have the effect of all left modifiers at once.
