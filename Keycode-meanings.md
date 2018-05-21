@@ -12,16 +12,6 @@ Eventually there should be a helpful table here with good definitions for the co
 
     [key_defs_consumerctl.h](https://github.com/keyboardio/Kaleidoscope/blob/master/src/key_defs_consumerctl.h)
 
-In addition, as long as you have Macros enabled, any of the standard modifiers
-* LCTRL
-* LSHIFT
-* LALT
-* LGUI
-* RCTRL
-* RSHIFT
-* RALT
-* RGUI
+## In-keymap chorded keys
 
-can be used to add chorded keys to your keymap.
-
-e.g. LCTRL(LALT(Key_Delete)) can be used to add control-alt-delete as a single key to your keymap, should you wish. The innermost bracket must be of the standard format as taken from the above key definitions, and all other modifiers must be from the bullets above and in that format. This does allow you to create single keys for multiple modifiers, e.g. LCTRL(LALT(LSHIFT(Key_LeftGui))), when held, would have the effect of all left modifiers at once.
+In addition, the keys in `key_defs_keyboard.h` can be augmented with modifier macros: `LCTRL()`, `LSHIFT()`, `LALT()`, `LGUI()` and `RALT()` to add chorded keys to your keymap. For example `LCTRL(LALT(Key_Delete))` can be used to add control-alt-delete as a single key to your keymap, should you wish. The innermost bracket must be of the standard format as taken from the above key definitions, and all other modifiers must be from the aforementioned list, and in that format. This does allow you to create single keys for multiple modifiers, e.g. `LCTRL(LALT(LSHIFT(Key_LeftGui)))`, when held, would have the effect of all left modifiers at once. These modifier macros only work for standard keys! When applied to any key provided by a plugin, they will have no effect.
