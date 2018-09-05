@@ -22,8 +22,8 @@ mkdir -p hardware/keyboardio
 
 ## ..then clone the hardware definitions to make them available to
 ## the arduino environment:
-git clone --recursive https://github.com/keyboardio/Arduino-Boards.git \
-    hardware/keyboardio/avr
+git clone --recursive https://github.com/keyboardio/Kaleidoscope-Bundle-Keyboardio.git \
+    hardware/keyboardio
 ```
 
 For our more tech-savvy users, it's probably still worth reading through this wiki page to get a sense for the architecture of the firmware, and you may wish to reference the [keycode definitions](Keycode-meanings). We hope you come up with new ideas for customizing Kaleidoscope and let us know about them!
