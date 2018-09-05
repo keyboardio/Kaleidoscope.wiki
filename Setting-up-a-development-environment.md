@@ -19,8 +19,7 @@ At this point, you should have a directory structure like this:
 $HOME 
     |____ kaleidoscope (note lower-case k)
     |     \
-    |      |--- Arduino-Boards
-    |      |--- Kaleidoscope (upper-case k) 
+    |      |--- Kaleidoscope-Bundle-Keyboardio
     |      |--- Model01-Firmware
     |
     |----Documents
@@ -34,7 +33,7 @@ $HOME
 
 *TODO* - you shouldn't have a separate checkout of Kaleidoscope
 
-2. You will also have a link from `$HOME/kaleidoscope/Arduino-Boards` to `$HOME/Documents/Arduino/hardware/keyboardio/avr` (Why? See below.) *TODO*: Instead of a forward reference, integrate the content here or just remove it. This makes the docs platform specific when they may not otherwise need to be, as the item covered here is covered in the referenced docs
+2. You will also have a link from `$HOME/kaleidoscope/Kaleidoscope-Bundle-Keyboardio` to `$HOME/Documents/Arduino/hardware/keyboardio` (Why? See below.) *TODO*: Instead of a forward reference, integrate the content here or just remove it. This makes the docs platform specific when they may not otherwise need to be, as the item covered here is covered in the referenced docs
 3. `cd Model01-Firmware`
 4. `make flash`. When you get the `Press ENTER to continue` prompt, hold down the `Prog` key on your keyboard, then press enter, and release the prog key. You should see red leds light up along the left half of your keyboard. When that command completes, the board should have the new layout.  *TODO* The workflow as presented doesn't actually change the layout.
  
@@ -58,7 +57,7 @@ Modify your local copy to your heart's content, and push your changes to github 
 
 
 ### Some explanations
-Q: Why link from `$HOME/..../Arduino-Boards` into `$HOME/Documents/Arduino/hardware/keyboardio/avr`?
+Q: Why link from `$HOME/..../Kaleidoscope-Bundle-Keyboardio` into `$HOME/Documents/Arduino/hardware/keyboardio`?
 
 A: Most people like to keep their git checkouts in one top-level directory like `~/src`, but Arduino has two specific places it will look for hardware definitions:
 1. One is their boards manager directory. 
@@ -75,11 +74,11 @@ mkdir $HOME/kaleidoscope
 3. Get a copy of the Kaleidoscope core:
 ```
 cd $HOME/kaleidoscope
-git clone --recursive --branch v1.22 https://github.com/keyboardio/Arduino-Boards.git
+git clone --recursive --branch v1.22 https://github.com/keyboardio/Kaleidoscope-Bundle-Keyboardio.git
 ```
-4. Link the Arduino-Boards directory (OS dependent):
+4. Link the Kaleidoscope-Bundle-Keyboardio directory (OS dependent):
 ```
-ln -s $HOME/kaleidoscope/Arduino-Boards $SKETCHBOOK_DIR/hardware/keyboardio/avr
+ln -s $HOME/kaleidoscope/Kaleidoscope-Bundle-Keyboardio $SKETCHBOOK_DIR/hardware/keyboardio
 ```
 5. Get a copy of the firmware sketch to work on:
 ```
@@ -104,9 +103,9 @@ If you want to store your changes in GitHub, create a github account, then fork 
 cd $HOME/kaleidoscope/Model01-Firmware
 git remote add <remote-name> <fork-url>
 ```
-At some point, you'll probably want to update the version of `Arduino-Boards`, too:
+At some point, you'll probably want to update the version of `Kaleidoscope-Bundle-Keyboardio`, too:
 ```
-cd $HOME/kaleidoscope/Arduino-Boards
+cd $HOME/kaleidoscope/Kaleidoscope-Bundle-Keyboardio
 git pull
 git submodule update --recursive --remote --init
 ```
