@@ -12,7 +12,7 @@ For Windows 7, 8, and 8.1, please follow the instructions on the [Installing USB
 
 2. Click on Windows Installer to download the correct version.
 
-   Or get it from the [Windows store](https://www.microsoft.com/store/apps/9nblggh4rsd8?ocid=badge).
+   Note, some users have had difficulties with the Windows store version of the Arduino IDE. You are advised to use the Windows installer.
 
    _**Note:** This tutorial has been written using Windows 10._
 
