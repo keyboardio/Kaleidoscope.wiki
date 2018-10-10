@@ -12,9 +12,10 @@ For Windows 7, 8, and 8.1, please follow the instructions on the [Installing USB
 
 2. Click on Windows Installer to download the correct version.
 
-   Note, some users have had difficulties with the Windows store version of the Arduino IDE. You are advised to use the Windows installer.
+   
 
-   _**Note:** This tutorial has been written using Windows 10._
+   _**Notes:** This tutorial has been written using Windows 10._
+   _Some users have had difficulties with the Windows store version of the Arduino IDE. You are advised to use the Windows installer._
 
 <h4>Step Two: Install support for your keyboard into the IDE</h4>
 
