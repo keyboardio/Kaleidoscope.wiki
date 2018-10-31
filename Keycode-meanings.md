@@ -2,7 +2,7 @@ Eventually there should be a helpful table here with good definitions for the co
 
  - Most of the common keyboard key codes are here: 
    
-   [key_defs_keyboard.h] https://github.com/keyboardio/Kaleidoscope/blob/master/src/kaleidoscope/key_defs_keyboard.h
+   [key_defs_keyboard.h](https://github.com/keyboardio/Kaleidoscope/blob/master/src/kaleidoscope/key_defs_keyboard.h)
 
  - Key codes for system tasks like shutting down, switching windows, and moving through menus are here: 
     
