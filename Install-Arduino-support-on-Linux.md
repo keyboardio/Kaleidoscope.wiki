@@ -18,6 +18,7 @@ The Arduino system has been designed to be accessible to people at all skill lev
     ```sh
     $ wget https://raw.githubusercontent.com/keyboardio/Kaleidoscope/master/etc/99-kaleidoscope.rules
     $ sudo cp 99-kaleidoscope.rules /etc/udev/rules.d
+    $ sudo /etc/init.d/udev reload
     ```
 
 4. Then disconnect and reconnect the keyboard for that change to take effect.
