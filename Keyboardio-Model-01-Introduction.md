@@ -44,7 +44,7 @@ _**NOTE:** There's a reference to all the available keycodes here: [keycode defi
 
 <h4>Keymaps</h4>
 
-Keymaps are the way Kaleidoscope defines what happens when a key is pressed. They are defined in .ino files that are used as configuration files when you build your firmware. They are a block of comma separated values, one value for each key location on the keyboard. For instance, the `QWERTY` map looks like this:
+Keymaps are the way Kaleidoscope defines what happens when a key is pressed. They are defined in .ino files that are used as configuration files when you build your firmware. They are a block of comma-separated values, one value for each key location on the keyboard. For instance, the `QWERTY` map looks like this:
 
 ```shell
   [QWERTY] = KEYMAP_STACKED
