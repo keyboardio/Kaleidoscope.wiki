@@ -38,7 +38,7 @@ Keyboards work by receiving your keypresses and translating them into "keycodes.
 
  * Press the `PGUP` key, and the cursor will move up a page in the document.
 
-In order to change what happens when you press a key on your keyboard, you will need to edit the firmware configuration file to change the keycode that specific key sends to your computer's operating system when you press it. To put it a bit more succinctly, you will edit a keymap. By having this logic on your keyboard itself you can bring your customizations with you to any machine you use with your keyboard.
+In order to change what happens when you press a key on your keyboard, you will need to edit the firmware configuration file to change the keycode that specific key sends to your computer's operating system when you press it. To put it a bit more succinctly, you will edit a keymap. By having this logic on your keyboard itself, you can bring your customizations with you to any machine you use with your keyboard.
 
 _**NOTE:** There's a reference to all the available keycodes here: [keycode definitions](Keycode-meanings)_
 
