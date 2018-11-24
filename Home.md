@@ -63,6 +63,7 @@ It is intended to support both users and developers working with (or contributin
 * [Keyboardio website](http://keyboard.io/)
 * [Keyboardio community forum](https://community.keyboard.io/)
 * [#keyboardio on Freenode IRC](http://webchat.freenode.net/?channels=keyboardio)
+* [Keyboardio on Discord](https://discord.gg/4az77sf)
 
 </td>
 </table>
