@@ -2,7 +2,7 @@
 
 The Model 01 was built for uncompromising typists like you—those who love to experiment, create, perfect, and share inspiration. It was designed to be configured and extended by people just like you. What makes that possible is the hardware platform, which is built around an Arduino, and the firmware, called Kaleidoscope, which has been built to be both accessible to novices and powerful enough to please even the most demanding keyboard hackers. There are already dozens of plugins and LED effects being created by talented folks who are refining their keyboarding experience, and sharing their work with the rest of us. 
 
-In our community forum you will find folks both experienced and others who are new to programming. Your questions and triumphs will be welcomed and celebrated. This is a great first-stop for any issues or questions you may have when customizing your keyboard. We are happy to help you get your keyboard exactly the way you want it, and most likely there are improvements to your keyboarding experience that you have never even dreamed were possible. You can find the community here:
+In our community forum you will find experienced folks, and others new to programming. Your questions and triumphs will be welcomed and celebrated. This is a great first-stop for any issues or questions you may have when customizing your keyboard. We are happy to help you get your keyboard exactly the way you want it, and most likely there are improvements to your keyboarding experience that you have never even dreamed were possible. You can find the community here:
 
 https://community.keyboard.io/
 
