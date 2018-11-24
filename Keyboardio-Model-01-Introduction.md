@@ -62,7 +62,7 @@ Keymaps are the way Kaleidoscope defines what happens when a key is pressed. The
    Key_RightShift, Key_LeftAlt, Key_Spacebar, Key_RightControl,
    ShiftToLayer(FUNCTION)),
 ```
-If you look at it and your keyboard it maps to the rows and columns of the left and right halves of the Model 01.
+Comparing the keymap to your keyboard, it maps to the rows and columns of the left and right halves of the Model 01.
 
 There are a number of ways a location in the keymap can be defined:
 
