@@ -29,6 +29,7 @@ The Arduino system has been designed to be accessible to people at all skill lev
       add path 'usb/*' mode 0660 group operator
       add path 'ugen*' mode 0660 group operator
       add path 'da*' mode 0660 group operator
+      EOM
       ```
 
    c. Update `/etc/rc.conf` to use the new devfs rule as the system rule:
