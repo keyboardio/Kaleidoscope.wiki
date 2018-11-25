@@ -7,6 +7,7 @@ Configuring Your keyboard
 - [[Install Arduino support on Windows]]
     - [[Installing USB Driver on Windows]]
     - [[Command Line Upload Instructions for Windows]]
+- [[Install Arduino support on FreeBSD]]
 - [[Edit A Keymap]]
 - [[Troubleshooting Firmware Upload Issues]]
 - [[Mac Keyboard Assistant]]
