@@ -22,13 +22,12 @@ The Arduino system has been designed to be accessible to people at all skill lev
       ```sh
       $ cat << EOM >> /etc/devfs.rules
       #
-      # Allow operators access to usb/da devices.
+      # Allow operators access to usb devices.
       #
       [operator_usb=5]
       add path usbctl mode 0660 group operator
       add path 'usb/*' mode 0660 group operator
       add path 'ugen*' mode 0660 group operator
-      add path 'da*' mode 0660 group operator
       EOM
       ```
 
