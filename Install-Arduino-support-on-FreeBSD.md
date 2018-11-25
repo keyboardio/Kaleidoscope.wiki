@@ -20,7 +20,7 @@ The Arduino system has been designed to be accessible to people at all skill lev
    b. Add devfs rules for write access for operator to USB devices:
 
       ```sh
-      $ cat <<< EOM >> /etc/devfs.rules
+      $ cat << EOM >> /etc/devfs.rules
       #
       # Allow operators access to usb/da devices.
       #
