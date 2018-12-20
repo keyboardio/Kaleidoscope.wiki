@@ -1,1 +1,30 @@
-placeholder
+This is a best-effort collection of third party plugins available for Kaleidoscope, collected from the [Plugin subsection](https://community.keyboard.io/c/programming/Discuss-Kaleidoscope-Plugins-one-thread-per-plugin) of the forums, and by searching GitHub. This is merely a list, please visit the individual plugins for more information about them!
+
+Known third party plugins, in alphabetical order:
+
+* [Kaleidoscope-AdhocMacros](https://github.com/christo-auer/Kaleidoscope-AdhocMacros)
+* [Kaleidoscope-AdjustableLatencyJitter](https://github.com/Dygmalab/Kaleidoscope-AdjustableLatencyJitter)
+* [Kaleidoscope-BetterShifting](https://github.com/tiltowait/Kaleidoscope-BetterShifting)
+* [Kaleidoscope-CapsLock](https://github.com/donfeduardo/Kaleidoscope-CapsLock)
+* [Kaleidoscope-EEPROM-Macros](https://github.com/Dygmalab/Kaleidoscope-EEPROM-Macros)
+* [Kaleidoscope-Focus-Version](https://git.madhouse-project.org/algernon/Kaleidoscope-Focus-Version)
+* [Kaleidoscope-LangPack-European](https://github.com/algernon/Kaleidoscope-LangPack-European)
+* [Kaleidoscope-LangPack-German](https://github.com/jjochen/Kaleidoscope-LangPack-German)
+* [Kaleidoscope-LangPack-Hungarian](https://github.com/algernon/Kaleidoscope-LangPack-Hungarian)
+* [Kaleidoscope-LayerHighlighter](https://github.com/bjc/Kaleidoscope-LayerHighlighter)
+* [Kaleidoscope-LEDEffect-Borealis](https://github.com/algernon/Kaleidoscope-LEDEffect-Borealis)
+* [Kaleidoscope-LEDEffect-DigitalRain](https://github.com/tremby/Kaleidoscope-LEDEffect-DigitalRain)
+* [Kaleidoscope-LEDEffect-FunctionalColor](https://github.com/jdlien/Kaleidoscope-LEDEffect-FunctionalColor)
+* [Kaleidoscope-LEDEffect-HomeKeys](https://github.com/Javaru/Kaleidoscope-LEDEffect-HomeKeys)
+* [Kaleidoscope-LED-Fire](https://github.com/kevinr/Kaleidoscope-LED-Fire)
+* [Kaleidoscope-LED-LetterGuesser](https://github.com/cdisselkoen/Kaleidoscope-LED-LetterGuesser)
+* [Kaleidoscope-LEDToggle](https://github.com/jjochen/Kaleidoscope-LEDToggle)
+* [Kaleidoscope-LED-Wavepool](https://github.com/ToyKeeper/Kaleidoscope-LED-Wavepool)
+* [Kaleidoscope-MacrosOnTheFly](https://github.com/cdisselkoen/Kaleidoscope-MacrosOnTheFly)
+* [Kaleidoscope-ModifierLayers](https://github.com/nikitakit/Kaleidoscope-ModifierLayers)
+* [Kaleidoscope-ModRight](https://github.com/genehack/Kaleidoscope-ModRight)
+* [Kaleidoscope-Papageno](https://github.com/noseglasses/Kaleidoscope-Papageno)
+* [Kaleidoscope-PrefixLayer](https://github.com/jamesnvc/Kaleidoscope-PrefixLayer)
+* [Kaleidoscope-StickyMouseButtons](https://github.com/jamadagni/Kaleidoscope-StickyMouseButtons)
+* [Kaleidoscope-TimeKeeper](https://github.com/jjochen/Kaleidoscope-Timekeeper)
+* [Kaleidoscope-ToIfAlone](https://github.com/jamesnvc/Kaleidoscope-ToIfAlone)
