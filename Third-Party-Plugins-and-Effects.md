@@ -19,7 +19,6 @@ Known third party plugins, in alphabetical order:
 * [Kaleidoscope-LED-Fire](https://github.com/kevinr/Kaleidoscope-LED-Fire)
 * [Kaleidoscope-LED-LetterGuesser](https://github.com/cdisselkoen/Kaleidoscope-LED-LetterGuesser)
 * [Kaleidoscope-LEDToggle](https://github.com/jjochen/Kaleidoscope-LEDToggle)
-* [Kaleidoscope-LED-Wavepool](https://github.com/ToyKeeper/Kaleidoscope-LED-Wavepool)
 * [Kaleidoscope-MacrosOnTheFly](https://github.com/cdisselkoen/Kaleidoscope-MacrosOnTheFly)
 * [Kaleidoscope-ModifierLayers](https://github.com/nikitakit/Kaleidoscope-ModifierLayers)
 * [Kaleidoscope-ModRight](https://github.com/genehack/Kaleidoscope-ModRight)
