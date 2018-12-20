@@ -26,6 +26,7 @@ Reference docs
 
 - [[Core LED Effects]]
 - [[Core Plugins]]
+- [[Third Party Plugins and Effects]]
 - [[Keycode meanings]]
 - [[Default Model 01 QWERTY Layout]]
 - [[Common Alternate Layouts]]
