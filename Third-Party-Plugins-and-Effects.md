@@ -5,6 +5,7 @@ Known third party plugins, in alphabetical order:
 * [Kaleidoscope-AdhocMacros](https://github.com/christo-auer/Kaleidoscope-AdhocMacros)
 * [Kaleidoscope-AdjustableLatencyJitter](https://github.com/Dygmalab/Kaleidoscope-AdjustableLatencyJitter)
 * [Kaleidoscope-BetterShifting](https://github.com/tiltowait/Kaleidoscope-BetterShifting)
+* [Kaleidoscope-BlankPlugin](https://github.com/tiltowait/Kaleidoscope-BlankPlugin)
 * [Kaleidoscope-CapsLock](https://github.com/donfeduardo/Kaleidoscope-CapsLock)
 * [Kaleidoscope-EEPROM-Macros](https://github.com/Dygmalab/Kaleidoscope-EEPROM-Macros)
 * [Kaleidoscope-Focus-Version](https://git.madhouse-project.org/algernon/Kaleidoscope-Focus-Version)
