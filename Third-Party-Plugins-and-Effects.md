@@ -4,7 +4,6 @@ Known third party plugins, in alphabetical order:
 
 * [Kaleidoscope-AdhocMacros](https://github.com/christo-auer/Kaleidoscope-AdhocMacros)
 * [Kaleidoscope-AdjustableLatencyJitter](https://github.com/Dygmalab/Kaleidoscope-AdjustableLatencyJitter)
-* [Kaleidoscope-ProperShifting](https://github.com/tiltowait/Kaleidoscope-ProperShifting)
 * [Kaleidoscope-BlankPlugin](https://github.com/tiltowait/Kaleidoscope-BlankPlugin)
 * [Kaleidoscope-CapsLock](https://github.com/donfeduardo/Kaleidoscope-CapsLock)
 * [Kaleidoscope-EEPROM-Macros](https://github.com/Dygmalab/Kaleidoscope-EEPROM-Macros)
@@ -25,6 +24,7 @@ Known third party plugins, in alphabetical order:
 * [Kaleidoscope-ModRight](https://github.com/genehack/Kaleidoscope-ModRight)
 * [Kaleidoscope-Papageno](https://github.com/noseglasses/Kaleidoscope-Papageno)
 * [Kaleidoscope-PrefixLayer](https://github.com/jamesnvc/Kaleidoscope-PrefixLayer)
+* [Kaleidoscope-ProperShifting](https://github.com/tiltowait/Kaleidoscope-ProperShifting)
 * [Kaleidoscope-StickyMouseButtons](https://github.com/jamadagni/Kaleidoscope-StickyMouseButtons)
 * [Kaleidoscope-TimeKeeper](https://github.com/jjochen/Kaleidoscope-Timekeeper)
 * [Kaleidoscope-ToIfAlone](https://github.com/jamesnvc/Kaleidoscope-ToIfAlone)
