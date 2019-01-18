@@ -2,7 +2,7 @@
 
 Configuring Your keyboard
 - [Introduction](Keyboardio-Model-01-Introduction)
-- [[Install Arduino IDE]]
+- [[Install Arduino]]
 - [[Edit A Keymap]]
 - [[Troubleshooting Firmware Upload Issues]]
 - [[Mac Keyboard Assistant]]
