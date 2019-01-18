@@ -2,15 +2,15 @@ The Arduino system has been designed to be accessible to people at all skill lev
 
 <h4>Step One: Set up the Arduino IDE</h4>
 
- 1. Download the Arduino IDE install package from:
+ 1. Download the Arduino IDE install package from https://www.arduino.cc/en/Main/Software
 
- https://www.arduino.cc/en/Main/Software
+As of this writing, the latest version is v1.8.8, which you can download from https://www.arduino.cc/download_handler.php?f=/arduino-1.8.8-macosx.zip
 
- 2. Click on your operating system name to download the correct version.
+ 2. Double-click "arduino-1.8.x-macos.zip" to uncompress the Arduino IDE. 
 
-  _**Note:** This tutorial has been written using the Mac version._
+ 3. Move Arduino.app from your `Downloads` folder to your Applications folder.
 
- 3. Install the Arduino IDE. On a mac the application is called "Arduino.app". You probably want to put it in your Applications directory. 
+ 4. Double-click on Arduino.app to start it.
 
 <h4>Step Two: Install support for your keyboard into the IDE</h4>
 
@@ -18,14 +18,18 @@ The Arduino system has been designed to be accessible to people at all skill lev
 
  2. Open the “Arduino” menu and click on “Preferences”
 
- 3. At the bottom of the "Settings" tab is the 'Additional Board Manager URLs' box. Paste this into it:  https://raw.githubusercontent.com/keyboardio/boardsmanager/master/package_keyboardio_index.json then click ‘OK’ to close the dialog
+ 3. At the bottom of the "Settings" tab is the 'Additional Board Manager URLs' box. Paste this into it:  
 
- 4. Go into the ‘Tools’ menu, click on ‘Board’ and then click on ‘Boards Manager’
+  https://raw.githubusercontent.com/keyboardio/boardsmanager/master/package_keyboardio_index.json 
 
- 5. Enter ‘Keyboardio’ into the search box. You will see an entry that says "keyboardio by Keyboardio" click on it to select it, and then click ‘Install’. Once the install completes, click "Close".
+ 4. Click ‘OK’ to close the dialog
 
- 6. Go into the ‘Tools’ menu again, click on ‘Board’ and then click on ‘Keyboardio Model 01’ – You may have to scroll through a long list of other boards to get there.
+ 5. Go into the ‘Tools’ menu, click on ‘Board’ and then click on ‘Boards Manager’
 
- 7. Go into the Tools menu again, and scroll down to "Port > ". Select your keyboard. (It may already be selected.)
+ 6. Enter ‘Keyboardio’ into the search box. You will see an entry that says "keyboardio by Keyboardio" click on it to select it, and then click ‘Install’. Once the install completes, click "Close".
+
+ 7. Go into the ‘Tools’ menu again, click on ‘Board’ and then click on ‘Keyboardio Model 01’ – You may have to scroll through a long list of other boards to get there.
+
+ 8. Go into the Tools menu again, and scroll down to "Port > ". Select your keyboard. (It may already be selected.)
 
 Next step: [Install the latest firmware on your keyboard](Install-latest-firmware)
