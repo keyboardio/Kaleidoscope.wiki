@@ -5,6 +5,8 @@
 2. On Windows or Linux: Open the "File" menu, and click on "Preferences." 
    On a Mac: Open the "Arduino" menu, and click on "Preferences."
 
+![](images/open-preferences.png)
+
 3. At the bottom of the "Settings" tab is a box labeled 'Additional Board Manager URLs'. Paste this into the box:
 
    ```
