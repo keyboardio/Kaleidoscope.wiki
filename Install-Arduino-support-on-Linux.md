@@ -69,14 +69,4 @@ At this point you have two options. The first option, which is described below, 
 
  7. Go into the Tools menu again, and scroll down to "Port > ". Select your keyboard. (It may already be selected.)
 
-<h4>Step Three: Build the default firmware and load it on the Keyboardio</h4>
-
- 1.  In the “File” menu, click on the “Examples” submenu. Scroll down to ‘Model01-Firmware’
-
- 2.  While holding down the "prog" key on your keyboard, click on the right arrow in the sketch window menu bar to compile and install.
-
- The Model 01's LED's will flash red across the board as the firmware is installed, and then the "LED" key will glow blue. 
-
-**Congrats, you've just installed the latest firmware!!**
-
-Next step: [Edit a Keymap](Edit-a-keymap)
+Next step: [Install the latest firmware on your keyboard](Install-latest-firmware)
