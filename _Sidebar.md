@@ -1,13 +1,8 @@
 [[Keyboardio Model 01 Introduction]]
 
 Configuring Your keyboard
-
-- [[Install Arduino support on a Mac]]
-- [[Install Arduino support on Linux]]
-- [[Install Arduino support on Windows]]
-    - [[Installing USB Driver on Windows]]
-    - [[Command Line Upload Instructions for Windows]]
-- [[Install Arduino support on FreeBSD]]
+- [Introduction](Keyboardio-Model-01-Introduction)
+- [[Install Arduino IDE]]
 - [[Edit A Keymap]]
 - [[Troubleshooting Firmware Upload Issues]]
 - [[Mac Keyboard Assistant]]
