@@ -36,10 +36,7 @@ It is intended to support both users and developers working with (or contributin
 <td valign="top">
 
 * [Introduction](Keyboardio-Model-01-Introduction)
-* [Install on Mac](Install-Arduino-support-on-a-Mac)
-* [Install on Linux](Install-Arduino-support-on-Linux)
-* [Install on Windows](Install-Arduino-support-on-Windows)
-* [USB Driver on Windows](Installing-USB-Driver-on-Windows)
+* [Install Arduino IDE](Install-Arduino)
 * [Change the keyboard layout](Edit-A-Keymap)
 * [Troubleshooting](Troubleshooting-Firmware-Upload-Issues)
 
