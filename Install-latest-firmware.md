@@ -6,7 +6,7 @@ If you haven't yet gotten the Arduino IDE set up, take a few minutes [to do that
 
 1. Open the Arduino IDE's "File" menu, and click on the "Examples" submenu. Scroll down to 'Model01-Firmware'
 
-[](images/arduino-setup/select-model-01-firmware.png)
+![](images/arduino-setup/select-model-01-firmware.png)
 
 Arduino will open a new window with the firmware configuration sketch at the top with a white background above green "status message" bar, which is itself above a black message log section at the bottom, where you can see detailed logs about what Arduino's doing.
 
@@ -14,34 +14,32 @@ _**Note:**  Even if you're excited to start customizing your keyboard's firmware
 
 2. Click on the check mark icon below "File" to build your firmware. 
 
-[](images/arduino-setup/verify-model-01-firmware.png)
+![](images/arduino-setup/verify-model-01-firmware.png)
 
 If the firmware builds ok, Arduino will report "Done Compiling" in the green status bar.
 
-[](images/arduino-setup/verify-ok.png)
+![](images/arduino-setup/verify-ok.png)
 
 If something goes, wrong, the status bar will turn orange and contain an error message. Additionally, there may be text in the black message log with more details about the errors.  At this point, it may be helpful to expand the message log so that you can see a bit more about what's going on.
 
 
-[](images/arduino-setup/verify-failed.png)
+![](images/arduino-setup/verify-failed.png)
 
 *Don't Panic. It's not your fault.*
 
-If the error message doesn't make any sense to you, you have a few options for support:
-
-[Getting Help](Getting-help)
+[See a list of ways to get help](Getting-help).
 
 3. Install your new firmware on your keyboard.
 
   Hold down the PROG key (in the upper left of the keyboard), and then, without releasing it, click on the "right arrow" button in the sketch window menu bar. This will start the firmware install.
 
 
-[](images/arduino-setup/press-prog.png)
+![](images/arduino-setup/press-prog.png)
  
-[](images/arduino-setup/upload-sketch.png)
+![](images/arduino-setup/upload-sketch.png)
 
 
-   If it's successful, the Model 01's LED's will flash red across the board as the firmware is installed, and then the "LED" key will glow blue. 
+If everything goes ok, the Model 01's LED's will flash red across the board as the firmware is installed, and then the "LED" key will glow blue. 
 
 On Windows, you may also see message "the device "Model 01 is undergoing additional configuration." 
 
