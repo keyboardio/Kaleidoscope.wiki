@@ -1,8 +1,13 @@
 [[Keyboardio Model 01 Introduction]]
 
-Configuring Your keyboard
+Customizing and updating Your keyboard
 - [[Install Arduino]]
-- [[Edit A Keymap]]
+- [[Add keyboard support to Arduino]]
+- [[Install the latest firmware|Install-latest-firmware]]
+- [[Change your key layout|Edit-A-Keymap]]
+
+
+Troubleshooting
 - [[Troubleshooting Firmware Upload Issues]]
 - [[Mac Keyboard Assistant]]
 
