@@ -9,16 +9,11 @@ It is intended to support both users and developers working with (or contributin
 
 <table>
 <tr>
-<th>About Kaleidoscope</th>
 <th>New User Setup</th>
 <th>Tech Docs</th>
 <th>Community</th>
 </tr>
 <tr><th>
-
-![Question Mark picture](images/question.png)
-
-</th><th>
 
 !["preferences" by ProSymbols from the Noun Project](images/preferences.png)
 
@@ -33,13 +28,11 @@ It is intended to support both users and developers working with (or contributin
 </th>
 </tr>
 <tr>
-<td> Introducing Kaleidoscope: what it does and how to use it</td>
 <td>A step-by-step guide to configuring Kaleidoscope on your Model 01</td>
 <td>In depth resources for curious users and developers</td>
 <td>About the open-source project, our community, and how to contribute</td>
 </tr>
 <tr>
-<td>Coming soon</td>
 <td valign="top">
 
 * [Introduction](Keyboardio-Model-01-Introduction)
