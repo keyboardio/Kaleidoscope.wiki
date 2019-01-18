@@ -29,7 +29,7 @@ It is intended to support both users and developers working with (or contributin
 </tr>
 <tr>
 <td>A step-by-step guide to configuring Kaleidoscope on your Model 01</td>
-<td>In depth resources for curious users and developers</td>
+<td>Source code</td>
 <td>About the open-source project, our community, and how to contribute</td>
 </tr>
 <tr>
@@ -46,17 +46,16 @@ It is intended to support both users and developers working with (or contributin
 </td>
 <td valign="top">
 
-* [Model 01 repo](https://github.com/keyboardio/Model01-Firmware)
-* [Kaleidoscope core repo](https://github.com/keyboardio/Kaleidoscope)
-* [Chrysalis repo](https://github.com/Lepidopterarium/Chrysalis)
+* [Model 01 firmware](https://github.com/keyboardio/Model01-Firmware)
+* [Kaleidoscope core](https://github.com/keyboardio/Kaleidoscope)
+* [Chrysalis GUI](https://github.com/Lepidopterarium/Chrysalis)
 
 </td><td valign="top">
 
 * [Code of Conduct](https://github.com/keyboardio/Kaleidoscope/blob/master/CODE_OF_CONDUCT.md)
 * [Keyboardio website](http://keyboard.io/)
-* [Keyboardio community forum](https://community.keyboard.io/)
-* [#keyboardio on Freenode IRC](http://webchat.freenode.net/?channels=keyboardio)
-* [Keyboardio on Discord](https://discord.gg/4az77sf)
+* [Community forum](https://community.keyboard.io/)
+* [Live chat on Discord](https://discord.gg/4az77sf)
 
 </td>
 </table>
