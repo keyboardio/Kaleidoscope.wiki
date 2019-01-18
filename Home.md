@@ -45,7 +45,7 @@ It is intended to support both users and developers working with (or contributin
 
 * [Model 01 firmware](https://github.com/keyboardio/Model01-Firmware)
 * [Kaleidoscope core](https://github.com/keyboardio/Kaleidoscope)
-* [Chrysalis GUI](https://github.com/Lepidopterarium/Chrysalis)
+* [Chrysalis GUI](https://github.com/keyboardio/Chrysalis)
 
 </td><td valign="top">
 
