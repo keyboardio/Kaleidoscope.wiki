@@ -37,7 +37,8 @@ It is intended to support both users and developers working with (or contributin
 
 * [Introduction](Keyboardio-Model-01-Introduction)
 * [Install Arduino IDE](Install-Arduino)
-* [Change the keyboard layout](Edit-A-Keymap)
+* [[Install the latest firmware|Install-latest-firmware]]
+* [Change your key layout](Edit-A-Keymap)
 * [Troubleshooting](Troubleshooting-Firmware-Upload-Issues)
 
 </td>
