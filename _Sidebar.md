@@ -1,7 +1,6 @@
 [[Keyboardio Model 01 Introduction]]
 
 Configuring Your keyboard
-- [Introduction](Keyboardio-Model-01-Introduction)
 - [[Install Arduino]]
 - [[Edit A Keymap]]
 - [[Troubleshooting Firmware Upload Issues]]
@@ -16,6 +15,7 @@ Developing for Kaleidoscope
 - [[Firmware Functionality Testing]]
 - [[Develop Interdependent Kaleidoscope Plugins]]
 - [Kaleidoscope C++ Coding Style Guide](https://github.com/keyboardio/Kaleidoscope/blob/master/doc/CODING_STYLE.md)
+- [Automated test builds](https://travis-ci.org/Keyboardio)
 
 Reference docs
 
@@ -25,13 +25,23 @@ Reference docs
 - [[Keycode meanings]]
 - [[Default Model 01 QWERTY Layout]]
 - [[Common Alternate Layouts]]
------------
-Resources
 
-- [keyboardio website](http://keyboard.io/)
-- [Keyboardio forum](https://community.keyboard.io/)
-- [Model 01 firmware repo](https://github.com/keyboardio/Model01-Firmware)
-- [Keyboardio core repo](https://github.com/keyboardio)
-- [Chrysalis repo](https://github.com/Lepidopterarium/Chrysalis)
+-----------
+Source code
+
+- [Kaleidoscope](https://github.com/keyboardio/Kaleidoscope)
+- [Model 01 firmware](https://github.com/keyboardio/Model01-Firmware)
+- [Chrysalis](https://github.com/Lepidopterarium/Chrysalis)
+
+
+-----------
+Community
+
+- [keyboardio website](https://shop.keyboard.io/)
+- [Forum](https://community.keyboard.io/)
+- [Discord live chat](https://discord.gg/4az77sf)
+
+-----------
+Rules
 - [Code of Conduct](https://github.com/keyboardio/Kaleidoscope/blob/master/CODE_OF_CONDUCT.md)
 - [License](https://github.com/keyboardio/Kaleidoscope/blob/master/LICENSE)
