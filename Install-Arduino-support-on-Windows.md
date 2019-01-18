@@ -19,26 +19,4 @@ _**Note:** Some users have had difficulties with the Windows store version of th
 
 2. Open the installation package and follow the prompts to install the Arduino IDE.
 
-<h4>Step Two: Add keyboard support to the IDE</h4>
-
-1. Open the Arduino IDE. It will open an empty "sketch" window. 
-
-2. Open the "File" menu and click on "Preferences"
-
-3. At the bottom of the "Settings" tab is a box labeled 'Additional Board Manager URLs'. Paste this into the box:
-
-   ```
-   https://raw.githubusercontent.com/keyboardio/boardsmanager/master/package_keyboardio_index.json
-   ```
-
-   then click 'OK' to close the dialog
-
-4. Go into the 'Tools' menu, click on 'Board' and then click on 'Boards Manager'
-
-5. Enter 'Keyboardio' into the search box. You will see an entry that says "keyboardio by Keyboardio" click on it to select it, and then click 'Install'. Once the install completes, click "Close".
-
-6. Open the 'Tools' menu again, click on 'Board' and then click on 'Keyboardio Model 01'. You may have to scroll through a long list of other boards to get there.
-
-7. Open the 'Tools' menu again, scroll down to "Port > ". Select your keyboard. (It may already be selected.) If there is only one option such as "COM3" try it, it's almost certainly the correct port.
-
-Next step: [Install the latest firmware on your keyboard](Install-latest-firmware)
+Next step: [Add keyboard support to Arduino](Add-keyboard-support-to-Arduino)

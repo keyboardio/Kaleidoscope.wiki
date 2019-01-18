@@ -12,24 +12,5 @@ As of this writing, the latest version is v1.8.8, which you can download from ht
 
  4. Double-click on Arduino.app to start it.
 
-<h4>Step Two: Install support for your keyboard into the IDE</h4>
+Next step: [Add keyboard support to Arduino](Add-keyboard-support-to-Arduino)
 
- 1. Open the Arduino IDE. It will open a default sketch; just ignore that (if you close the default sketch window the application will close.)
-
- 2. Open the “Arduino” menu and click on “Preferences”
-
- 3. At the bottom of the "Settings" tab is the 'Additional Board Manager URLs' box. Paste this into it:  
-
-  https://raw.githubusercontent.com/keyboardio/boardsmanager/master/package_keyboardio_index.json 
-
- 4. Click ‘OK’ to close the dialog
-
- 5. Go into the ‘Tools’ menu, click on ‘Board’ and then click on ‘Boards Manager’
-
- 6. Enter ‘Keyboardio’ into the search box. You will see an entry that says "keyboardio by Keyboardio" click on it to select it, and then click ‘Install’. Once the install completes, click "Close".
-
- 7. Go into the ‘Tools’ menu again, click on ‘Board’ and then click on ‘Keyboardio Model 01’ – You may have to scroll through a long list of other boards to get there.
-
- 8. Go into the Tools menu again, and scroll down to "Port > ". Select your keyboard. (It may already be selected.)
-
-Next step: [Install the latest firmware on your keyboard](Install-latest-firmware)
