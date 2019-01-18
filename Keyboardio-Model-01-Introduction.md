@@ -12,7 +12,7 @@ The how-to section of this guide is intended for folks who are new to Arduino pr
 
 After you have worked through this process you will be able to modify the definitions of the keys on your Model 01, enabling you to do tasks such as switching layouts, swapping thumb-key placement, and customizing your LED pattern effects.
 
-We hope this start-up guide will be a helpful first step in making your ideal keyboard truly heirloom-grade. 
+We hope this guide will be a helpful first step in customizing your keyboard.
 
 If you're already familiar with Arduino and/or prefer to work on the command line of your computer we encourage you to read through this page to familiarize yourself with how the system works, and then instead of following the tutorial steps in the setup guides, look at the readme in the Model 01 git repository. If the following commands are familiar territory for you then the setup guides may be more of a reference for you:
 
@@ -119,31 +119,11 @@ This is the area in which most of the community contributions are being made. Pe
 
 <h4>Commonly Re-mapped Keys</h4>
 
-The ANY key and BUTTERFLY key were intentionally left without important "jobs" in the layout, leaving convenient "empty" positions on the physical keyboard to play with. (By default, the ANY key will generate a random alphanumeric keypress and the BUTTERFLY key will generate a Right-Alt keypress.)
+The ANY key and BUTTERFLY key were intentionally left without important "jobs" in the layout, leaving convenient "empty" positions on the physical keyboard to play with. (By default, the ANY key will generate a random alphanumeric keypress and the BUTTERFLY key will generate a Right-Alt keypress. In Europe, this key is often labeled 'AltGr'.)
 
-The LED key is another key you may wish to re-map to a less central place on the keyboard, and move something you use more into that spot. For instance, your new LED key could get added to an empty spot in the `FUNCTION` map.
+While most of the Model 01's keys are individually sculpted, the eight thumb keycaps have the same shape so you can can rearrange them to match .  means you can rearrange the locations of these keys in the firmware and physically!
 
-Similarly, the PROG key is avaliable. By default it is used to send a special signal to the Model 01 when you hold it down; allowing the firmware to be over-written. Since it's in the familiar place for ESC, some users may wish to "remap" the PROG key to ESC.
-
-The eight thumb keycaps were deliberately all made the same shape so they can be easily swapped. This means you can rearrange the locations of these keys in the firmware and physically!
-
-<h4>Limitations to Configuring Layouts</h4>
-
-There are some limitations to what your keyboard can be configured to do that are related to how keyboards and operating systems work.
-
-Firstly, the operating system has control of what happens when you hold down `SHIFT`. It makes sense that pressing `A` generates the character "a", and `SHIFT + A` generates the character "A".
-
-What makes less sense is that `SHIFT + 4` will always generate the character "$", no matter where you have the `4` key mapped on the keyboard. It is _possible_ to make `SHIFT + 4` create a character other than "$" in the firmware by enabling a plugin called ShapeShifter:
-
-https://github.com/keyboardio/Kaleidoscope-ShapeShifter
-
-It's probably better to consider that an advanced option, and try a more straightforward approach first. 
-
-If you want to change the shifted character on a key, look in the sidebar for the link to the Keyboardio forum; there are discussions on the forums about how to do it, and friendly folks there who can answer questions.
-
-Another thing to be aware of is the PROG key. It sends a special signal to the Model 01 when you hold it down that allows the firmware to be over-written. It has no key code assigned to it in the default firmware, and you can assign anything to it you would like without interfering with its special role in reprogramming the keyboard. 
-
-
+As you're getting familiar with your keyboard, you may have noticed the PROG key. As a security feature, your keyboard checks to make sure you're holding this key down when it detects an attempt to update its firmware.  Out of the box, PROG has no "regular" function.
 
 **Next step: Install Arduino support:** 
 

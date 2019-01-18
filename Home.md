@@ -2,15 +2,15 @@
 
 This wiki is the main source of documentation for the Kaleidoscope firmware that powers Keyboardio keyboards. 
 
-It is intended to support both users and developers working with (or contributing to) the project. Use the sidebar to jump to the topic you are interested in, or the quick nav links below:
+It is intended to support both users and developers working with (or contributing to) the project. 
 
 ## Quick navigation
 
 
 <table>
 <tr>
-<th>New User Setup</th>
-<th>Tech Docs</th>
+<th>Getting started</th>
+<th>Code</th>
 <th>Community</th>
 </tr>
 <tr><th>
@@ -29,8 +29,8 @@ It is intended to support both users and developers working with (or contributin
 </tr>
 <tr>
 <td>A step-by-step guide to configuring Kaleidoscope on your Model 01</td>
-<td>Source code</td>
-<td>About the open-source project, our community, and how to contribute</td>
+<td>Source code for Kaleidoscope and the Chrysalis graphical configuration tool</td>
+<td>About the project, our community, and how you can contribute</td>
 </tr>
 <tr>
 <td valign="top">
