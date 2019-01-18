@@ -31,7 +31,7 @@ Source code
 
 - [Kaleidoscope](https://github.com/keyboardio/Kaleidoscope)
 - [Model 01 firmware](https://github.com/keyboardio/Model01-Firmware)
-- [Chrysalis](https://github.com/Lepidopterarium/Chrysalis)
+- [Chrysalis](https://github.com/keyboardio/Chrysalis)
 
 
 -----------
