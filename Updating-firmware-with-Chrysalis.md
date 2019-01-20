@@ -43,7 +43,7 @@ A newer version may be available at https://github.com/keyboardio/Chrysalis/rele
 
 ![](images/chrysalis/flashing/03-firmware-update.png)
 
-## 7: Hold down the `Prog` key on your keyboard.
+## 7: Hold down the `Prog` key on your keyboard
 
 ![](images/chrysalis/flashing/04-press-prog.png)
 
