@@ -8,6 +8,7 @@ If flashing with Chrysalis doesn't work for you or you're interested in compilin
 
 **This guide was last updated for Chrysalis version 0.3.1**
 
+
 ## 1. Download and install Chrysalis
 
 You can download the version of Chrysalis matching this guide for Windows, macOS, and Linux at https://github.com/keyboardio/Chrysalis/releases/tag/chrysalis-0.3.1
@@ -32,17 +33,35 @@ A newer version may be available at https://github.com/keyboardio/Chrysalis/rele
 
 ## 4: Connect to your keyboard
 
+![](images/chrysalis/flashing/01-click-connect.png)
+
 ## 5: Open Chrysalis' menu
+
+![](images/chrysalis/flashing/02-open-hamburger.png)
 
 ## 6: Select "Firmware Update"
 
+![](images/chrysalis/flashing/03-firmware-update.png)
+
 ## 7: Hold down the `Prog` key on your keyboard.
+
+![](images/chrysalis/flashing/04-press-prog)
 
 ## 8: Click the 'Update' button.
 
+![](images/chrysalis/flashing/04-click-update.png)
+
 Chrysalis will tell your keyboard to switch into programming mode. When this happens, the `Prog` key will turn red. Once you see the `Prog` key turn red, you can release it.
 
-If everything goes as planned, you'll see the keys on the left side of your keyboard flash red, one by one. 
- Chrysalis will then display a green banner at the bottom of the window to tell you that everything went ok.
+![](images/chrysalis/flashing/06-flashing-ok.png)
 
-If something goes wrong, Chrysalis will show a red error banner at the bottom of the window.
+If everything goes as planned, you'll see the keys on the left side of your keyboard flash red, one by one. 
+ Chrysalis will then display a green banner at the bottom of the window to tell you that everything went ok. It's now safe to quit Chrysalis and use your keyboard.
+
+
+![](images/chrysalis/flashing/07-failure.png)
+If something goes wrong, Chrysalis will show a red error banner at the bottom of the window. You can try unplugging your keyboard, plugging it back in and repeating the flashing pricess from step 4.
+
+Alternatively, [[you can use the traditional Arduino-based flashing process|Install Arduino]].
+
+If you need a hand, please drop us a line at help@keyboard.io.
