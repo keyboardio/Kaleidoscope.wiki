@@ -45,7 +45,7 @@ A newer version may be available at https://github.com/keyboardio/Chrysalis/rele
 
 ## 7: Hold down the `Prog` key on your keyboard.
 
-![](images/chrysalis/flashing/04-press-prog)
+![](images/chrysalis/flashing/04-press-prog.png)
 
 ## 8: Click the 'Update' button.
 
