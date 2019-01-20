@@ -33,7 +33,7 @@ If something goes, wrong, the status bar will turn orange and contain an error m
 
 [See a list of ways to get help](Getting-help).
 
-## 4. Install the fimrware
+## 4. Install the firmware
 
   Hold down the PROG key (in the upper left of the keyboard), and then, without releasing it, click on the "right arrow" button in the sketch window menu bar. This will start the firmware install.
 
