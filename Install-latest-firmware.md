@@ -4,7 +4,9 @@ This tutorial assumes that you have installed and configured the Arduino IDE acc
 
 If you haven't yet set up the Arduino IDE to build keyboard firmware, take a few minutes [to do that now](Install-Arduino).
 
-## 2. Open the Arduino IDE's "File" menu, and click on the "Examples" submenu. Scroll down to 'Model01-Firmware'
+## 2. Load the firmware source code
+
+Open the Arduino IDE's "File" menu, and click on the "Examples" submenu. Scroll down to 'Model01-Firmware'
 
 ![](images/arduino-setup/select-model-01-firmware.png)
 
@@ -12,7 +14,9 @@ Arduino will open a new window with the firmware configuration sketch at the top
 
 _**Note:**  Even if you're excited to start customizing your keyboard's firmware, we recommend installing the default firmware at least once before you start making changes. This will give you a chance to make sure that the firmware update process works._
 
-## 3. Click on the check mark icon below "File" to build your firmware. 
+## 3. Build the firmware
+
+Click on the check mark icon below "File" to build your firmware. 
 
 ![](images/arduino-setup/verify-model-01-firmware.png)
 
@@ -29,7 +33,7 @@ If something goes, wrong, the status bar will turn orange and contain an error m
 
 [See a list of ways to get help](Getting-help).
 
-## 4. Install your new firmware on your keyboard.
+## 4. Install the fimrware
 
   Hold down the PROG key (in the upper left of the keyboard), and then, without releasing it, click on the "right arrow" button in the sketch window menu bar. This will start the firmware install.
 
