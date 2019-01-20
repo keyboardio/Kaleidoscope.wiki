@@ -53,13 +53,14 @@ A newer version may be available at https://github.com/keyboardio/Chrysalis/rele
 
 Chrysalis will tell your keyboard to switch into programming mode. When this happens, the `Prog` key will turn red. Once you see the `Prog` key turn red, you can release it.
 
-![](images/chrysalis/flashing/06-flashing-ok.png)
+![](images/chrysalis/flashing/06-flashed-ok.png)
 
 If everything goes as planned, you'll see the keys on the left side of your keyboard flash red, one by one. 
  Chrysalis will then display a green banner at the bottom of the window to tell you that everything went ok. It's now safe to quit Chrysalis and use your keyboard.
 
 
 ![](images/chrysalis/flashing/07-failure.png)
+
 If something goes wrong, Chrysalis will show a red error banner at the bottom of the window. You can try unplugging your keyboard, plugging it back in and repeating the flashing pricess from step 4.
 
 Alternatively, [[you can use the traditional Arduino-based flashing process|Install Arduino]].
