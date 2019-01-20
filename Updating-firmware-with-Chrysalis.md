@@ -20,7 +20,9 @@ A newer version may be available at https://github.com/keyboardio/Chrysalis/rele
 
 * Linux: Download https://github.com/keyboardio/Chrysalis/releases/download/chrysalis-0.3.1/Chrysalis-0.3.1.AppImage, and make it executable.
 
-## 2. Start Chrysalis
+## 2. Connect your Model 01 to your computer
+
+## 3. Start Chrysalis
 
 * Windows: Click on Chrysalis in the Start menu.
 
@@ -28,6 +30,19 @@ A newer version may be available at https://github.com/keyboardio/Chrysalis/rele
 
 * Linux: Run ./Chrysalis-0.3.1.AppImage from your shell
 
-# 3: Connect to your keyboard
+## 4: Connect to your keyboard
 
-# 4: Flash the firmware
+## 5: Open Chrysalis' menu
+
+## 6: Select "Firmware Update"
+
+## 7: Hold down the `Prog` key on your keyboard.
+
+## 8: Click the 'Update' button.
+
+Chrysalis will tell your keyboard to switch into programming mode. When this happens, the `Prog` key will turn red. Once you see the `Prog` key turn red, you can release it.
+
+If everything goes as planned, you'll see the keys on the left side of your keyboard flash red, one by one. 
+ Chrysalis will then display a green banner at the bottom of the window to tell you that everything went ok.
+
+If something goes wrong, Chrysalis will show a red error banner at the bottom of the window.
