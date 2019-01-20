@@ -47,7 +47,7 @@ A newer version may be available at https://github.com/keyboardio/Chrysalis/rele
 
 ![](images/chrysalis/flashing/04-press-prog.png)
 
-## 8: Click the 'Update' button.
+## 8: Click the "Update" button
 
 ![](images/chrysalis/flashing/04-click-update.png)
 
