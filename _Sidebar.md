@@ -1,7 +1,7 @@
 [[Keyboardio Model 01 Introduction]]
 
 Customizing and updating your keyboard with the GUI
-- [[Update the firmware with Chrysalis|Updating-firmware-with-Chrysalis]]
+- [[Update the firmware|Updating-firmware-with-Chrysalis]]
 
 Customizing and updating your keyboard with Arduino
 - [[Install Arduino]]
