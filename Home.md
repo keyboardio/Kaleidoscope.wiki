@@ -35,6 +35,7 @@ It is intended to support both users and developers working with (or contributin
 <tr>
 <td valign="top">
 
+* [Use the GUI to update your keyboard's firmware](Updating-firmware-with-Chrysalis)
 * [Introduction](Keyboardio-Model-01-Introduction)
 * [Install Arduino IDE](Install-Arduino)
 * [[Install the latest firmware|Install-latest-firmware]]
