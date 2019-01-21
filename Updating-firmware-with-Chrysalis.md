@@ -6,20 +6,20 @@ One thing Chrysalis does do pretty well as of today is to update the Model 01's 
 
 If flashing with Chrysalis doesn't work for you or you're interested in compiling your own firmware, you can use the Arduino IDE on a computer running macOS, Windows or Linux to build and install new firmware. Instructions for installing the Arduino IDE and using it to flash new firmware onto the Model 01 [[start on this wiki page|Install Arduino]].
 
-**This guide was last updated for Chrysalis version 0.3.1**
+**This guide was last updated for Chrysalis version 0.3.2**
 
 
 ## 1. Download and install Chrysalis
 
-You can download the version of Chrysalis matching this guide for Windows, macOS, and Linux at https://github.com/keyboardio/Chrysalis/releases/tag/chrysalis-0.3.1
+You can download the version of Chrysalis matching this guide for Windows, macOS, and Linux at https://github.com/keyboardio/Chrysalis/releases/tag/chrysalis-0.3.2
 
 A newer version may be available at https://github.com/keyboardio/Chrysalis/releases/
 
-* Windows: Download and run https://github.com/keyboardio/Chrysalis/releases/download/chrysalis-0.3.1/Chrysalis-0.3.1.setup.exe to install Chrysalis.
+* Windows: Download and run https://github.com/keyboardio/Chrysalis/releases/download/chrysalis-0.3.2/Chrysalis-0.3.2.setup.exe to install Chrysalis.
 
-* macOS: Download and open https://github.com/keyboardio/Chrysalis/releases/download/chrysalis-0.3.1/Chrysalis-0.3.1.dmg. Drag Chrysalis.app into your /Applications folder.
+* macOS: Download and open https://github.com/keyboardio/Chrysalis/releases/download/chrysalis-0.3.2/Chrysalis-0.3.2.dmg. Drag Chrysalis.app into your /Applications folder.
 
-* Linux: Download https://github.com/keyboardio/Chrysalis/releases/download/chrysalis-0.3.1/Chrysalis-0.3.1.AppImage, and make it executable.
+* Linux: Download https://github.com/keyboardio/Chrysalis/releases/download/chrysalis-0.3.2/Chrysalis-0.3.2.AppImage, and make it executable.
 
 ## 2. Connect your Model 01 to your computer
 
@@ -29,7 +29,7 @@ A newer version may be available at https://github.com/keyboardio/Chrysalis/rele
 
 * macOS: Double-click on Chrysalis in the Applications folder.
 
-* Linux: Run ./Chrysalis-0.3.1.AppImage from your shell
+* Linux: Run ./Chrysalis-0.3.2.AppImage from your shell
 
 ## 4: Connect to your keyboard
 
