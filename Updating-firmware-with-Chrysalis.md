@@ -35,6 +35,10 @@ A newer version may be available at https://github.com/keyboardio/Chrysalis/rele
 
 ![](images/chrysalis/flashing/01-click-connect.png)
 
+If no keyboards are listed, use the "SCAN KEYBOARDS" button.
+This may involve making sure the keyboard in question is connected properly. 
+Unplug it and try a different USB port, if necessary.
+
 ## 5: Open Chrysalis' menu
 
 ![](images/chrysalis/flashing/02-open-hamburger.png)
