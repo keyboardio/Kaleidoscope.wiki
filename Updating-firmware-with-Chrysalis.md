@@ -11,15 +11,14 @@ If flashing with Chrysalis doesn't work for you or you're interested in compilin
 
 ## 1. Download and install Chrysalis
 
-You can download the version of Chrysalis matching this guide for Windows, macOS, and Linux at https://github.com/keyboardio/Chrysalis/releases/tag/chrysalis-0.3.3
+You can download latest version of Chrysalis for Windows, macOS, and Linux at https://github.com/keyboardio/Chrysalis/releases/
 
-A newer version may be available at https://github.com/keyboardio/Chrysalis/releases/
 
-* Windows: Download and run https://github.com/keyboardio/Chrysalis/releases/download/chrysalis-0.3.3/Chrysalis-0.3.3.setup.exe to install Chrysalis.
+* Windows: Download and run the .exe file for the latest release from https:////github.com/keyboardio/Chrysalis/releases/ to install Chrysalis.
 
-* macOS: Download and open https://github.com/keyboardio/Chrysalis/releases/download/chrysalis-0.3.3/Chrysalis-0.3.3.dmg. Drag Chrysalis.app into your /Applications folder.
+* macOS: Download and open the .dmg file for the latest release from https:////github.com/keyboardio/Chrysalis/releases/. Drag Chrysalis.app into your /Applications folder.
 
-* Linux: Download https://github.com/keyboardio/Chrysalis/releases/download/chrysalis-0.3.3/Chrysalis-0.3.3.AppImage, and make it executable.
+* Linux: Download the AppImage file from https:////github.com/keyboardio/Chrysalis/releases/, and make it executable.
 
 ## 2. Connect your Model 01 to your computer
 
@@ -29,7 +28,7 @@ A newer version may be available at https://github.com/keyboardio/Chrysalis/rele
 
 * macOS: Double-click on Chrysalis in the Applications folder.
 
-* Linux: Run ./Chrysalis-0.3.3.AppImage from your shell
+* Linux: Run ./Chrysalis-*version*.AppImage from your shell
 
 ## 4: Connect to your keyboard
 
