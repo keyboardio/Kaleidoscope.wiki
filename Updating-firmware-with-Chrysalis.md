@@ -14,11 +14,11 @@ If flashing with Chrysalis doesn't work for you or you're interested in compilin
 You can download latest version of Chrysalis for Windows, macOS, and Linux at https://github.com/keyboardio/Chrysalis/releases/
 
 
-* Windows: Download and run the .exe file for the latest release from https:////github.com/keyboardio/Chrysalis/releases/ to install Chrysalis.
+* Windows: Download and run the .exe file for the latest release from https://github.com/keyboardio/Chrysalis/releases/ to install Chrysalis.
 
-* macOS: Download and open the .dmg file for the latest release from https:////github.com/keyboardio/Chrysalis/releases/. Drag Chrysalis.app into your /Applications folder.
+* macOS: Download and open the .dmg file for the latest release from https://github.com/keyboardio/Chrysalis/releases/. Drag Chrysalis.app into your /Applications folder.
 
-* Linux: Download the AppImage file from https:////github.com/keyboardio/Chrysalis/releases/, and make it executable.
+* Linux: Download the AppImage file from https://github.com/keyboardio/Chrysalis/releases/, and make it executable.
 
 ## 2. Connect your Model 01 to your computer
 
