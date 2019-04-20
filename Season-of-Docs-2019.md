@@ -8,6 +8,7 @@ Ideas listed below also have their corresponding issue on the main Kaleidoscope 
 
 * [Organization information](#organization-information)
 * [Ideas](#ideas)
+  - [Document `driver::mcu`](#document-driver-mcu)
   - [How to add a modifier to a key on the keymap](#how-to-add-a-modifier-to-a-key-on-the-keymap)
   - [How to install third-party plugins?](#how-to-install-third-party-plugins)
   - [How to work with the Focus protocol?](#how-to-work-with-the-focus-protocol)
@@ -24,6 +25,16 @@ Ideas listed below also have their corresponding issue on the main Kaleidoscope 
 - **Organization admins and mentors**: [@obra](https://github.com/obra), [@algernon](https://github.com/algernon)
 
 # Ideas
+
+## Document `driver::mcu`
+
+- **Project name**: Document `driver::mcu`
+- **Description**: We recently introduced a `driver::mcu` namespace, the goal would be to take the in-code docs and algernon's blog post (see related material below), and write documentation for the namespace (including rationale) and the helper class in it.
+- **Difficulty**: Easy.
+- **Issue**: [#627](https://github.com/keyboardio/Kaleidoscope/issues/627)
+- **Related material**:
+  - [In-code documentation](https://github.com/keyboardio/Kaleidoscope/blob/master/src/kaleidoscope/driver/MCU.h)
+  - [algernon's blog post](https://asylum.madhouse-project.org/blog/2019/02/03/nop-nop-nop-says-the-clock/)
 
 ## How to add a modifier to a key on the keymap
 
