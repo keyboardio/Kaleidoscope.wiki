@@ -2,7 +2,7 @@
 
 Kaleidoscope is a plugin- and Arduino-based firmware for computer input devices. The firmware tries to follow the Arduino tradition of making common tasks easy for the novice user. One of our goals is to allow one to get started fast, without little prior knowledge. Documentation is a key part of that.
 
-Ideas listed below also have their corresponding issue on the main Kaleidoscope repository, all labeled with [Season of Docs](https://github.com/keyboardio/Kaleidoscope/issues?utf8=%E2%9C%93&q=label%3A%22Season+of+Docs%22). If you have a new idea, please open an issue, and copy & fill out the [template](#idea-template) at the end of this page too.
+Ideas listed below also have their corresponding issue on the main Kaleidoscope repository, all labeled with [Season of Docs](https://github.com/keyboardio/Kaleidoscope/issues?utf8=%E2%9C%93&q=label%3A%22Season+of+Docs%22). Not all of them are listed here as projects, feel free to add missing ones. If you have a new idea, please open an issue, and copy & fill out the [template](#idea-template) at the end of this page too.
 
 # Table of Contents
 
