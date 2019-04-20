@@ -2,14 +2,14 @@
 
 Kaleidoscope is a plugin- and Arduino-based firmware for computer input devices. The firmware tries to follow the Arduino tradition of making common tasks easy for the novice user. One of our goals is to allow one to get started fast, without little prior knowledge. Documentation is a key part of that.
 
-Ideas listed below also have their corresponding issue on the main Kaleidoscope repository, all labeled with [Season of Docs](https://github.com/keyboardio/Kaleidoscope/issues?utf8=%E2%9C%93&q=label%3A%22Season+of+Docs%22). If you have a new idea, please open an issue, and copy & fill out the [template](#template) at the end of this page too.
+Ideas listed below also have their corresponding issue on the main Kaleidoscope repository, all labeled with [Season of Docs](https://github.com/keyboardio/Kaleidoscope/issues?utf8=%E2%9C%93&q=label%3A%22Season+of+Docs%22). If you have a new idea, please open an issue, and copy & fill out the [template](#idea-template) at the end of this page too.
 
 # Table of Contents
 
 * [Organization information](#organization-information)
 * [Ideas](#ideas)
   - [Coding style guidelines](#coding-style-guidelines)
-  - [Template](#template)
+* [Idea template](#idea-template)
 
 # Organization information
 
@@ -30,9 +30,9 @@ Ideas listed below also have their corresponding issue on the main Kaleidoscope 
   - [Kaleidoscope#134](https://github.com/keyboardio/Kaleidoscope/issues/134)
   - [Current guidelines](https://github.com/keyboardio/Kaleidoscope/blob/master/doc/CODING_STYLE.md)
 
-## Template
+# Idea Template
 
-**NOTE**: Do *not* edit this template directly, copy it and fill that out instead!
+**NOTE**: Do *not* edit this template directly, copy it and fill that out instead, and add an entry to the [Table of Contents](#table-of-contents) at the top of the page!
 
 - **Project name**: Choose a concise but descriptive title.
 - **Description**: A longer description of the documentation work required. Describe your initial idea in detail. Offer opportunities for any interested technical writers to expand or refine the idea.
