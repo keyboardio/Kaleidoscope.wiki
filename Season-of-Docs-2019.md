@@ -10,6 +10,7 @@ Ideas listed below also have their corresponding issue on the main Kaleidoscope 
 * [Ideas](#ideas)
   - [How to add a modifier to a key on the keymap](#how-to-add-a-modifier-to-a-key-on-the-keymap)
   - [How to install third-party plugins?](#how-to-install-third-party-plugins)
+  - [How to work with the Focus protocol?](#how-to-work-with-the-focus-protocol)
   - [Architecture documentation](#architecture-documentation)
   - [Coding style guidelines](#coding-style-guidelines)
 * [Idea template](#idea-template)
@@ -39,6 +40,16 @@ Ideas listed below also have their corresponding issue on the main Kaleidoscope 
 - **Issue**: [#235](https://github.com/keyboardio/Kaleidoscope/issues/235)
 - **Related material**:
   - [List of known third-party plugins](https://github.com/keyboardio/Kaleidoscope/wiki/Third-Party-Plugins-and-Effects)
+
+## How to work with the Focus protocol?
+
+- **Project name**: HOWTO work with the Focus protocol?
+- **Description**: `Focus` is the protocol we developed to allow the host and the keyboard to talk. It's a bi-directional communication protocol, upon which [Chrysalis](https://github.com/keyboardio/Chrysalis) is built. While there is some documentation about the protocol, there is no guide to teach one how to work with it. The goal here is to have a guide that shows that, preferably with code examples in a popular language. Optionally, the documentation should have a list of Focus commands supported by the core firmware and plugins bundled with it, to make it easier to figure out what can be readily done with it.
+- **Difficulty**: Medium
+- **Issue**: [#412](https://github.com/keyboardio/Kaleidoscope/issues/412)
+- **Related material**
+  - [Focus documentation](https://github.com/keyboardio/Kaleidoscope/blob/master/doc/plugin/FocusSerial.md#wire-protocol)
+  - [JavaScript client library](https://github.com/keyboardio/chrysalis-api/tree/master/packages/chrysalis-focus)
 
 ## Architecture documentation
 
