@@ -8,6 +8,7 @@ Ideas listed below also have their corresponding issue on the main Kaleidoscope 
 
 * [Organization information](#organization-information)
 * [Ideas](#ideas)
+  - [Architecture documentation](#architecture-documentation)
   - [Coding style guidelines](#coding-style-guidelines)
 * [Idea template](#idea-template)
 
@@ -20,6 +21,13 @@ Ideas listed below also have their corresponding issue on the main Kaleidoscope 
 - **Organization admins and mentors**: [@obra](https://github.com/obra), [@algernon](https://github.com/algernon)
 
 # Ideas
+
+## Architecture documentation
+
+- **Project name**: Architecture documentation
+- **Description**: We have a fair amount of in-code documentation, lots of examples, but no high-level overview of the Kaleidoscope architecture. We have helper classes, drivers, subsystems (think EEPROM-Settings or LEDControl), but no documentation of how the pieces of the puzzle fit together. the goal of this project is to create an overview that does just that.
+- **Difficulty**: Difficult.
+- **Issue**: [#163](https://github.com/keyboardio/Kaleidoscope/issues/163)
 
 ## Coding style guidelines
 
