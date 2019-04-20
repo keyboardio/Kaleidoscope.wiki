@@ -35,7 +35,7 @@ Ideas listed below also have their corresponding issue on the main Kaleidoscope 
 
 - **Project name**: HOWTO install third-party plugins?
 - **Description**: While Kaleidoscope ships with a large number of plugins built-in, there are some that aren't part of the bundle. We'd need a step-by-step howto that explains how to install and use third-party plugins.
-- **Difficulty**: Medium*
+- **Difficulty**: Medium
 - **Issue**: [#235](https://github.com/keyboardio/Kaleidoscope/issues/235)
 - **Related material**:
   - [List of known third-party plugins](https://github.com/keyboardio/Kaleidoscope/wiki/Third-Party-Plugins-and-Effects)
