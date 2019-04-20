@@ -8,7 +8,7 @@ Ideas listed below also have their corresponding issue on the main Kaleidoscope 
 
 * [Organization information](#organization-information)
 * [Ideas](#ideas)
-  - [Document `driver::mcu`](#document-driver-mcu)
+  - [Document `driver::mcu`](#document-drivermcu)
   - [How to add a modifier to a key on the keymap](#how-to-add-a-modifier-to-a-key-on-the-keymap)
   - [How to install third-party plugins?](#how-to-install-third-party-plugins)
   - [How to work with the Focus protocol?](#how-to-work-with-the-focus-protocol)
