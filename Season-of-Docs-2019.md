@@ -8,6 +8,7 @@ Ideas listed below also have their corresponding issue on the main Kaleidoscope 
 
 * [Organization information](#organization-information)
 * [Ideas](#ideas)
+  - [Document the hardware plugins](#document-the-hardware-plugins)
   - [Document `driver::mcu`](#document-drivermcu)
   - [How to add a modifier to a key on the keymap](#how-to-add-a-modifier-to-a-key-on-the-keymap)
   - [How to install third-party plugins?](#how-to-install-third-party-plugins)
@@ -25,6 +26,19 @@ Ideas listed below also have their corresponding issue on the main Kaleidoscope 
 - **Organization admins and mentors**: [@obra](https://github.com/obra), [@algernon](https://github.com/algernon)
 
 # Ideas
+
+## Document the hardware plugins
+
+- **Project name**: Document the hardware plugins
+- **Description**: Our hardware plugins lack documentation. At the minimum, they should contain a brief description of the hardware, links to the device's homepage, vendor or any relevant page. We should also document the limitations of each plugin (eg, the EZ-ErgoDox plugin doesn't support LEDs yet, neither the EZ Shine, nor the EZ Glow; Planck only supports AVR variants and no sound, etc).
+- **Difficulty**: Very easy
+- **Issue**: [#628](https://github.com/keyboardio/Kaleidoscope/issues/628)
+- **Related material**:
+  - [ErgoDox EZ](https://ergodox-ez.com/)
+  - [Keyboardio Model01](https://shop.keyboard.io/)
+  - [OLKB Planck](https://olkb.com/planck)
+  - [Splitography](https://softhruf.love/collections/writers)
+  - [Atreus](https://atreus.technomancy.us/)
 
 ## Document `driver::mcu`
 
