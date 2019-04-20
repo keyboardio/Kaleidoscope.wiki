@@ -8,6 +8,7 @@ Ideas listed below also have their corresponding issue on the main Kaleidoscope 
 
 * [Organization information](#organization-information)
 * [Ideas](#ideas)
+  - [How to add a modifier to a key on the keymap](#how-to-add-a-modifier-to-a-key-on-the-keymap)
   - [Architecture documentation](#architecture-documentation)
   - [Coding style guidelines](#coding-style-guidelines)
 * [Idea template](#idea-template)
@@ -21,6 +22,13 @@ Ideas listed below also have their corresponding issue on the main Kaleidoscope 
 - **Organization admins and mentors**: [@obra](https://github.com/obra), [@algernon](https://github.com/algernon)
 
 # Ideas
+
+## How to add a modifier to a key on the keymap
+
+- **Project name**: HOWTO: Add a modifier to a key on the keymap
+- **Description**: If there's one thing people often do with open-source firmware, making keys emit a key combo (a chord) is as close to one's "Hello World" as it can be. The goal of this project is to have a short, step-by-step howto that explains how to do this, and what limitations there are. The HOWTO should assume that the reader can already compile the unmodified factory firmware.
+- **Difficulty**: Easy.
+- **Issue**: [#214](https://github.com/keyboardio/Kaleidoscope/issues/214)
 
 ## Architecture documentation
 
