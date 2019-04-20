@@ -4,6 +4,13 @@ Kaleidoscope is a plugin- and Arduino-based firmware for computer input devices.
 
 Ideas listed below also have their corresponding issue on the main Kaleidoscope repository, all labeled with [Season of Docs](https://github.com/keyboardio/Kaleidoscope/issues?utf8=%E2%9C%93&q=label%3A%22Season+of+Docs%22). If you have a new idea, please open an issue, and copy & fill out the [template](#template) at the end of this page too.
 
+# Table of Contents
+
+* [Organization information](#organization-information)
+* [Ideas](#ideas)
+  - [Coding style guidelines](#coding-style-guidelines)
+  - [Template](#template)
+
 # Organization information
 
 - **Organization name**: Kaleidoscope
@@ -13,6 +20,15 @@ Ideas listed below also have their corresponding issue on the main Kaleidoscope 
 - **Organization admins and mentors**: [@obra](https://github.com/obra), [@algernon](https://github.com/algernon)
 
 # Ideas
+
+## Coding style guidelines
+
+- **Project name**: Coding style guidelines
+- **Description**: We started to develop our [coding style guidelines](https://github.com/keyboardio/Kaleidoscope/issues/134), but to this day, the document has not been finished yet. The goal of this project would be to go over the [existing documentation](https://github.com/keyboardio/Kaleidoscope/blob/master/doc/CODING_STYLE.md), remove parts which aren't applicable, update parts which we do differently, and add guidelines we use, which aren't part of the guide yet.
+- **Difficulty**: Challenging. There's a lot of information to process, both because the coding style we based ours on is long, and because one needs to be aware of the intricacies of embedded development.
+- **Related material**:
+  - [Kaleidoscope#134](https://github.com/keyboardio/Kaleidoscope/issues/134)
+  - [Current guidelines](https://github.com/keyboardio/Kaleidoscope/blob/master/doc/CODING_STYLE.md)
 
 ## Template
 
