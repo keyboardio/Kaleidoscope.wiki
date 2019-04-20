@@ -55,6 +55,7 @@ It is intended to support both users and developers working with (or contributin
 * [Keyboardio website](http://keyboard.io/)
 * [Community forum](https://community.keyboard.io/)
 * [Live chat on Discord](https://discord.gg/4az77sf)
+* [Season of Docs, 2019](Season-of-Docs-2019)
 
 </td>
 </table>
