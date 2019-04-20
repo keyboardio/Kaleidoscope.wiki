@@ -9,6 +9,7 @@ Ideas listed below also have their corresponding issue on the main Kaleidoscope 
 * [Organization information](#organization-information)
 * [Ideas](#ideas)
   - [How to add a modifier to a key on the keymap](#how-to-add-a-modifier-to-a-key-on-the-keymap)
+  - [How to install third-party plugins?](#how-to-install-third-party-plugins)
   - [Architecture documentation](#architecture-documentation)
   - [Coding style guidelines](#coding-style-guidelines)
 * [Idea template](#idea-template)
@@ -29,6 +30,15 @@ Ideas listed below also have their corresponding issue on the main Kaleidoscope 
 - **Description**: If there's one thing people often do with open-source firmware, making keys emit a key combo (a chord) is as close to one's "Hello World" as it can be. The goal of this project is to have a short, step-by-step howto that explains how to do this, and what limitations there are. The HOWTO should assume that the reader can already compile the unmodified factory firmware.
 - **Difficulty**: Easy.
 - **Issue**: [#214](https://github.com/keyboardio/Kaleidoscope/issues/214)
+
+## How to install third-party plugins?
+
+- **Project name**: HOWTO install third-party plugins?
+- **Description**: While Kaleidoscope ships with a large number of plugins built-in, there are some that aren't part of the bundle. We'd need a step-by-step howto that explains how to install and use third-party plugins.
+- **Difficulty**: Medium*
+- **Issue**: [#235](https://github.com/keyboardio/Kaleidoscope/issues/235)
+- **Related material**:
+  - [List of known third-party plugins](https://github.com/keyboardio/Kaleidoscope/wiki/Third-Party-Plugins-and-Effects)
 
 ## Architecture documentation
 
