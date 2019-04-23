@@ -11,6 +11,7 @@ Ideas listed below also have their corresponding issue on the main Kaleidoscope 
   - [Document the hardware plugins](#document-the-hardware-plugins)
   - [Document `driver::mcu`](#document-drivermcu)
   - [How to add a modifier to a key on the keymap](#how-to-add-a-modifier-to-a-key-on-the-keymap)
+  - [How to write macros?](#how-to-write-macros)
   - [How to install third-party plugins?](#how-to-install-third-party-plugins)
   - [How to work with the Focus protocol?](#how-to-work-with-the-focus-protocol)
   - [Architecture documentation](#architecture-documentation)
@@ -56,6 +57,15 @@ Ideas listed below also have their corresponding issue on the main Kaleidoscope 
 - **Description**: If there's one thing people often do with open-source firmware, making keys emit a key combo (a chord) is as close to one's "Hello World" as it can be. The goal of this project is to have a short, step-by-step howto that explains how to do this, and what limitations there are. The HOWTO should assume that the reader can already compile the unmodified factory firmware.
 - **Difficulty**: Easy.
 - **Issue**: [#214](https://github.com/keyboardio/Kaleidoscope/issues/214)
+
+## How to write macros?
+
+- **Project name**: HOWTO write macros?
+- **Description**: Writing macros is another one of those things many of our users want to do, and where our [existing documentation](https://github.com/keyboardio/Kaleidoscope/blob/master/doc/plugin/Macros.md) is more suited for the slightly more experienced reader. We'd like to have a step-by-step howto, which might not explain everything, but lets someone new to Arduino and programming in general, get started.
+- **Difficulty**: Medium
+- **Issue**: [#630](https://github.com/keyboardio/Kaleidoscope/issues/630)
+- **Related material**:
+  - [Macros plugin documentation](https://github.com/keyboardio/Kaleidoscope/blob/master/doc/plugin/Macros.md)
 
 ## How to install third-party plugins?
 
