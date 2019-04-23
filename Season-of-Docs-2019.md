@@ -16,6 +16,7 @@ Ideas listed below also have their corresponding issue on the main Kaleidoscope 
   - [How to work with the Focus protocol?](#how-to-work-with-the-focus-protocol)
   - [An overview of the available Kaleidoscope plugins](#an-overview-of-the-available-kaleidoscope-plugins)
   - [Architecture documentation](#architecture-documentation)
+  - [Document how USB HID works](#document-how-usb-hid-works)
   - [Coding style guidelines](#coding-style-guidelines)
 * [Idea template](#idea-template)
 
@@ -101,8 +102,17 @@ Ideas listed below also have their corresponding issue on the main Kaleidoscope 
 
 - **Project name**: Architecture documentation
 - **Description**: We have a fair amount of in-code documentation, lots of examples, but no high-level overview of the Kaleidoscope architecture. We have helper classes, drivers, subsystems (think EEPROM-Settings or LEDControl), but no documentation of how the pieces of the puzzle fit together. the goal of this project is to create an overview that does just that.
-- **Difficulty**: Difficult.
+- **Difficulty**: Difficult
 - **Issue**: [#163](https://github.com/keyboardio/Kaleidoscope/issues/163)
+
+## Document how USB HID works
+
+- **Project name**: Document how USB HID works
+- **Description**: To have a deeper understanding of Kaleidoscope, how and why it does things, it's essential to understand how USB HID works. We should have a document that describes this, in relation to Kaleidoscope.
+- **Difficulty**: Difficult
+- **Issue**: [#631](https://github.com/keyboardio/Kaleidoscope/issues/631)
+- **Related material**:
+  - [USB HID](https://www.usb.org/hid)
 
 ## Coding style guidelines
 
