@@ -14,6 +14,7 @@ Ideas listed below also have their corresponding issue on the main Kaleidoscope 
   - [How to write macros?](#how-to-write-macros)
   - [How to install third-party plugins?](#how-to-install-third-party-plugins)
   - [How to work with the Focus protocol?](#how-to-work-with-the-focus-protocol)
+  - [An overview of the available Kaleidoscope plugins](#an-overview-of-the-available-kaleidoscope-plugins)
   - [Architecture documentation](#architecture-documentation)
   - [Coding style guidelines](#coding-style-guidelines)
 * [Idea template](#idea-template)
@@ -85,6 +86,16 @@ Ideas listed below also have their corresponding issue on the main Kaleidoscope 
 - **Related material**
   - [Focus documentation](https://github.com/keyboardio/Kaleidoscope/blob/master/doc/plugin/FocusSerial.md#wire-protocol)
   - [JavaScript client library](https://github.com/keyboardio/chrysalis-api/tree/master/packages/chrysalis-focus)
+
+## An overview of the available Kaleidoscope plugins
+
+- **Project name**: An overview of the available Kaleidoscope plugins
+- **Description**: A high-level overview of the existing Kaleidoscope plugins (those bundled with the firmware only, not including third-party ones - though having those included would be a big bonus too). The overview would be just that, a brief description for each plugin, perhaps with a short use-case to demonstrate how it can be useful. Doesn't need to include code samples, a use-case description is enough.
+- **Difficulty**: Medium
+- **Issue**: [#165](https://github.com/keyboardio/Kaleidoscope/issues/165)
+- **Related material**
+  - [algernon's old overview](https://asylum.madhouse-project.org/blog/2017/03/10/rose-tinted-glasses/)
+  - [existing plugin docs](https://github.com/keyboardio/Kaleidoscope/tree/master/doc/plugin)
 
 ## Architecture documentation
 
