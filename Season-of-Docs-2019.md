@@ -14,6 +14,7 @@ Ideas listed below also have their corresponding issue on the main Kaleidoscope 
   - [How to write macros?](#how-to-write-macros)
   - [How to install third-party plugins?](#how-to-install-third-party-plugins)
   - [How to work with the Focus protocol?](#how-to-work-with-the-focus-protocol)
+  - [How to use Chrysalis?](#how-to-use-chrysalis)
   - [An overview of the available Kaleidoscope plugins](#an-overview-of-the-available-kaleidoscope-plugins)
   - [Architecture documentation](#architecture-documentation)
   - [Document how USB HID works](#document-how-usb-hid-works)
@@ -87,6 +88,15 @@ Ideas listed below also have their corresponding issue on the main Kaleidoscope 
 - **Related material**
   - [Focus documentation](https://github.com/keyboardio/Kaleidoscope/blob/master/doc/plugin/FocusSerial.md#wire-protocol)
   - [JavaScript client library](https://github.com/keyboardio/chrysalis-api/tree/master/packages/chrysalis-focus)
+
+## How to use Chrysalis?
+
+- **Project name**: How to use Chrysalis?
+- **Description**: We should have documentation about how to use Chrysalis, how to reassign keys, use the colormap, and so on. This documentation should also include a troubleshooting chapter for common issues (permission issues, ModemManager, etc).
+- **Difficulty**: Medium
+- **Issue**: [Chrysalis#375](https://github.com/keyboardio/Chrysalis/issues/375)
+- **Related material**:
+  - [Chrysalis](https://github.com/keyboardio/Chrysalis)
 
 ## An overview of the available Kaleidoscope plugins
 
