@@ -2,14 +2,14 @@ The Arduino system has been designed to be accessible to people at all skill lev
 
 <h4>Step One: Set up the Arduino IDE</h4>
 
-1. Install version 1.6.10 or newer of the Arduino IDE from http://arduino.cc/download.  Unfortunately, the version packaged in Ubuntu is too ancient to support Arduino's new way of doing 3rd-party hardware.
+1. Install version 1.8.8 or newer of the Arduino IDE from http://arduino.cc/download.  Unfortunately, the version packaged in Ubuntu is too ancient to support Arduino's new way of doing 3rd-party hardware.
 
 2. Assuming you're untarring in the download directory:
 
     ```sh
     $ cd ~/Downloads
-    $ tar xvf arduino-1.8.5-linux64.tar.xz
-    $ sudo mv arduino-1.8.5 /usr/local/arduino
+    $ tar xvf arduino-1.8.8-linux64.tar.xz
+    $ sudo mv arduino-1.8.8 /usr/local/arduino
     $ cd /usr/local/arduino
     $ sudo ./install.sh
     ```
@@ -34,21 +34,21 @@ The Arduino system has been designed to be accessible to people at all skill lev
     If you see dialout in the list, you're good to go. If you don't, you'll have to add yourself and then get Linux to recognize the change in your current shell:
 
     ```sh
-    $ sudo adduser $USER dialout
+    $ sudo usermod -a -G dialout $USERq
     $ newgrp dialout   # or su - $USER, or log out and in again
     ```
 
     On Arch linux, Manjaro linux, and probably other Arch derivatives, the group for the device access is `uucp`. To add yourself to this group if necessary, use
 
-    ```sh
+    ```shq
     $ sudo usermod -a -G uucp $USER
-    $ su - $USER
+    $ newgrp uucp   # or su - $USER, or log out and in again
     ```
 
-6. and you most likely will have to tweak the `ARDUINO_PATH` (put this line in your shell-rc - minus the prompt of course)
+6. You may have to tweak the `ARDUINO_PATH` (put this line in your shell-rc)
 
     ```sh
-    $ export ARDUINO_PATH=/usr/local/arduino
+    export ARDUINO_PATH=/usr/local/arduino
     ```
 
 Next step: [Add keyboard support to Arduino](Add-keyboard-support-to-Arduino)
