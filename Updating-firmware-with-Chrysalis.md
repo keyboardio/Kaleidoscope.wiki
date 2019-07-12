@@ -4,7 +4,7 @@ As of January 2019, Chrysalis is still early in its life. Using Chrysalis to cha
 
 One thing Chrysalis does do pretty well as of today is to update the Model 01's firmware without the need to install the Arduino IDE or compile anything. 
 
-If flashing with Chrysalis doesn't work for you or you're interested in compiling your own firmware, you can use the Arduino IDE on a computer running macOS, Windows or Linux to build and install new firmware. Instructions for installing the Arduino IDE and using it to flash new firmware onto the Model 01 [[start on this wiki page|Install Arduino]].
+If flashing with Chrysalis doesn't work for you or you're interested in compiling your own firmware, you can use the Arduino IDE on a computer running macOS, Windows or Linux to build and install new firmware. You can find instructions for installing the Arduino IDE and using it to flash new firmware onto the Model 01 [[on this wiki page|Install Arduino]].
 
 **This guide was last updated for Chrysalis version 0.3.3**
 
