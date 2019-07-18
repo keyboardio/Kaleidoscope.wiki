@@ -34,7 +34,7 @@ The Arduino system has been designed to be accessible to people at all skill lev
     If you see dialout in the list, you're good to go. If you don't, you'll have to add yourself and then get Linux to recognize the change in your current shell:
 
     ```sh
-    $ sudo usermod -a -G dialout $USERq
+    $ sudo usermod -a -G dialout $USER
     $ newgrp dialout   # or su - $USER, or log out and in again
     ```
 
