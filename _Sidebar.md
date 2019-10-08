@@ -3,6 +3,7 @@
 Customizing and updating your keyboard with the GUI
 - [[Install Chrysalis|Installing-Chrysalis]]
 - [[Update the firmware|Updating-firmware-with-Chrysalis]]
+- [[Change your key layout|Edit-keymap-with-Chrysalis]]
 
 Customizing and updating your keyboard with Arduino
 - [[Install Arduino]]
