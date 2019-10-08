@@ -1,12 +1,10 @@
-Chrysalis is Keyboardio's upcoming graphical configuration tool for the Model 01 and other keyboards powered by Kaleidoscope.
+Chrysalis is Keyboardio's graphical configuration tool for the Model 01 and other keyboards powered by Kaleidoscope.
 
-As of October 2019, Chrysalis is still in beta. Using Chrysalis to change your keyboard's layout is not yet as easy to use as we'd like, but it's improving rapidly. 
-
-One thing Chrysalis does do pretty well as of today is to update the Model 01's firmware without the need to install the Arduino IDE or compile anything. 
+As of October 2019, Chrysalis is still in beta. It currently lets you change your keyboard's key layout, LED color scheme, and update your keyboard's firmware without the need to install the Arduino IDE or compile anything. 
 
 If flashing with Chrysalis doesn't work for you or you're interested in compiling your own firmware, you can use the Arduino IDE on a computer running macOS, Windows or Linux to build and install new firmware. You can find instructions for installing the Arduino IDE and using it to flash new firmware onto the Model 01 [[on this wiki page|Install Arduino]].
 
-**This guide was last updated for Chrysalis version 0.6.2**
+**This guide was last updated for Chrysalis version 0.6.2, though screenshots may be from earlier versions**
 
 
 ## 1. Download and install Chrysalis
