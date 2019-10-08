@@ -10,7 +10,7 @@ If flashing with Chrysalis doesn't work for you or you're interested in compilin
 ## 1. Download and install Chrysalis
 
 
-Start by following the installation instructions [over here|Installing-Chrysalis]
+Start by following the installation instructions [[over here|Installing-Chrysalis]].
 
 ## 2: Open Chrysalis' menu
 
