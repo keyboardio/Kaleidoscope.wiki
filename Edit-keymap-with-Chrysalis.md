@@ -25,14 +25,14 @@ You've now changed Space into a backspace.
 
 You've now selected the old "Backspace" key
 
-#6: Click "Space" in the key selector at the bottom of the screen.
+# 6: Click "Space" in the key selector at the bottom of the screen.
 
 ![](images/chrysalis/change-layout/click-old-backspace-2.png)
 
 You've turned Backspace into a Space key.
 
 
-#7: Click "Save Changes"
+# 7: Click "Save Changes"
 ![](images/chrysalis/change-layout/save-changes.png)
 
 Save Changes uploads your layout changes to your keyboard. That's it. You're all set.
