@@ -10,28 +10,27 @@ This tutorial will walk you through making a simple change to your keyboard layo
 ![](images/chrysalis/change-layout/connect.png)
 
 # 3. Click the "Space" key on the keyboard map to select it.
-![](images/chrysalis/change-layout/click-space.png)
+![](images/chrysalis/change-layout/click-space-2.png)
 
 You've now selected the Space key for editing.
 
 # 4. Click "Backspace" in the key selector at the bottom of the screen
-![](images/chrysalis/change-layout/click-space-2.png)
+![](images/chrysalis/change-layout/change-to-backspace.png)
 
 You've now changed Space into a backspace.
 
 # 5. Click on the old "Backspace" key on the keyboard map to select it.
+![](images/chrysalis/change-layout/click-old-backspace.png)
 
-![](images/chrysalis/change-layout/change-to-backspace.png)
 
 You've now selected the old "Backspace" key
 
 #6: Click "Space" in the key selector at the bottom of the screen.
 
-![](images/chrysalis/change-layout/click-old-backspace.png)
+![](images/chrysalis/change-layout/click-old-backspace-2.png)
 
 You've turned Backspace into a Space key.
 
-![](images/chrysalis/change-layout/click-old-backspace-2.png)
 
 #7: Click "Save Changes"
 ![](images/chrysalis/change-layout/save-changes.png)
