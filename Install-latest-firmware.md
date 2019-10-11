@@ -1,41 +1,40 @@
-This tutorial assumes that you have installed and configured the Arduino IDE according to [our instructions](Install-Arduino), and have already opened the Arduino IDE and connected your keyboard to your computer.
+This tutorial outlines how to load, build and install the latest firmware for your keyboard.
 
-## 1. Set up the Arduino IDE 
+## Before you begin
+Before you begin to install the latest firmware, ensure you have completed these requirements:
 
-If you haven't yet set up the Arduino IDE to build keyboard firmware, take a few minutes [to do that now](Install-Arduino).
+ - You have installed and configured the the Arduino IDE according to [our instructions](Install-Arduino).
+ - You have opened the Arduino IDE and connected your keyboard to your computer.
 
-## 2. Load the firmware source code
-
-Open the Arduino IDE's "File" menu, and click on the "Examples" submenu. Scroll down to 'Model01-Firmware'
+## 1. Load the firmware source code
+To load the firmware, open the Arduino IDE's "File" menu, and click on the "Examples" submenu. Scroll down to 'Model01-Firmware':
 
 ![](images/arduino-setup/select-model-01-firmware.png)
 
-Arduino will open a new window with the firmware configuration sketch at the top with a white background above green "status message" bar, which is itself above a black message log section at the bottom, where you can see detailed logs about what Arduino's doing.
+Arduino opens a new window showing the firmware configuration sketch, a black message log section and a green status message bar at the bottom. The message log displays detailed information about what Arduino is doing.
 
-_**Note:**  Even if you're excited to start customizing your keyboard's firmware, we recommend installing the default firmware at least once before you start making changes. This will give you a chance to make sure that the firmware update process works._
+_**Note:**  We recommend that you install the default firmware at least once before you start to make changes. This gives you a chance to ensure that the firmware update process works._
 
-## 3. Build the firmware
+## 2. Build the firmware
 
-Click on the check mark icon below "File" to build your firmware. 
+Click the check mark icon below "File" to build your firmware. 
 
 ![](images/arduino-setup/verify-model-01-firmware.png)
 
-If the firmware builds ok, Arduino will report "Done Compiling" in the green status bar.
+If the firmware builds successfully, Arduino reports "Done Compiling" in the green status bar.
 
 ![](images/arduino-setup/verify-ok.png)
 
-If something goes, wrong, the status bar will turn orange and contain an error message. Additionally, there may be text in the black message log with more details about the errors.  At this point, it may be helpful to expand the message log so that you can see a bit more about what's going on.
+If something goes wrong, the status bar turns orange and displays an error message. Additionally, there may be text in the black message log with more details about the error. At this point, it may be helpful to expand the message log so that you can see a bit more about what's going on.
 
 
 ![](images/arduino-setup/verify-failed.png)
 
-*Don't Panic. It's not your fault.*
+If you see errors, refer to [Getting help](Getting-help) for troubleshooting tips and useful resources.
 
-[See a list of ways to get help](Getting-help).
+## 3. Install the firmware
 
-## 4. Install the firmware
-
-  Hold down the PROG key (in the upper left of the keyboard), and then, without releasing it, click on the "right arrow" button in the sketch window menu bar. This will start the firmware install.
+Hold down the PROG key (in the upper left of the keyboard), and without releasing it, click on the "right arrow" button in the sketch window menu bar. This starts the firmware installation process.
 
 
 ![](images/arduino-setup/press-prog.png)
@@ -43,12 +42,12 @@ If something goes, wrong, the status bar will turn orange and contain an error m
 ![](images/arduino-setup/upload-sketch.png)
 
 
-If everything goes ok, the Model 01's LED's will flash red across the board as the firmware is installed, and then the "LED" key will glow blue. 
+If the process is successful, the Model 01's LED's flash red across the board as the firmware is installed, and then the "LED" key glows blue. 
 
-On Windows, you may also see message "the device "Model 01 is undergoing additional configuration." 
+On Windows, you may also see the message "the device Model 01 is undergoing additional configuration." 
 
 If you have any trouble flashing your keyboard's firmware, check to see if the issue is addressed on the [Troubleshooting Firmware Upload Issues](Troubleshooting-Firmware-Upload-Issues) page.
 
-   **Congratulations, you've just installed the latest firmware on your keyboard!**
+**Congratulations, you've just installed the latest firmware on your keyboard!**
 
 Next step: [Edit a Keymap](Edit-a-keymap)
