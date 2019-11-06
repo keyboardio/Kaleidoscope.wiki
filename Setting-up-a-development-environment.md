@@ -9,7 +9,7 @@ Note: This workflow has been verified from a blank slate on Mac OS X High Sierra
 
 If you want to make changes to the Kaleidoscope runtime or any of the bundled plugins and have previously installed Kaleidoscope or the Keyboardio hardware definitions using the Arduino Boards Manager, you will need to uninstall that prebuilt package and replace it with the GitHub version. This will make it easier to update to the latest versions of Kaleidoscope and Kaleidoscope plugins, and to propose changes to them with GitHub pull requests.
 
-1. The procedure _might_ be to go into the boards manager and click “uninstall” on the keyboardio hardware definitions. _If you do this step, please update this page to validate or correct this instruction._
+1. The procedure _might_ be to go into the boards manager and click “remove” on the keyboardio hardware definitions.
 2. Follow the instructions in the [Kaleidoscope readme](https://github.com/keyboardio/Kaleidoscope). [NOTE: The instructions in that README will be changing to push users to installing from the Arduino IDE] 
 3. Follow instructions in [in the Model01-Firmware readme](https://github.com/keyboardio/Model01-Firmware). (I cloned this repo inside `$HOME/kaleidoscope` which seemed to work.)
 
