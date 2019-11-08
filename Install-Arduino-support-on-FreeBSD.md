@@ -43,20 +43,9 @@ The Arduino system has been designed to be accessible to people at all skill lev
       $ sudo service devfs restart
       ```
 
-<h4>Step Two: using the FreeBSD fork.</h4>
-
-The FreeBSD support pull request hasn't been pulled into mainline yet, and until it is, you can use my branch at `http://github.com/bjc/Kaleidoscope`.
+<h4>Step Two: retrieve your firmware.</h4>
 
    1. Check out the Keyboardio-Bundle according to the existing documentation.
-
-   2. Pull in my fork as another remote repository in the Kaleidoscope repository.
-
-      ```sh
-      $ cd $HOME/Arduino/hardware/keyboardio/avr/libraries/Kaleidoscope
-      $ git remote add bjc https://github.com/bjc/Kaleidoscope.git
-      $ git fetch bjc
-      $ git checkout -b freebsd-port bjc/freebsd-port
-      ```
 
 <h4>Step three: compiling the firmware and flashing the keyboard.</h4>
 
