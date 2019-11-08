@@ -60,4 +60,26 @@ The Arduino system has been designed to be accessible to people at all skill lev
 
 **Congrats, you've just installed the latest firmware!!**
 
+## FreeBSD Boot Protocol
+
+If your keyboard is recognised in `dmesg` output, but doesn't work once
+the kernel is loaded, you may need to switch the firmware's default operating
+mode to `HID BOOT PROTOCOL` like so:
+
+```diff
+diff --git src/BootKeyboard/BootKeyboard.h src/BootKeyboard/BootKeyboard.h
+index 3cfe7b1..85d077a 100644
+--- src/BootKeyboard/BootKeyboard.h
++++ src/BootKeyboard/BootKeyboard.h
+@@ -65,7 +65,7 @@ class BootKeyboard_ : public PluggableUSBModule {
+     uint8_t getProtocol(void);
+     void setProtocol(uint8_t protocol);
+ 
+-    uint8_t default_protocol = HID_REPORT_PROTOCOL;
++    uint8_t default_protocol = HID_BOOT_PROTOCOL;
+ 
+   protected:
+     HID_BootKeyboardReport_Data_t _keyReport, _lastKeyReport;
+```
+
 Next step: [Edit a Keymap](Edit-a-keymap)
