@@ -72,3 +72,5 @@ Editing a keymap is core to what Kaleidoscope (the firmware that powers your key
 3.  Now when you press the `PROG` key it will send an `ESCAPE` to your computer.
 
 Alternatively you can trigger the firmware upload by typing `make flash` from the `Model01-Firmware` directory.
+
+Please note, if you have already used Chrysalis, this won't work for you. Please see the explanation [here](https://community.keyboard.io/t/stuck-with-old-custom-layout/3504/3)
