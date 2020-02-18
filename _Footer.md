@@ -1,0 +1,1 @@
+Note, if you have already used Chrysalis, this won't work for you. Please see the explanation [here](https://community.keyboard.io/t/stuck-with-old-custom-layout/3504/3)
