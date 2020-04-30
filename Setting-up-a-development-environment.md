@@ -36,14 +36,14 @@ $HOME
 4. `make` - this will just compile your code and *not* try to upload things. It will show a ton of output, which you can ignore in most cases. If it fails, check, if all prerequisites are met and the checkout worked properly.
 5. `make flash`. When you get the `Press ENTER to continue` prompt, hold down the `Prog` key on your keyboard, then press enter, and release the prog key as soon as it glows red. You should see red leds light up along the left half of your keyboard. When that command completes, the board should have flashed the standard layout. If you did any changes before using Arduino, you might want to copy that over and try it. The path for the Arduino sketches Model01 firmware example is usually ~/Documents/Arduino/Model01-Firmware. 
 
-I would recommend creating your own Firmware-Directory for developing purpose (or more than one?). This way, you can keep the original one always as a reference, and you can publish ours on github independently.
+I would recommend creating your own Firmware-Directory for developing purpose (or more than one?). This way, you can keep the original one always as a reference, and you can publish yours on github independently.
 
 I did the following:
 
 1. create a new directory in the `libraries` folder: `mkdir ~/Documents/Arduino/hardware/keyboardio/avr/libraries/MyLayout´
 2. copy the contents of the `Model01-Firmware` directory over into that: `cd ~/Documents/Arduino/hardware/keyboardio/avr/libraries/MyLayout; cp -r ../Model01-Firmware/* .`
 3. in that directory, the `make` and `make flash` commands should work.
-4. if you want to (also) use the Arduino IDE for this, you need to rename the ino-file to match the directory name (in our case `MyLayout.ino` and change the name in the file `library.properties` accordingly.
+4. if you want to (also) use the Arduino IDE for this, you need to rename the ino-file to match the directory name (in our case `MyLayout.ino` and change the name in the file `library.properties` accordingly. This way you can use the Arduino IDE for flashing your Keyboard, which might be more convenient. But: if you use a different Editor than the Arduino IDE but want to compile and flash using it, make sure that in preferences the checkbox for `external editor` is set!
 
 At this point, you've got a command-line workflow to install the default sketch. The next step is...
 
@@ -68,7 +68,7 @@ the first option has the advantage that you could open pull requests for having 
 
 But in both cases: Modify your local copy to your heart's content, and push your changes to github whenever you want.
 
-To make things accessible more convinient you can add a link to your Firmware-directory somewhere in the filesystem: `cd ~/projects; ln -s ~/Documents/Arduino/hardware/keyboardio/avr/libraries/MyLayout`- this would create a link to your layout directory in our personal projects-folder. Compiling it should also work from that directory. 
+To make things accessible more convinient you can add a link to your Firmware-directory somewhere in the filesystem: `cd ~/projects; ln -s ~/Documents/Arduino/hardware/keyboardio/avr/libraries/MyLayout`- this would create a link to your layout directory in our personal projects-folder. Compiling and flashing it should also work from that directory. 
 
 ### getting up to date 
 
