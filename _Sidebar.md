@@ -15,6 +15,7 @@ Customizing and updating your keyboard with Arduino
 Troubleshooting
 - [[Troubleshooting Firmware Upload Issues]]
 - [[Mac Keyboard Assistant]]
+- [[Hardware Test Mode]]
 
 Advanced Topics
 - [[EEPROM Customizing Without Programming]]
