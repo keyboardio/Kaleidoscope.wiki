@@ -1,18 +1,8 @@
 This is a list of the stable core plugins. Noncore plugins can be found at https://community.keyboard.io/c/programming/Discuss-Kaleidoscope-Plugins-one-thread-per-plugin
 
-<h4>Kaleidoscope-DualUse</h4>
+\<h4>Kaleidoscope-EEPROM-Keymap</h4>
 
-[Kaleidoscope-DualUse Documentation](https://github.com/keyboardio/Kaleidoscope-DualUse)
-
-There are a number of keys on our keyboards that we usually hold in combination with others. We also have keys that we usually press and release, and don't want to hold them for repeating. Then we have the others which we sometimes hold to repeat them, such as Space held to insert a number of whitespace characters. The interesting thing that falls out of this, is that there are keys we hold, but never tap, and others which we never hold. What if we could combine these?
-
-What if we had a key that acted as Control when held, but Esc when tapped in isolation? No useful functionality lost, and we have one key less to place on the keyboard! We can even put Esc to a more convenient position, perhaps.
-
-Dual-use keys do just this: if you hold them, and press any other key, they will act as a modifier or momentary layer switcher. If you hold them for a longer period, they - again - will act as modifiers / momentary switchers. But if you tap and release them in isolation, they will act as another key instead.
-
-<h4>Kaleidoscope-EEPROM-Keymap</h4>
-
-[Kaleidoscope-EEPROM-Keymap Documentation](https://github.com/keyboardio/Kaleidoscope-EEPROM-Keymap)
+[Kaleidoscope-EEPROM-Keymap Documentation](https://github.com/keyboardio/Kaleidoscope/blob/master/docs/plugins/EEPROM-Keymap.md)
 
 While keyboards usually ship with a keymap programmed in, to be able to change that keymap, without flashing new firmware, we need a way to place the keymap into a place we can update at run-time, and which persists across reboots. Fortunately, we have a bit of EEPROM on the keyboard, and can use it to store either the full keymap (and saving space in the firmware then), or store an overlay there. In the latter case, whenever there is a non-transparent key on the overlay, we will use that instead of the keyboard default.
 
@@ -20,13 +10,13 @@ In short, this plugin allows us to change our keymaps, without having to compile
 
 <h4>Kaleidoscope-Escape-OneShot</h4>
 
-[Kaleidoscope-Escape-OneShot Documentation](https://github.com/keyboardio/Kaleidoscope-Escape-OneShot)
+[Kaleidoscope-Escape-OneShot Documentation](https://github.com/keyboardio/Kaleidoscope/blob/master/docs/plugins/Escape-OneShot.md)
 
 Turn the Esc key into a special key, that can cancel any active OneShot effect - or act as the normal Esc key if none are active. For those times when one accidentally presses a one-shot key, or change their minds.
 
 <h4>Kaleidoscope-KeyLogger</h4>
 
-[Kaleidoscope-KeyLogger Documentation](https://github.com/keyboardio/Kaleidoscope-KeyLogger)
+[Kaleidoscope-KeyLogger Documentation](https://github.com/keyboardio/Kaleidoscope/blob/master/docs/plugins/KeyLogger.md)
 
 The KeyLogger plugin, as the name suggests, implements a key logger for the Kaleidoscope firmware. It logs the row and column of every key press and release, along with the event, and the layer number, in a format that is reasonably easy to parse, to the Serial interface.
 
@@ -34,7 +24,7 @@ The KeyLogger plugin, as the name suggests, implements a key logger for the Kale
 
 <h4>Kaleidoscope-Leader</h4>
 
-[Kaleidoscope-Leader Documentation](https://github.com/keyboardio/Kaleidoscope-Leader)
+[Kaleidoscope-Leader Documentation](https://github.com/keyboardio/Kaleidoscope/blob/master/docs/plugins/Leader.md)
 
 Leader keys are a kind of key where when they are tapped, all following keys are swallowed, until the plugin finds a matching sequence in the dictionary, it times out, or fails to find any possibilities. When a sequence is found, the corresponding action is executed, but the processing still continues. If any key is pressed that is not the continuation of the existing sequence, processing aborts, and the key is handled normally.
 
@@ -44,7 +34,7 @@ So we put ``LEAD u`` and ``LEAD u h e a r t`` in the dictionary only. The first 
 
 <h4>Kaleidoscope-Macros</h4>
 
-[Kaleidoscope-Macros Documentation](https://github.com/keyboardio/Kaleidoscope-Macros)
+[Kaleidoscope-Macros Documentation](https://github.com/keyboardio/Kaleidoscope/blob/master/docs/plugins/Macros.md)
 
 Macros are a standard feature on many keyboards and Kaleidoscope-powered ones are no exceptions. Macros are a way to have a single key-press do a whole lot of things under the hood: conventionally, macros play back a key sequence, but with Kaleidoscope, there is much more we can do. Nevertheless, playing back a sequence of events is still the primary use of macros.
 
@@ -52,7 +42,7 @@ Playing back a sequence means that when we press a macro key, we can have it pla
 
 <h4>Kaleidoscope-MagicCombo</h4>
 
-[Kaleidoscope-MagicCombo Documentation](https://github.com/keyboardio/Kaleidoscope-MagicCombo)
+[Kaleidoscope-MagicCombo Documentation](https://github.com/keyboardio/Kaleidoscope/blob/master/docs/plugins/MagicCombo.md)
 
 The MagicCombo extension provides a way to perform custom actions when a particular set of keys are held down together. The functionality assigned to these keys are not changed, and the custom action triggers as long as all keys within the set are pressed. The order in which they were pressed do not matter.
 
@@ -60,7 +50,7 @@ This can be used to tie complex actions to key chords.
 
 <h4>Kaleidoscope-OneShot</h4>
 
-[Kaleidoscope-OneShot Documentation](https://github.com/keyboardio/Kaleidoscope-OneShot)
+[Kaleidoscope-OneShot Documentation](https://github.com/keyboardio/Kaleidoscope/blob/master/docs/plugins/OneShot.md)
 
 One-shots are a new kind of behaviour for your standard modifier and momentary layer keys: instead of having to hold them while pressing other keys, they can be tapped and released, and will remain active until any other key is pressed. In short, they turn ``Shift, A`` into ``Shift+A``, and ``Fn, 1`` to ``Fn+1``. The main advantage is that this allows us to place the modifiers and layer keys to positions that would otherwise be awkward when chording. Nevertheless, they still act as normal when held, that behaviour is not lost.
 
@@ -70,7 +60,7 @@ To make multi-modifier, or multi-layer shortcuts possible, one-shot keys remain 
 
 <h4>Kaleidoscope-ShapeShifter</h4>
 
-[Kaleidoscope-ShapeShifter Documentation](https://github.com/keyboardio/Kaleidoscope-ShapeShifter)
+[Kaleidoscope-ShapeShifter Documentation](https://github.com/keyboardio/Kaleidoscope/blob/master/docs/plugins/ShapeShifter.md)
 
 ShapeShifter is a plugin that makes it considerably easier to change what symbol is input when a key is pressed together with ``Shift``. If one wants to rearrange the symbols on the number row for example, without modifying the layout on the operating system side, this plugin is where one can turn to.
 
@@ -78,7 +68,7 @@ What it does, is very simple: if any key in its dictionary is found pressed whil
 
 <h4>Kaleidoscope-SpaceCadet</h4>
 
-[Kaleidoscope-SpaceCadet Documentation](https://github.com/keyboardio/Kaleidoscope-SpaceCadet)
+[Kaleidoscope-SpaceCadet Documentation](https://github.com/keyboardio/Kaleidoscope/blob/master/docs/plugins/SpaceCadet.md)
 
 Space Cadet is a way to make it more convenient to input parens - those ``(`` and ``)`` things -, symbols that a lot of programming languages use frequently. If you are working with Lisp, you are using these all the time.
 
@@ -90,7 +80,7 @@ After getting used to the Space Cadet style of typing, you may wish to enable th
 
 <h4>Kaleidoscope-TapDance</h4>
 
-[Kaleidoscope-TapDance Documentation](https://github.com/keyboardio/Kaleidoscope-TapDance)
+[Kaleidoscope-TapDance Documentation](https://github.com/keyboardio/Kaleidoscope/blob/master/docs/plugins/TapDance.md)
 
 Tap-dance keys are general purpose, multi-use keys, which trigger a different action based on the number of times they were tapped in sequence. As an example to make this clearer, one can have a key that inputs ``A`` when tapped once, inputs ``B`` when tapped twice, and lights up the keyboard in Christmas colors when tapped a third time.
 
@@ -112,6 +102,6 @@ There is one additional value the tapDanceAction parameter can ``take: kaleidosc
 
 <h4>Kaleidoscope-TopsyTurvy</h4>
 
-[Kaleidoscope-TopsyTurvy Documentation](https://github.com/keyboardio/Kaleidoscope-TopsyTurvy)
+[Kaleidoscope-TopsyTurvy Documentation](https://github.com/keyboardio/Kaleidoscope/blob/master/docs/plugins/TopsyTurvy.md)
 
 TopsyTurvy is a plugin that inverts the behaviour of the Shift key for some selected keys. That is, if configured so, it will input ``!`` when pressing the ``1`` key without ``Shift``, but with the modifier pressed, it will input the original ``1`` symbol.
