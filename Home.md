@@ -36,6 +36,7 @@ It is intended to support both users and developers working with (or contributin
 <td valign="top">
 
 <h3>With Arduino</h3>
+
 * [Introduction](Keyboardio-Model-01-Introduction)
 * [Install Arduino IDE](Install-Arduino)
 * [[Install the latest firmware|Install-latest-firmware]]
