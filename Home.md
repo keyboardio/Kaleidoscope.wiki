@@ -46,7 +46,13 @@ It is intended to support both users and developers working with (or contributin
 
 <h3>With Chrysalis</h3>
 
-* [Use the GUI to update your keyboard's firmware](Updating-firmware-with-Chrysalis)
+* [[Install Chrysalis|Installing-Chrysalis]]
+* [[Update the firmware|Updating-firmware-with-Chrysalis]]
+* [[Change your key layout|Edit-keymap-with-Chrysalis]]
+
+
+
+
 
 </td>
 <td valign="top">
