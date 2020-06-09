@@ -24,7 +24,7 @@ Advanced Topics
 Developing for Kaleidoscope
 - [Design Philosophy](https://kaleidoscope.readthedocs.io/en/latest/codebase/design-philosophy.html)
 - [Release Testing](https://kaleidoscope.readthedocs.io/en/latest/codebase/release-testing.html)
-- [[Develop Interdependent Kaleidoscope Plugins]]
+- [Develop Interdependent Kaleidoscope Plugins](https://kaleidoscope.readthedocs.io/en/latest/development/interdependent-plugins.html)
 - [Kaleidoscope C++ Coding Style Guide](https://kaleidoscope.readthedocs.io/en/latest/codebase/code-style.html)
 - [Automated test builds](https://travis-ci.org/Keyboardio)
 
