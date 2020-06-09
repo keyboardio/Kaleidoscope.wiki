@@ -25,7 +25,7 @@ Developing for Kaleidoscope
 - [Design Philosophy](https://kaleidoscope.readthedocs.io/en/latest/codebase/design-philosophy.html)
 - [Release Testing](https://kaleidoscope.readthedocs.io/en/latest/codebase/release-testing.html)
 - [[Develop Interdependent Kaleidoscope Plugins]]
-- [Kaleidoscope C++ Coding Style Guide](https://github.com/keyboardio/Kaleidoscope/blob/master/doc/CODING_STYLE.md)
+- [Kaleidoscope C++ Coding Style Guide](https://kaleidoscope.readthedocs.io/en/latest/codebase/code-style.html)
 - [Automated test builds](https://travis-ci.org/Keyboardio)
 
 Reference docs
