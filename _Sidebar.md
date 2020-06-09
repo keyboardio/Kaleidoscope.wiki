@@ -1,17 +1,5 @@
 [[Keyboardio Model 01 Introduction]]
 
-Customizing and updating your keyboard with the GUI
-- [[Install Chrysalis|Installing-Chrysalis]]
-- [[Update the firmware|Updating-firmware-with-Chrysalis]]
-- [[Change your key layout|Edit-keymap-with-Chrysalis]]
-
-Customizing and updating your keyboard with Arduino
-- [[Install Arduino]]
-- [[Add keyboard support to Arduino]]
-- [[Install the latest firmware|Install-latest-firmware]]
-- [[Change your key layout|Edit-A-Keymap]]
-
-
 Troubleshooting
 - [[Troubleshooting Firmware Upload Issues]]
 - [[Mac Keyboard Assistant]]
