@@ -30,7 +30,7 @@ Developing for Kaleidoscope
 
 Reference docs
 
-- [[Core LED Effects]]
+- [Core LED Effects](https://kaleidoscope.readthedocs.io/en/latest/overviews/leds.html)
 - [[Core Plugins]]
 - [[Third Party Plugins and Effects]]
 - [[Keycode meanings]]
