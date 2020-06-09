@@ -1,4 +1,4 @@
-The Keyboardio firmware should, in order:  
+Kaleidoscope should, in order:  
 
 1) Work well as a keyboard 
 2) Be compatible with real hardware 
