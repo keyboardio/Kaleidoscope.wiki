@@ -1,6 +1,6 @@
 Chrysalis is a graphical tool to modify key layouts for keyboards running Kaleidoscope. If you don't yet have it installed, you [[should follow these instructions|Installing-Chrysalis]] before proceeding.
 
-This tutorial will walk you through making a simple change to your keyboard layout: Swapping the `Space` and `Backspace` keys.
+This tutorial will walk you through making a simple change to your keyboard layout: Swapping the `Space` and `Backspace` keys. While the example shows the Keyboardio Model 01, the process is the same for any keyboard running Kaleidoscope.
 
 # 1. Start Chrysalis
 
