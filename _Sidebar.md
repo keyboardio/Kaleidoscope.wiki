@@ -22,7 +22,7 @@ Advanced Topics
 - [[Flashing a new bootloader]]
 
 Developing for Kaleidoscope
-- [[Design Philosophy]]
+- [Design Philosophy](https://kaleidoscope.readthedocs.io/en/latest/codebase/design-philosophy.html)
 - [[Firmware Functionality Testing]]
 - [[Develop Interdependent Kaleidoscope Plugins]]
 - [Kaleidoscope C++ Coding Style Guide](https://github.com/keyboardio/Kaleidoscope/blob/master/doc/CODING_STYLE.md)
