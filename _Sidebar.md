@@ -18,7 +18,7 @@ Troubleshooting
 - [[Hardware Test Mode]]
 
 Advanced Topics
-- [[EEPROM Customizing Without Programming]]
+- [EEPROM - Customization Without Programming](https://kaleidoscope.readthedocs.io/en/latest/overviews/eeprom.html)
 - [[Flashing a new bootloader]]
 
 Developing for Kaleidoscope
