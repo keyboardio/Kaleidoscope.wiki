@@ -54,5 +54,5 @@ Community
 
 -----------
 Rules
-- [Code of Conduct](https://github.com/keyboardio/Kaleidoscope/blob/master/CODE_OF_CONDUCT.md)
+- [Code of Conduct](https://kaleidoscope.readthedocs.io/en/latest/code_of_conduct.html)
 - [License](https://github.com/keyboardio/Kaleidoscope/blob/master/LICENSE)
