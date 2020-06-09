@@ -1,3 +1,5 @@
+Migrated to [[https://kaleidoscope.readthedocs.io/en/latest/overviews/leds.html]] by @obra on 2020-06-08
+
 This is the list of the stable LED effects in the core libraries.
 
 <h4>LED-ActiveModColor</h4>
