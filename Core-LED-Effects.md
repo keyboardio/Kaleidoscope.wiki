@@ -6,10 +6,7 @@ A very simple plugin, that lights up the LED in white under any active modifier,
 
 <h4>Kaleidoscope-LEDEffects</h4>
 
-The LEDEffects plugin provides a selection of LED effects, each of them fairly simple, simple enough to not need a plugin of their own. There are a number of different effects included in the package, all of them are available once including the header, and one's free to choose any number of them. See this page for diagrams of the layouts:
-
-https://github.com/keyboardio/Kaleidoscope-LEDEffects
-
+The LEDEffects plugin provides a selection of LED effects, each of them fairly simple, simple enough to not need a plugin of their own. There are a number of different effects included in the package, all of them are available once including the header, and one's free to choose any number of them. 
 <h4>Kaleidoscope-LEDEffect-BootGreeting</h4>
 
 If you want to have your keyboard signal when it turns on, but you don't want to use any more complicated LED modes, this plugin is for you. It will make the ``LEDEffectNext`` key on your keymap slowly breathe for about ten seconds after plugging the keyboard in (without blocking the normal functionality of the keyboard, of course).
