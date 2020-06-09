@@ -1,3 +1,6 @@
+Migrated to [[https://kaleidoscope.readthedocs.io/en/latest/codebase/release-testing.html]] 2020-06-08 by @obra
+
+
 Before a new release of Kaleidoscope, the following test process should be run through on all supported operating systems.
 
 (As of August 2017, this whole thing really applies to Model01-Firmware, but we hope to generalize it to Kaleidoscope)
