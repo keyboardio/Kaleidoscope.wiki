@@ -1,5 +1,7 @@
 # Using EEPROM
 
+Migrated to [[https://kaleidoscope.readthedocs.io/en/latest/overviews/eeprom.html]] on 2020-06-08 by @obra.
+
 ## Why Use EEPROM?
 
 While we've done our best to make it easy to change how your keyboard works by changing your firmware & re-flashing it, sometimes it would be convenient to be able to make changes without having to go through that rigamarole.
