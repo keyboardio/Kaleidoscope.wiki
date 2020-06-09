@@ -34,13 +34,17 @@ It is intended to support both users and developers working with (or contributin
 </tr>
 <tr>
 <td valign="top">
-With Arduino
+
+<h3>With Arduino</h3>
 * [Introduction](Keyboardio-Model-01-Introduction)
 * [Install Arduino IDE](Install-Arduino)
 * [[Install the latest firmware|Install-latest-firmware]]
 * [Change your key layout](Edit-A-Keymap)
 * [Troubleshooting](Troubleshooting-Firmware-Upload-Issues)
-With Chrysalis
+
+
+<h3>With Chrysalis</h3>
+
 * [Use the GUI to update your keyboard's firmware](Updating-firmware-with-Chrysalis)
 
 </td>
