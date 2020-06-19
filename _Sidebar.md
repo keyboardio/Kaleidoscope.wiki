@@ -30,7 +30,4 @@ Community
 - [keyboardio website](https://shop.keyboard.io/)
 - [Forum](https://community.keyboard.io/)
 - [Discord live chat](https://discord.gg/4az77sf)
-
------------
-Rules
 - [Code of Conduct](https://kaleidoscope.readthedocs.io/en/latest/code_of_conduct.html)
