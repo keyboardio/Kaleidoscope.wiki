@@ -18,7 +18,7 @@ Reference docs
 - [Core LED Effects](https://kaleidoscope.readthedocs.io/en/latest/customization/leds.html)
 - [Core Plugins](https://kaleidoscope.readthedocs.io/en/latest/customization/core-plugins.html)
 - [[Third Party Plugins and Effects]]
-- [[Keycode meanings]]
+- [Keycode meanings](https://kaleidoscope.readthedocs.io/en/latest/customization/keycodes.html)
 - [[Default Model 01 QWERTY Layout]]
 - [[Common Alternate Layouts]]
 
