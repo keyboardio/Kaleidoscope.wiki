@@ -1,1 +1,1 @@
-Migrated to [[https://kaleidoscope.readthedocs.io/en/latest/overviews/core-plugins.html]] 2020-06-08 by @obra
+Migrated to [[https://kaleidoscope.readthedocs.io/en/latest/customization/core-plugins.html]] 2020-06-08 by @obra

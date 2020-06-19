@@ -6,7 +6,7 @@ Troubleshooting
 - [[Hardware Test Mode]]
 
 Advanced Topics
-- [EEPROM - Customization Without Programming](https://kaleidoscope.readthedocs.io/en/latest/overviews/eeprom.html)
+- [EEPROM - Customization Without Programming](https://kaleidoscope.readthedocs.io/en/latest/customization/eeprom.html)
 - [[Flashing a new bootloader]]
 
 Development and customization
@@ -15,8 +15,8 @@ Development and customization
 
 Reference docs
 
-- [Core LED Effects](https://kaleidoscope.readthedocs.io/en/latest/overviews/leds.html)
-- [Core Plugins](https://kaleidoscope.readthedocs.io/en/latest/overviews/core-plugins.html)
+- [Core LED Effects](https://kaleidoscope.readthedocs.io/en/latest/customization/leds.html)
+- [Core Plugins](https://kaleidoscope.readthedocs.io/en/latest/customization/core-plugins.html)
 - [[Third Party Plugins and Effects]]
 - [[Keycode meanings]]
 - [[Default Model 01 QWERTY Layout]]
