@@ -9,8 +9,8 @@ A step by step guide to customizing your keyboard
 ### With Arduino (to customize the source code)
 
 * [Introduction](Keyboardio-Model-01-Introduction)
-* [Install Arduino IDE](Install-Arduino)
-* [[Install the latest firmware|Install-latest-firmware]]
+* [Install Arduino IDE](https://kaleidoscope.readthedocs.io/en/latest/setup_toolchain.html)
+* [[Install the latest firmware](https://kaleidoscope.readthedocs.io/en/latest/build_default_firmware.html)
 * [Change your key layout](Edit-A-Keymap)
 * [Troubleshooting](Troubleshooting-Firmware-Upload-Issues)
 
