@@ -1,6 +1,6 @@
 # Welcome to the Kaleidoscope firmware wiki!
 
-This wiki a good entry point to documentation about Kaleidoscope, an open source firmware platform for keyboards and other input devices. 
+This wiki a good entry point to documentation about Kaleidoscope, an open source firmware platform for keyboards and other input devices. We're in the process of migrating most developer and customization content to https://kaleidoscope.readthedocs.io/
 
 ## Getting Started
 
