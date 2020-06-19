@@ -1,41 +1,12 @@
-<h1>Welcome to the Kaleidoscope firmware wiki!</h1>
+# Welcome to the Kaleidoscope firmware wiki!
 
-This wiki is the main source of documentation for the Kaleidoscope firmware that powers Keyboardio keyboards. 
+This wiki a good entry point to documentation about Kaleidoscope, an open source firmware platform for keyboards and other input devices. 
 
-It is intended to support both users and developers working with (or contributing to) the project. 
+## Getting Started
 
-## Quick navigation
+A step by step guide to customizing your keyboard
 
-
-<table>
-<tr>
-<th>Getting started</th>
-<th>Code</th>
-<th>Community</th>
-</tr>
-<tr><th>
-
-!["preferences" by ProSymbols from the Noun Project](images/preferences.png)
-
-</th><th>
-
-!["books" by Gonzalo Bravo from the Noun Project](images/books2x.png)
-
-</th><th>
-
-![icon created by Hans Gerhard Meier for the Noun Project](images/community2x.png)
-
-</th>
-</tr>
-<tr>
-<td>A step-by-step guide to configuring Kaleidoscope on your Model 01</td>
-<td>Source code for Kaleidoscope and the Chrysalis graphical configuration tool</td>
-<td>About the project, our community, and how you can contribute</td>
-</tr>
-<tr>
-<td valign="top">
-
-<h3>With Arduino</h3>
+### With Arduino (to customize the source code)
 
 * [Introduction](Keyboardio-Model-01-Introduction)
 * [Install Arduino IDE](Install-Arduino)
@@ -44,7 +15,7 @@ It is intended to support both users and developers working with (or contributin
 * [Troubleshooting](Troubleshooting-Firmware-Upload-Issues)
 
 
-<h3>With Chrysalis</h3>
+### With Chrysalis (the graphical configuration tool)
 
 * [[Install Chrysalis|Installing-Chrysalis]]
 * [[Update the firmware|Updating-firmware-with-Chrysalis]]
@@ -52,21 +23,20 @@ It is intended to support both users and developers working with (or contributin
 
 
 
+## Source code
 
+Source code for Kaleidoscope and the Chrysalis graphical configuration tool
 
-</td>
-<td valign="top">
-
-* [Model 01 firmware](https://github.com/keyboardio/Model01-Firmware)
 * [Kaleidoscope core](https://github.com/keyboardio/Kaleidoscope)
+* [Model 01 firmware](https://github.com/keyboardio/Model01-Firmware)
 * [Chrysalis GUI](https://github.com/keyboardio/Chrysalis)
 
-</td><td valign="top">
+## Community 
+
+About the project, our community, and how you can contribute
 
 * [Code of Conduct](https://kaleidoscope.readthedocs.io/en/latest/code_of_conduct.html)
 * [Keyboardio website](http://keyboard.io/)
 * [Community forum](https://community.keyboard.io/)
 * [Live chat on Discord](https://discord.gg/4az77sf)
 
-</td>
-</table>
