@@ -38,5 +38,5 @@ About the project, our community, and how you can contribute
 * [Code of Conduct](https://kaleidoscope.readthedocs.io/en/latest/code_of_conduct.html)
 * [Keyboardio website](http://keyboard.io/)
 * [Community forum](https://community.keyboard.io/)
-* [Live chat on Discord](https://discord.gg/4az77sf)
+* [Live chat on Discord](https://keyboard.io/discord-invite)
 
