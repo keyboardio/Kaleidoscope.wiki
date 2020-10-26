@@ -8,7 +8,7 @@ I am going to share my efforts toward improving my workspace with Atreus.  Every
 
 Past that, these seem like good directions:
 * list of resources for first timers
-* sharing layouts with each other
+* members sharing layouts with each other
 * ideas to optimize core movements (editing, documents, workspaces, sessions)
 
 
