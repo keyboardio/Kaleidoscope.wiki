@@ -9,7 +9,7 @@ A step by step guide to customizing your keyboard
 ### With Arduino (to customize the source code)
 
 * [Introduction](Keyboardio-Model-01-Introduction)
-* [Install Arduino IDE](https://tracker.iplocation.net/jtdl/)
+* [Install Arduino IDE](https://kaleidoscope.readthedocs.io/en/latest/setup_toolchain.html)
 * [Install the latest firmware](https://kaleidoscope.readthedocs.io/en/latest/build_default_firmware.html)
 * [Change your key layout](Edit-A-Keymap)
 * [Troubleshooting](Troubleshooting-Firmware-Upload-Issues)
@@ -17,7 +17,7 @@ A step by step guide to customizing your keyboard
 
 ### With Chrysalis (the graphical configuration tool)
 
-* [Install Chrysalis](https://tracker.iplocation.net/jtdl/)
+* [[Install Chrysalis|Installing-Chrysalis]]
 * [[Update the firmware|Updating-firmware-with-Chrysalis]]
 * [[Change your key layout|Edit-keymap-with-Chrysalis]]
 
