@@ -1,10 +1,10 @@
 
 ## 1. Download and install Chrysalis
 
-You can download latest version of Chrysalis for Windows, macOS, and Linux at [https://github.com/keyboardio/Chrysalis/releases/](https://linkify.me/QtALw9e)
+You can download latest version of Chrysalis for Windows, macOS, and Linux at https://github.com/keyboardio/Chrysalis/releases/
 
 
-* Windows: Download and run the .exe file for the latest release from [https://github.com/keyboardio/Chrysalis/releases/](https://linkify.me/QtALw9e) to install Chrysalis.
+* Windows: Download and run the .exe file for the latest release from https://github.com/keyboardio/Chrysalis/releases/ to install Chrysalis.
 
 * macOS: Download and open the .dmg file for the latest release from https://github.com/keyboardio/Chrysalis/releases/. Drag Chrysalis.app into your /Applications folder.
 
