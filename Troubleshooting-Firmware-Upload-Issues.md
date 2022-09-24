@@ -1,10 +1,13 @@
-While in most cases uploading new firmware to your Model 01 is a simple and straightforward process, sometimes things don't work as well as they should. This page tracks and provides solutions to issues that you may experience. If the information here does not solve your issue, please reach out the [Keyboardio Community](https://community.keyboard.io/) in the [Help and Getting Started](https://community.keyboard.io/c/help) category. 
+While in most cases uploading new firmware to your Model 01 or Model 100 is a simple and straightforward process, sometimes things don't work as well as they should. This page tracks and provides solutions to issues that you may experience. If the information here does not solve your issue, please reach out the [Keyboardio Community](https://community.keyboard.io/) in the [Help and Getting Started](https://community.keyboard.io/c/help) category. 
 
 
 ## General Troubleshooting
 
 ### Turn on Verbose Upload Output
 Turning on Verbose output can assist you in determining any issues. To do this, in the Arduino IDE, open the Preferences dialog either from the menu, _File > Preferences_, or by typing `Ctrl+Comma`. On the "Settings" tab of the _Preferences_ dialog window, there is an option labeled "Show verbose output during:". Check the "upload" checkbox for that option. Click OK to save the setting change and close the _Preferences_ dialog.
+
+### Reboot the keyboard into its bootloader
+Arduino doesn't know how to reboot the Model 100 into its bootloader. For now, if you want to use the IDE, you need to hold down Prog while plugging in the keyboard to put it in bootloader mode.
 
 ## Issue: Upload Does Not Complete in Time
 
